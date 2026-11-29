@@ -81,7 +81,37 @@ không cần train, không cần lịch sử model, transfer được**. Vì v�
 chính, và báo `F3` như một biến thể "không tệ hơn" (dev). Đây là **đơn giản hoá**, không phải
 chọn số đẹp hơn: hai giá trị không phân biệt được về mặt thực dụng, và `d` rẻ hơn.
 
-## 5. Quan hệ với kết quả 28/11 (HumanEval+ audit allocation, `+12, CI [−1, 24]`)
+## 4b. Trần của `d`: chỉ 28–35% pass giả là **bị tranh chấp** (thêm 29/11, hậu kiểm, 0 compute)
+
+Khi chuẩn bị packet cho nghiên cứu nguyên nhân, một con số lộ ra và nó giải thích **toàn bộ** hình
+dạng các kết quả trước:
+
+| | FP | `d > 0` (tranh chấp) | `d = 0` (đồng thuận) | bắt được @10% | % tranh chấp bắt được |
+|---|---|---|---|---|---|
+| MBPP+ | 783 | **275 (35,1%)** | 508 | 278 | **275/275 = 100%** |
+| HumanEval+ | 86 | **24 (27,9%)** | 62 | 28 | **24/24 = 100%** |
+
+Đọc bảng này:
+
+1. **`d` không bỏ sót pass giả nào mà nó *có thể* thấy.** Ở ngân sách 10%, nó bắt **toàn bộ** các ô
+   tranh chấp (275/275 và 24/24); phần dôi ra (278−275 = 3, 28−24 = 4) chỉ là tie-break ngẫu nhiên
+   trong khối `d = 0`.
+2. **72% pass giả còn lại là "cả làng cùng sai"** — mọi model cho ra cùng một output sai, nên
+   `d = 0` và **không tín hiệu nào dựa trên bất đồng có thể thấy chúng**. Đó không phải hạn chế của
+   cách xếp hạng, mà là **trần cấu trúc**.
+3. Vì thế ba kết quả trước trở nên nhất quán:
+   - AP chỉ ~0,33–0,39 (không thể cao hơn khi 72% dương tính nằm lẫn trong khối `d=0`);
+   - đường cong ngân sách **bão hoà ngay sau 10%** (#2): không còn gì để tìm;
+   - `k90` cần ~86% nhãn: để bắt 90% FP, bắt buộc phải **quét gần hết** vì phần lớn FP chỉ tìm được
+     bằng duyệt vét.
+4. Hệ quả thực hành, và đây là câu nên viết: **kiểm định có thể được "triage" cho lỗi tranh chấp,
+   nhưng lỗi đồng thuận chỉ tìm được bằng kiểm tra vét**. Hai loại lỗi này cần hai chiến lược khác
+   nhau, và `d` chỉ giải quyết loại thứ nhất.
+
+Ghi chú: con số này **hậu kiểm** (phát hiện khi làm packet), không nằm trong protocol #3, và **không**
+đổi bất kỳ endpoint nào đã báo. Nó là *diễn giải* cho các con số đã có, không phải kết quả mới.
+
+## 5. Quan hệ với kết quả 28/11 (HumanEval+ audit allocation, `+12, CI [-1, 24]`)
 
 Hai kết quả **không mâu thuẫn**, vì khác endpoint:
 
