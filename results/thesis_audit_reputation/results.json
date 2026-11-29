@@ -1,0 +1,4489 @@
+{
+  "protocol_sha256": "f3d9cfcb641b5a27f6e4f41db6beafef56418f4f6af7cf67ae64a72f312d7a62",
+  "eps": [
+    0,
+    20,
+    50,
+    80,
+    100
+  ],
+  "budgets": [
+    0.1,
+    0.2
+  ],
+  "seed": 20261129,
+  "n_boot": 2000,
+  "pools": {
+    "mbpp_plus": {
+      "role": "development",
+      "n_cells": 4723,
+      "n_tasks": 327,
+      "n_models": 22,
+      "models": [
+        "code-llama-13b",
+        "code-llama-34b",
+        "code-llama-7b",
+        "codegen-16b",
+        "codegen-2b",
+        "codegen-6b",
+        "codet5p-16b",
+        "codet5p-2b",
+        "codet5p-6b",
+        "deepseek-coder-1.3b-base",
+        "deepseek-coder-1.3b-instruct",
+        "deepseek-coder-33b-instruct",
+        "deepseek-coder-6.7b-base",
+        "deepseek-coder-6.7b-instruct",
+        "gpt-3.5-turbo",
+        "gpt-4-1106-preview",
+        "mistral-7b",
+        "starcoder",
+        "wizardcoder-15b",
+        "wizardcoder-34b",
+        "wizardcoder-7b",
+        "zephyr-7b"
+      ],
+      "p_correct": 0.8693467336683417,
+      "results": {
+        "10": {
+          "0": {
+            "eps": 0,
+            "n_cells": 4723,
+            "k": 472,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.6142980449585017,
+              "mae": 0.07703017073439035
+            },
+            "ECRT-soft": {
+              "rho": 0.6645962732919255,
+              "mae": 0.03434030750346395
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.1906779661016949,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 22,
+                "code-llama-34b": 24,
+                "code-llama-7b": 19,
+                "codegen-16b": 21,
+                "codegen-2b": 19,
+                "codegen-6b": 21,
+                "codet5p-16b": 22,
+                "codet5p-2b": 17,
+                "codet5p-6b": 23,
+                "deepseek-coder-1.3b-base": 8,
+                "deepseek-coder-1.3b-instruct": 28,
+                "deepseek-coder-33b-instruct": 18,
+                "deepseek-coder-6.7b-base": 26,
+                "deepseek-coder-6.7b-instruct": 23,
+                "gpt-3.5-turbo": 35,
+                "gpt-4-1106-preview": 32,
+                "mistral-7b": 12,
+                "starcoder": 20,
+                "wizardcoder-15b": 19,
+                "wizardcoder-34b": 21,
+                "wizardcoder-7b": 22,
+                "zephyr-7b": 20
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": -0.21732183987217202,
+              "per_agent_bias": {
+                "code-llama-13b": 0.002094679514034359,
+                "code-llama-34b": 0.09757383966244729,
+                "code-llama-7b": 0.09944331983805665,
+                "codegen-16b": -0.011398176291793322,
+                "codegen-2b": 0.25629290617848965,
+                "codegen-6b": -0.09772978959025472,
+                "codet5p-16b": 0.0505050505050505,
+                "codet5p-2b": -0.09068627450980393,
+                "codet5p-6b": 0.1392699372239014,
+                "deepseek-coder-1.3b-base": 0.09974093264248704,
+                "deepseek-coder-1.3b-instruct": 0.05499367888748419,
+                "deepseek-coder-33b-instruct": 0.050303030303030294,
+                "deepseek-coder-6.7b-base": -0.07160725453408379,
+                "deepseek-coder-6.7b-instruct": 0.056265984654731455,
+                "gpt-3.5-turbo": -0.025170068027210876,
+                "gpt-4-1106-preview": -0.04523305084745763,
+                "mistral-7b": 0.1333333333333333,
+                "starcoder": -0.09871794871794871,
+                "wizardcoder-15b": 0.0009440641963653351,
+                "wizardcoder-34b": -0.01667593107281823,
+                "wizardcoder-7b": 0.07227272727272727,
+                "zephyr-7b": 0.010810810810810811
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.8321863658951602,
+                "beta_share_unaudited": 0.9014536312588931
+              },
+              "picked_agent": "codegen-6b",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "20": {
+            "eps": 20,
+            "n_cells": 4723,
+            "k": 472,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.7918667358977691,
+              "mae": 0.12912956055576233
+            },
+            "ECRT-soft": {
+              "rho": 0.7899491812535291,
+              "mae": 0.02536439317765166
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.2754237288135593,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 24,
+                "code-llama-34b": 20,
+                "code-llama-7b": 21,
+                "codegen-16b": 22,
+                "codegen-2b": 20,
+                "codegen-6b": 19,
+                "codet5p-16b": 17,
+                "codet5p-2b": 26,
+                "codet5p-6b": 20,
+                "deepseek-coder-1.3b-base": 13,
+                "deepseek-coder-1.3b-instruct": 23,
+                "deepseek-coder-33b-instruct": 17,
+                "deepseek-coder-6.7b-base": 25,
+                "deepseek-coder-6.7b-instruct": 20,
+                "gpt-3.5-turbo": 28,
+                "gpt-4-1106-preview": 38,
+                "mistral-7b": 18,
+                "starcoder": 20,
+                "wizardcoder-15b": 19,
+                "wizardcoder-34b": 22,
+                "wizardcoder-7b": 20,
+                "zephyr-7b": 20
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.23149468098799875,
+              "per_agent_bias": {
+                "code-llama-13b": 0.07027649769585254,
+                "code-llama-34b": 0.0559071729957806,
+                "code-llama-7b": 0.2598443223443223,
+                "codegen-16b": 0.11847195357833654,
+                "codegen-2b": 0.3826086956521739,
+                "codegen-6b": -0.0400856793145655,
+                "codet5p-16b": 0.1761734997029115,
+                "codet5p-2b": 0.21474358974358973,
+                "codet5p-6b": 0.1914438502673797,
+                "deepseek-coder-1.3b-base": 0.23435631725787168,
+                "deepseek-coder-1.3b-instruct": -0.028857252789534438,
+                "deepseek-coder-33b-instruct": 0.060106951871657766,
+                "deepseek-coder-6.7b-base": 0.053008130081300814,
+                "deepseek-coder-6.7b-instruct": 0.0823529411764706,
+                "gpt-3.5-turbo": 0.003401360544217691,
+                "gpt-4-1106-preview": 0.07154326494201604,
+                "mistral-7b": 0.2444444444444444,
+                "starcoder": 0.0012820512820512775,
+                "wizardcoder-15b": 0.05357564314373375,
+                "wizardcoder-34b": 0.06773965334276619,
+                "wizardcoder-7b": 0.04500000000000001,
+                "zephyr-7b": 0.16081081081081078
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.7851307769900677,
+                "beta_share_unaudited": 0.9103358383084162
+              },
+              "picked_agent": "codegen-6b",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "50": {
+            "eps": 50,
+            "n_cells": 4723,
+            "k": 472,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.6596951644092037,
+              "mae": 0.2346423820584741
+            },
+            "ECRT-soft": {
+              "rho": 0.7425183512140033,
+              "mae": 0.017094585806752053
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.3919491525423729,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 31,
+                "code-llama-34b": 21,
+                "code-llama-7b": 21,
+                "codegen-16b": 15,
+                "codegen-2b": 19,
+                "codegen-6b": 14,
+                "codet5p-16b": 16,
+                "codet5p-2b": 31,
+                "codet5p-6b": 20,
+                "deepseek-coder-1.3b-base": 14,
+                "deepseek-coder-1.3b-instruct": 22,
+                "deepseek-coder-33b-instruct": 20,
+                "deepseek-coder-6.7b-base": 25,
+                "deepseek-coder-6.7b-instruct": 20,
+                "gpt-3.5-turbo": 31,
+                "gpt-4-1106-preview": 40,
+                "mistral-7b": 21,
+                "starcoder": 17,
+                "wizardcoder-15b": 17,
+                "wizardcoder-34b": 19,
+                "wizardcoder-7b": 18,
+                "zephyr-7b": 20
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.42059300717501463,
+              "per_agent_bias": {
+                "code-llama-13b": 0.2073732718894009,
+                "code-llama-34b": 0.044002411091018684,
+                "code-llama-7b": 0.4027014652014652,
+                "codegen-16b": 0.3790780141843971,
+                "codegen-2b": 0.5194508009153318,
+                "codegen-6b": 0.28322259136212624,
+                "codet5p-16b": 0.2607323232323232,
+                "codet5p-2b": 0.30779569892473113,
+                "codet5p-6b": 0.3414438502673797,
+                "deepseek-coder-1.3b-base": 0.27831236121391556,
+                "deepseek-coder-1.3b-instruct": 0.1588897827835881,
+                "deepseek-coder-33b-instruct": 0.13363636363636364,
+                "deepseek-coder-6.7b-base": 0.21300813008130084,
+                "deepseek-coder-6.7b-instruct": 0.1323529411764706,
+                "gpt-3.5-turbo": 0.08635066929997806,
+                "gpt-4-1106-preview": 0.16101694915254236,
+                "mistral-7b": 0.3714285714285714,
+                "starcoder": 0.0865761689291101,
+                "wizardcoder-15b": 0.0783434450013189,
+                "wizardcoder-34b": 0.15625639975424943,
+                "wizardcoder-7b": 0.12277777777777779,
+                "zephyr-7b": 0.3108108108108108
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.7284914875526458,
+                "beta_share_unaudited": 0.9228385998991092
+              },
+              "picked_agent": "gpt-3.5-turbo",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "80": {
+            "eps": 80,
+            "n_cells": 4723,
+            "k": 472,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.7931039551551953,
+              "mae": 0.35505168675676535
+            },
+            "ECRT-soft": {
+              "rho": 0.8904573687182383,
+              "mae": 0.013035007075918854
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.5211864406779662,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 22,
+                "code-llama-34b": 26,
+                "code-llama-7b": 17,
+                "codegen-16b": 15,
+                "codegen-2b": 25,
+                "codegen-6b": 13,
+                "codet5p-16b": 20,
+                "codet5p-2b": 29,
+                "codet5p-6b": 24,
+                "deepseek-coder-1.3b-base": 14,
+                "deepseek-coder-1.3b-instruct": 24,
+                "deepseek-coder-33b-instruct": 25,
+                "deepseek-coder-6.7b-base": 26,
+                "deepseek-coder-6.7b-instruct": 22,
+                "gpt-3.5-turbo": 35,
+                "gpt-4-1106-preview": 34,
+                "mistral-7b": 22,
+                "starcoder": 14,
+                "wizardcoder-15b": 16,
+                "wizardcoder-34b": 19,
+                "wizardcoder-7b": 11,
+                "zephyr-7b": 19
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.4423895765993053,
+              "per_agent_bias": {
+                "code-llama-13b": 0.36573104315039795,
+                "code-llama-34b": 0.2674456345342422,
+                "code-llama-7b": 0.5483597285067873,
+                "codegen-16b": 0.4457446808510638,
+                "codegen-2b": 0.542608695652174,
+                "codegen-6b": 0.3931127012522361,
+                "codet5p-16b": 0.3232323232323232,
+                "codet5p-2b": 0.4813218390804598,
+                "codet5p-6b": 0.49977718360071305,
+                "deepseek-coder-1.3b-base": 0.42116950407105846,
+                "deepseek-coder-1.3b-instruct": 0.42404129793510326,
+                "deepseek-coder-33b-instruct": 0.16363636363636366,
+                "deepseek-coder-6.7b-base": 0.38993120700437767,
+                "deepseek-coder-6.7b-instruct": 0.1550802139037433,
+                "gpt-3.5-turbo": 0.17482993197278912,
+                "gpt-4-1106-preview": 0.18454636091724827,
+                "mistral-7b": 0.5272727272727273,
+                "starcoder": 0.13699633699633698,
+                "wizardcoder-15b": 0.21804932735426008,
+                "wizardcoder-34b": 0.4194142944910916,
+                "wizardcoder-7b": 0.4813636363636363,
+                "zephyr-7b": 0.38975817923186346
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.6745230626518082,
+                "beta_share_unaudited": 0.9371131853078892
+              },
+              "picked_agent": "deepseek-coder-6.7b-instruct",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "100": {
+            "eps": 100,
+            "n_cells": 4723,
+            "k": 472,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.7567112071751921,
+              "mae": 0.42284074208330436
+            },
+            "ECRT-soft": {
+              "rho": 0.9130434782608695,
+              "mae": 0.01526983864943496
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.5889830508474576,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 24,
+                "code-llama-34b": 24,
+                "code-llama-7b": 20,
+                "codegen-16b": 16,
+                "codegen-2b": 27,
+                "codegen-6b": 11,
+                "codet5p-16b": 19,
+                "codet5p-2b": 27,
+                "codet5p-6b": 21,
+                "deepseek-coder-1.3b-base": 15,
+                "deepseek-coder-1.3b-instruct": 28,
+                "deepseek-coder-33b-instruct": 26,
+                "deepseek-coder-6.7b-base": 26,
+                "deepseek-coder-6.7b-instruct": 23,
+                "gpt-3.5-turbo": 32,
+                "gpt-4-1106-preview": 33,
+                "mistral-7b": 21,
+                "starcoder": 11,
+                "wizardcoder-15b": 20,
+                "wizardcoder-34b": 18,
+                "wizardcoder-7b": 15,
+                "zephyr-7b": 15
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.3680410758790725,
+              "per_agent_bias": {
+                "code-llama-13b": 0.4036098310291859,
+                "code-llama-34b": 0.389240506329114,
+                "code-llama-7b": 0.5336538461538461,
+                "codegen-16b": 0.4707446808510638,
+                "codegen-2b": 0.5233494363929146,
+                "codegen-6b": 0.5819238900634249,
+                "codet5p-16b": 0.40217969165337586,
+                "codet5p-2b": 0.5694444444444444,
+                "codet5p-6b": 0.6009676597911893,
+                "deepseek-coder-1.3b-base": 0.5164075993091537,
+                "deepseek-coder-1.3b-instruct": 0.4835651074589128,
+                "deepseek-coder-33b-instruct": 0.15286713286713285,
+                "deepseek-coder-6.7b-base": 0.4283927454659162,
+                "deepseek-coder-6.7b-instruct": 0.23017902813299232,
+                "gpt-3.5-turbo": 0.20429421768707484,
+                "gpt-4-1106-preview": 0.25495634309193627,
+                "mistral-7b": 0.6095238095238096,
+                "starcoder": 0.39673659673659667,
+                "wizardcoder-15b": 0.2430493273542601,
+                "wizardcoder-34b": 0.5626891482922611,
+                "wizardcoder-7b": 0.5116666666666666,
+                "zephyr-7b": 0.5441441441441441
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.64928976772056,
+                "beta_share_unaudited": 0.9447795305026789
+              },
+              "picked_agent": "deepseek-coder-33b-instruct",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          }
+        },
+        "20": {
+          "0": {
+            "eps": 0,
+            "n_cells": 4723,
+            "k": 945,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.6081309994353472,
+              "mae": 0.052692581519305066
+            },
+            "ECRT-soft": {
+              "rho": 0.6589497459062676,
+              "mae": 0.029145061158155683
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.17989417989417988,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 47,
+                "code-llama-34b": 48,
+                "code-llama-7b": 39,
+                "codegen-16b": 43,
+                "codegen-2b": 36,
+                "codegen-6b": 37,
+                "codet5p-16b": 37,
+                "codet5p-2b": 39,
+                "codet5p-6b": 44,
+                "deepseek-coder-1.3b-base": 26,
+                "deepseek-coder-1.3b-instruct": 44,
+                "deepseek-coder-33b-instruct": 48,
+                "deepseek-coder-6.7b-base": 53,
+                "deepseek-coder-6.7b-instruct": 44,
+                "gpt-3.5-turbo": 62,
+                "gpt-4-1106-preview": 62,
+                "mistral-7b": 35,
+                "starcoder": 39,
+                "wizardcoder-15b": 45,
+                "wizardcoder-34b": 45,
+                "wizardcoder-7b": 36,
+                "zephyr-7b": 36
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": -0.15176377366183708,
+              "per_agent_bias": {
+                "code-llama-13b": 0.03304245514266105,
+                "code-llama-34b": -0.02742616033755274,
+                "code-llama-7b": 0.0657051282051282,
+                "codegen-16b": -0.01472043542800594,
+                "codegen-2b": 0.11594202898550723,
+                "codegen-6b": -0.09129478315524828,
+                "codet5p-16b": 0.09350259350259352,
+                "codet5p-2b": -0.10576923076923078,
+                "codet5p-6b": 0.04144385026737968,
+                "deepseek-coder-1.3b-base": 0.11897170187325626,
+                "deepseek-coder-1.3b-instruct": 0.06798069187449718,
+                "deepseek-coder-33b-instruct": 0.008636363636363636,
+                "deepseek-coder-6.7b-base": -0.017180549163982206,
+                "deepseek-coder-6.7b-instruct": -0.0040106951871657776,
+                "gpt-3.5-turbo": -0.02655255650647355,
+                "gpt-4-1106-preview": -0.009950792782941503,
+                "mistral-7b": 0.028571428571428553,
+                "starcoder": -0.07179487179487179,
+                "wizardcoder-15b": 0.08749377179870452,
+                "wizardcoder-34b": -0.026199740596627746,
+                "wizardcoder-7b": 0.011666666666666659,
+                "zephyr-7b": 0.08858858858858859
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.7199566096924555,
+                "beta_share_unaudited": 0.8047234845733225
+              },
+              "picked_agent": "codegen-6b",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "20": {
+            "eps": 20,
+            "n_cells": 4723,
+            "k": 945,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.7425183512140033,
+              "mae": 0.111639551788482
+            },
+            "ECRT-soft": {
+              "rho": 0.8193111236589498,
+              "mae": 0.015197710970681712
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.2656084656084656,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 46,
+                "code-llama-34b": 47,
+                "code-llama-7b": 41,
+                "codegen-16b": 41,
+                "codegen-2b": 38,
+                "codegen-6b": 36,
+                "codet5p-16b": 36,
+                "codet5p-2b": 49,
+                "codet5p-6b": 42,
+                "deepseek-coder-1.3b-base": 23,
+                "deepseek-coder-1.3b-instruct": 43,
+                "deepseek-coder-33b-instruct": 41,
+                "deepseek-coder-6.7b-base": 50,
+                "deepseek-coder-6.7b-instruct": 45,
+                "gpt-3.5-turbo": 64,
+                "gpt-4-1106-preview": 67,
+                "mistral-7b": 36,
+                "starcoder": 43,
+                "wizardcoder-15b": 39,
+                "wizardcoder-34b": 46,
+                "wizardcoder-7b": 35,
+                "zephyr-7b": 37
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.09501070342671317,
+              "per_agent_bias": {
+                "code-llama-13b": 0.10288519334802643,
+                "code-llama-34b": -0.0026034653020917398,
+                "code-llama-7b": 0.19828799249530954,
+                "codegen-16b": 0.06525687597301505,
+                "codegen-2b": 0.20366132723112126,
+                "codegen-6b": 0.049095607235142114,
+                "codet5p-16b": 0.1287878787878788,
+                "codet5p-2b": 0.13860544217687074,
+                "codet5p-6b": 0.19620575502928445,
+                "deepseek-coder-1.3b-base": 0.241045280468574,
+                "deepseek-coder-1.3b-instruct": 0.09652191809014202,
+                "deepseek-coder-33b-instruct": 0.05436807095343682,
+                "deepseek-coder-6.7b-base": 0.07300813008130083,
+                "deepseek-coder-6.7b-instruct": 0.0823529411764706,
+                "gpt-3.5-turbo": 0.01679421768707484,
+                "gpt-4-1106-preview": 0.08489754616746775,
+                "mistral-7b": 0.1611111111111111,
+                "starcoder": -0.009183064997018486,
+                "wizardcoder-15b": 0.09945958376451647,
+                "wizardcoder-34b": 0.057858230417865,
+                "wizardcoder-7b": 0.10214285714285712,
+                "zephyr-7b": 0.16216216216216217
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.6438858116744776,
+                "beta_share_unaudited": 0.8210175384824088
+              },
+              "picked_agent": "starcoder",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "50": {
+            "eps": 50,
+            "n_cells": 4723,
+            "k": 945,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.8362507058159232,
+              "mae": 0.19905089462181422
+            },
+            "ECRT-soft": {
+              "rho": 0.8870694522868436,
+              "mae": 0.015945652799202847
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.3576719576719577,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 46,
+                "code-llama-34b": 50,
+                "code-llama-7b": 41,
+                "codegen-16b": 37,
+                "codegen-2b": 42,
+                "codegen-6b": 32,
+                "codet5p-16b": 38,
+                "codet5p-2b": 49,
+                "codet5p-6b": 43,
+                "deepseek-coder-1.3b-base": 23,
+                "deepseek-coder-1.3b-instruct": 52,
+                "deepseek-coder-33b-instruct": 42,
+                "deepseek-coder-6.7b-base": 52,
+                "deepseek-coder-6.7b-instruct": 48,
+                "gpt-3.5-turbo": 65,
+                "gpt-4-1106-preview": 62,
+                "mistral-7b": 32,
+                "starcoder": 31,
+                "wizardcoder-15b": 41,
+                "wizardcoder-34b": 43,
+                "wizardcoder-7b": 39,
+                "zephyr-7b": 37
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.09846321108096545,
+              "per_agent_bias": {
+                "code-llama-13b": 0.18984171508715686,
+                "code-llama-34b": 0.1859071729957806,
+                "code-llama-7b": 0.24706848030018763,
+                "codegen-16b": 0.1970960322024152,
+                "codegen-2b": 0.3302277432712216,
+                "codegen-6b": 0.10465116279069767,
+                "codet5p-16b": 0.13902179691653374,
+                "codet5p-2b": 0.28146258503401356,
+                "codet5p-6b": 0.3263275711976122,
+                "deepseek-coder-1.3b-base": 0.3280018022077045,
+                "deepseek-coder-1.3b-instruct": 0.20609257998638528,
+                "deepseek-coder-33b-instruct": 0.12173160173160172,
+                "deepseek-coder-6.7b-base": 0.13993120700437775,
+                "deepseek-coder-6.7b-instruct": 0.1323529411764706,
+                "gpt-3.5-turbo": 0.06054421768707485,
+                "gpt-4-1106-preview": 0.11908146528157462,
+                "mistral-7b": 0.39375,
+                "starcoder": 0.04483043837882547,
+                "wizardcoder-15b": 0.13573225418352836,
+                "wizardcoder-34b": 0.21255994932585287,
+                "wizardcoder-7b": 0.20397435897435898,
+                "zephyr-7b": 0.21621621621621623
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.5782607671839312,
+                "beta_share_unaudited": 0.8392698696012265
+              },
+              "picked_agent": "gpt-3.5-turbo",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "80": {
+            "eps": 80,
+            "n_cells": 4723,
+            "k": 945,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.8396386222473179,
+              "mae": 0.19172501911431789
+            },
+            "ECRT-soft": {
+              "rho": 0.8927159796725014,
+              "mae": 0.014287813567496456
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.3523809523809524,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 54,
+                "code-llama-34b": 50,
+                "code-llama-7b": 42,
+                "codegen-16b": 34,
+                "codegen-2b": 43,
+                "codegen-6b": 27,
+                "codet5p-16b": 37,
+                "codet5p-2b": 49,
+                "codet5p-6b": 38,
+                "deepseek-coder-1.3b-base": 31,
+                "deepseek-coder-1.3b-instruct": 47,
+                "deepseek-coder-33b-instruct": 43,
+                "deepseek-coder-6.7b-base": 50,
+                "deepseek-coder-6.7b-instruct": 44,
+                "gpt-3.5-turbo": 61,
+                "gpt-4-1106-preview": 72,
+                "mistral-7b": 38,
+                "starcoder": 27,
+                "wizardcoder-15b": 44,
+                "wizardcoder-34b": 47,
+                "wizardcoder-7b": 35,
+                "zephyr-7b": 32
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": 0.18179869738995927,
+              "per_agent_bias": {
+                "code-llama-13b": 0.13509131251066736,
+                "code-llama-34b": 0.14590717299578063,
+                "code-llama-7b": 0.2598443223443223,
+                "codegen-16b": 0.1986858573216521,
+                "codegen-2b": 0.29423660262891815,
+                "codegen-6b": 0.18798449612403098,
+                "codet5p-16b": 0.14755664755664757,
+                "codet5p-2b": 0.2610544217687075,
+                "codet5p-6b": 0.34407542921474815,
+                "deepseek-coder-1.3b-base": 0.2045796423199064,
+                "deepseek-coder-1.3b-instruct": 0.3087930709847486,
+                "deepseek-coder-33b-instruct": 0.092938689217759,
+                "deepseek-coder-6.7b-base": 0.1730081300813008,
+                "deepseek-coder-6.7b-instruct": 0.06417112299465241,
+                "gpt-3.5-turbo": 0.10644585703133713,
+                "gpt-4-1106-preview": 0.13879472693032016,
+                "mistral-7b": 0.3,
+                "starcoder": 0.14757834757834756,
+                "wizardcoder-15b": 0.09304932735426008,
+                "wizardcoder-34b": 0.1596158622402517,
+                "wizardcoder-7b": 0.1307142857142857,
+                "zephyr-7b": 0.2483108108108108
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.5816678805966613,
+                "beta_share_unaudited": 0.8381989330050261
+              },
+              "picked_agent": "deepseek-coder-6.7b-instruct",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          },
+          "100": {
+            "eps": 100,
+            "n_cells": 4723,
+            "k": 945,
+            "p_correct": 0.8693467336683417,
+            "GoldOnly": {
+              "rho": 0.7955957086391869,
+              "mae": 0.20183491208351237
+            },
+            "ECRT-soft": {
+              "rho": 0.8802936194240542,
+              "mae": 0.014563064576938194
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.35978835978835977,
+              "base_fp_rate": 0.16578445903027736,
+              "audits_per_agent": {
+                "code-llama-13b": 52,
+                "code-llama-34b": 50,
+                "code-llama-7b": 44,
+                "codegen-16b": 39,
+                "codegen-2b": 42,
+                "codegen-6b": 27,
+                "codet5p-16b": 40,
+                "codet5p-2b": 42,
+                "codet5p-6b": 38,
+                "deepseek-coder-1.3b-base": 30,
+                "deepseek-coder-1.3b-instruct": 50,
+                "deepseek-coder-33b-instruct": 51,
+                "deepseek-coder-6.7b-base": 48,
+                "deepseek-coder-6.7b-instruct": 46,
+                "gpt-3.5-turbo": 58,
+                "gpt-4-1106-preview": 60,
+                "mistral-7b": 40,
+                "starcoder": 22,
+                "wizardcoder-15b": 49,
+                "wizardcoder-34b": 49,
+                "wizardcoder-7b": 37,
+                "zephyr-7b": 31
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.035330261136712754,
+                "code-llama-34b": 0.033052039381153295,
+                "code-llama-7b": 0.04038461538461539,
+                "codegen-16b": 0.02375886524822695,
+                "codegen-2b": 0.06335403726708073,
+                "codegen-6b": 0.02383720930232558,
+                "codet5p-16b": 0.03215488215488215,
+                "codet5p-2b": 0.07976190476190476,
+                "codet5p-6b": 0.0374331550802139,
+                "deepseek-coder-1.3b-base": 0.03419689119170985,
+                "deepseek-coder-1.3b-instruct": 0.029941002949852507,
+                "deepseek-coder-33b-instruct": 0.026181818181818178,
+                "deepseek-coder-6.7b-base": 0.04363143631436314,
+                "deepseek-coder-6.7b-instruct": 0.023660130718954245,
+                "gpt-3.5-turbo": 0.028117913832199543,
+                "gpt-4-1106-preview": 0.04610169491525424,
+                "mistral-7b": 0.058888888888888886,
+                "starcoder": 0.027350427350427354,
+                "wizardcoder-15b": 0.018684603886397606,
+                "wizardcoder-34b": 0.01556420233463035,
+                "wizardcoder-7b": 0.021,
+                "zephyr-7b": 0.04819819819819819
+              },
+              "corr_d_vs_audit_count": -0.018202614878292986,
+              "per_agent_bias": {
+                "code-llama-13b": 0.16643034384969868,
+                "code-llama-34b": 0.1259071729957806,
+                "code-llama-7b": 0.21547202797202797,
+                "codegen-16b": 0.17907801418439714,
+                "codegen-2b": 0.2587991718426501,
+                "codegen-6b": 0.18798449612403098,
+                "codet5p-16b": 0.1732323232323232,
+                "codet5p-2b": 0.31547619047619047,
+                "codet5p-6b": 0.34407542921474815,
+                "deepseek-coder-1.3b-base": 0.24974093264248706,
+                "deepseek-coder-1.3b-instruct": 0.30070796460176996,
+                "deepseek-coder-33b-instruct": 0.060106951871657766,
+                "deepseek-coder-6.7b-base": 0.2296747967479675,
+                "deepseek-coder-6.7b-instruct": 0.07800511508951408,
+                "gpt-3.5-turbo": 0.10192352803190244,
+                "gpt-4-1106-preview": 0.16101694915254236,
+                "mistral-7b": 0.325,
+                "starcoder": 0.2603729603729604,
+                "wizardcoder-15b": 0.12876361306854578,
+                "wizardcoder-34b": 0.14658937504963077,
+                "wizardcoder-7b": 0.14229729729729731,
+                "zephyr-7b": 0.23016564952048824
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.5769090716878297,
+                "beta_share_unaudited": 0.839699010877901
+              },
+              "picked_agent": "deepseek-coder-33b-instruct",
+              "true_best": "deepseek-coder-33b-instruct"
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "10": {
+          "20": {
+            "rho": {
+              "diff": 0.17756869093926742,
+              "ci95": [
+                -0.12053429551130708,
+                0.4423169663693591
+              ]
+            },
+            "mae": {
+              "diff": 0.05209938982137198,
+              "ci95": [
+                0.01333413502712272,
+                0.08045267844092337
+              ]
+            },
+            "rho_ci": [
+              0.26682908887747303,
+              0.8291725831916689
+            ],
+            "mae_ci": [
+              0.10499311268967848,
+              0.17604229659440823
+            ]
+          },
+          "50": {
+            "rho": {
+              "diff": 0.04539711945070202,
+              "ci95": [
+                -0.20694476206620335,
+                0.5029783111186635
+              ]
+            },
+            "mae": {
+              "diff": 0.15761221132408376,
+              "ci95": [
+                0.09673743682167704,
+                0.20405648043591232
+              ]
+            },
+            "rho_ci": [
+              0.2757312258627518,
+              0.8272785843189738
+            ],
+            "mae_ci": [
+              0.1931172157969644,
+              0.29357837949445525
+            ]
+          },
+          "80": {
+            "rho": {
+              "diff": 0.17880591019669356,
+              "ci95": [
+                -0.11322457230461885,
+                0.5785679445581118
+              ]
+            },
+            "mae": {
+              "diff": 0.278021516022375,
+              "ci95": [
+                0.1880491333549898,
+                0.3346511111079249
+              ]
+            },
+            "rho_ci": [
+              0.40134844827891525,
+              0.8567475658647371
+            ],
+            "mae_ci": [
+              0.285720413301157,
+              0.42005914279501805
+            ]
+          },
+          "100": {
+            "rho": {
+              "diff": 0.14241316221669043,
+              "ci95": [
+                -0.1654027493268387,
+                0.5724054590474028
+              ]
+            },
+            "mae": {
+              "diff": 0.345810571348914,
+              "ci95": [
+                0.21941231087905252,
+                0.41523658649641376
+              ]
+            },
+            "rho_ci": [
+              0.3581331363765137,
+              0.8348006881935484
+            ],
+            "mae_ci": [
+              0.3156746677620545,
+              0.5004666364925004
+            ]
+          }
+        },
+        "20": {
+          "100": {
+            "rho": {
+              "diff": 0.18746470920383973,
+              "ci95": [
+                -0.11659774424147475,
+                0.5596563895198163
+              ]
+            },
+            "mae": {
+              "diff": 0.1491423305642073,
+              "ci95": [
+                0.08288923413912366,
+                0.19320496324996245
+              ]
+            },
+            "rho_ci": [
+              0.4375776397515528,
+              0.8754871854339065
+            ],
+            "mae_ci": [
+              0.14602400590869863,
+              0.259568574971118
+            ]
+          }
+        }
+      },
+      "prefixes": {
+        "20": {
+          "n_tasks": 20,
+          "n_cells": 287,
+          "results": {
+            "0": {
+              "eps": 0,
+              "n_cells": 287,
+              "k": 29,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.0023728098182601138,
+                "mae": 0.1772658151492939
+              },
+              "ECRT-soft": {
+                "rho": 0.09206800344565975,
+                "mae": 0.0932606737927672
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.27586206896551724,
+                "base_fp_rate": 0.24041811846689895,
+                "audits_per_agent": {
+                  "code-llama-13b": 2,
+                  "code-llama-34b": 1,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 2,
+                  "codegen-2b": 1,
+                  "codegen-6b": 3,
+                  "codet5p-16b": 0,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 1,
+                  "deepseek-coder-1.3b-base": 4,
+                  "deepseek-coder-1.3b-instruct": 2,
+                  "deepseek-coder-33b-instruct": 1,
+                  "deepseek-coder-6.7b-base": 2,
+                  "deepseek-coder-6.7b-instruct": 2,
+                  "gpt-3.5-turbo": 0,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 0,
+                  "starcoder": 1,
+                  "wizardcoder-15b": 0,
+                  "wizardcoder-34b": 0,
+                  "wizardcoder-7b": 2,
+                  "zephyr-7b": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.002564102564102564,
+                  "code-llama-34b": 0.06041666666666666,
+                  "code-llama-7b": 0.002564102564102564,
+                  "codegen-16b": 0.0030303030303030303,
+                  "codegen-2b": 0.014814814814814815,
+                  "codegen-6b": 0.003333333333333333,
+                  "codet5p-16b": 0.06666666666666667,
+                  "codet5p-2b": 0.012121212121212121,
+                  "codet5p-6b": 0.013888888888888888,
+                  "deepseek-coder-1.3b-base": 0.023076923076923075,
+                  "deepseek-coder-1.3b-instruct": 0.014583333333333334,
+                  "deepseek-coder-33b-instruct": 0.03725490196078431,
+                  "deepseek-coder-6.7b-base": 0.05416666666666666,
+                  "deepseek-coder-6.7b-instruct": 0.03725490196078431,
+                  "gpt-3.5-turbo": 0.018518518518518517,
+                  "gpt-4-1106-preview": 0.04,
+                  "mistral-7b": 0.005555555555555556,
+                  "starcoder": 0.0,
+                  "wizardcoder-15b": 0.0,
+                  "wizardcoder-34b": 0.020512820512820513,
+                  "wizardcoder-7b": 0.002777777777777778,
+                  "zephyr-7b": 0.0
+                },
+                "corr_d_vs_audit_count": -0.019521053930630358,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.2692307692307692,
+                  "code-llama-34b": -0.375,
+                  "code-llama-7b": null,
+                  "codegen-16b": -0.09090909090909091,
+                  "codegen-2b": -0.3333333333333333,
+                  "codegen-6b": 0.2333333333333333,
+                  "codet5p-16b": null,
+                  "codet5p-2b": -0.36363636363636365,
+                  "codet5p-6b": -0.16666666666666666,
+                  "deepseek-coder-1.3b-base": 0.1923076923076923,
+                  "deepseek-coder-1.3b-instruct": -0.3125,
+                  "deepseek-coder-33b-instruct": 0.8235294117647058,
+                  "deepseek-coder-6.7b-base": -0.25,
+                  "deepseek-coder-6.7b-instruct": -0.11764705882352941,
+                  "gpt-3.5-turbo": null,
+                  "gpt-4-1106-preview": 0.3,
+                  "mistral-7b": null,
+                  "starcoder": -0.18181818181818182,
+                  "wizardcoder-15b": null,
+                  "wizardcoder-34b": null,
+                  "wizardcoder-7b": 0.6666666666666667,
+                  "zephyr-7b": -0.375
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.5291055371509704,
+                  "beta_share_unaudited": 0.8391269199676635
+                },
+                "picked_agent": "codegen-16b",
+                "true_best": "codegen-16b"
+              }
+            },
+            "20": {
+              "eps": 20,
+              "n_cells": 287,
+              "k": 29,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.08583277641187516,
+                "mae": 0.19521806491972551
+              },
+              "ECRT-soft": {
+                "rho": 0.004528733660623563,
+                "mae": 0.09673113372375947
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.3448275862068966,
+                "base_fp_rate": 0.24041811846689895,
+                "audits_per_agent": {
+                  "code-llama-13b": 2,
+                  "code-llama-34b": 2,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 2,
+                  "codegen-2b": 0,
+                  "codegen-6b": 3,
+                  "codet5p-16b": 1,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 1,
+                  "deepseek-coder-1.3b-base": 1,
+                  "deepseek-coder-1.3b-instruct": 2,
+                  "deepseek-coder-33b-instruct": 2,
+                  "deepseek-coder-6.7b-base": 2,
+                  "deepseek-coder-6.7b-instruct": 3,
+                  "gpt-3.5-turbo": 0,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 0,
+                  "starcoder": 1,
+                  "wizardcoder-15b": 0,
+                  "wizardcoder-34b": 0,
+                  "wizardcoder-7b": 2,
+                  "zephyr-7b": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.002564102564102564,
+                  "code-llama-34b": 0.06041666666666666,
+                  "code-llama-7b": 0.002564102564102564,
+                  "codegen-16b": 0.0030303030303030303,
+                  "codegen-2b": 0.014814814814814815,
+                  "codegen-6b": 0.003333333333333333,
+                  "codet5p-16b": 0.06666666666666667,
+                  "codet5p-2b": 0.012121212121212121,
+                  "codet5p-6b": 0.013888888888888888,
+                  "deepseek-coder-1.3b-base": 0.023076923076923075,
+                  "deepseek-coder-1.3b-instruct": 0.014583333333333334,
+                  "deepseek-coder-33b-instruct": 0.03725490196078431,
+                  "deepseek-coder-6.7b-base": 0.05416666666666666,
+                  "deepseek-coder-6.7b-instruct": 0.03725490196078431,
+                  "gpt-3.5-turbo": 0.018518518518518517,
+                  "gpt-4-1106-preview": 0.04,
+                  "mistral-7b": 0.005555555555555556,
+                  "starcoder": 0.0,
+                  "wizardcoder-15b": 0.0,
+                  "wizardcoder-34b": 0.020512820512820513,
+                  "wizardcoder-7b": 0.002777777777777778,
+                  "zephyr-7b": 0.0
+                },
+                "corr_d_vs_audit_count": 0.2502628086065473,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.2692307692307692,
+                  "code-llama-34b": 0.125,
+                  "code-llama-7b": null,
+                  "codegen-16b": -0.09090909090909091,
+                  "codegen-2b": null,
+                  "codegen-6b": 0.2333333333333333,
+                  "codet5p-16b": -0.23076923076923078,
+                  "codet5p-2b": -0.36363636363636365,
+                  "codet5p-6b": -0.16666666666666666,
+                  "deepseek-coder-1.3b-base": 0.6923076923076923,
+                  "deepseek-coder-1.3b-instruct": -0.3125,
+                  "deepseek-coder-33b-instruct": 0.8235294117647058,
+                  "deepseek-coder-6.7b-base": -0.25,
+                  "deepseek-coder-6.7b-instruct": 0.2156862745098039,
+                  "gpt-3.5-turbo": null,
+                  "gpt-4-1106-preview": 0.3,
+                  "mistral-7b": null,
+                  "starcoder": -0.18181818181818182,
+                  "wizardcoder-15b": null,
+                  "wizardcoder-34b": null,
+                  "wizardcoder-7b": 0.6666666666666667,
+                  "zephyr-7b": -0.375
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.5130009177118388,
+                  "beta_share_unaudited": 0.8454529956623035
+                },
+                "picked_agent": "codegen-16b",
+                "true_best": "codegen-16b"
+              }
+            },
+            "50": {
+              "eps": 50,
+              "n_cells": 287,
+              "k": 29,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.12045382801340754,
+                "mae": 0.21314735784901842
+              },
+              "ECRT-soft": {
+                "rho": 0.11211785219355933,
+                "mae": 0.08947203691824633
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.41379310344827586,
+                "base_fp_rate": 0.24041811846689895,
+                "audits_per_agent": {
+                  "code-llama-13b": 2,
+                  "code-llama-34b": 3,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 2,
+                  "codegen-2b": 0,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 1,
+                  "deepseek-coder-1.3b-base": 1,
+                  "deepseek-coder-1.3b-instruct": 3,
+                  "deepseek-coder-33b-instruct": 2,
+                  "deepseek-coder-6.7b-base": 1,
+                  "deepseek-coder-6.7b-instruct": 4,
+                  "gpt-3.5-turbo": 1,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 0,
+                  "starcoder": 1,
+                  "wizardcoder-15b": 0,
+                  "wizardcoder-34b": 0,
+                  "wizardcoder-7b": 1,
+                  "zephyr-7b": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.002564102564102564,
+                  "code-llama-34b": 0.06041666666666666,
+                  "code-llama-7b": 0.002564102564102564,
+                  "codegen-16b": 0.0030303030303030303,
+                  "codegen-2b": 0.014814814814814815,
+                  "codegen-6b": 0.003333333333333333,
+                  "codet5p-16b": 0.06666666666666667,
+                  "codet5p-2b": 0.012121212121212121,
+                  "codet5p-6b": 0.013888888888888888,
+                  "deepseek-coder-1.3b-base": 0.023076923076923075,
+                  "deepseek-coder-1.3b-instruct": 0.014583333333333334,
+                  "deepseek-coder-33b-instruct": 0.03725490196078431,
+                  "deepseek-coder-6.7b-base": 0.05416666666666666,
+                  "deepseek-coder-6.7b-instruct": 0.03725490196078431,
+                  "gpt-3.5-turbo": 0.018518518518518517,
+                  "gpt-4-1106-preview": 0.04,
+                  "mistral-7b": 0.005555555555555556,
+                  "starcoder": 0.0,
+                  "wizardcoder-15b": 0.0,
+                  "wizardcoder-34b": 0.020512820512820513,
+                  "wizardcoder-7b": 0.002777777777777778,
+                  "zephyr-7b": 0.0
+                },
+                "corr_d_vs_audit_count": 0.4860148779831935,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.2692307692307692,
+                  "code-llama-34b": 0.29166666666666663,
+                  "code-llama-7b": null,
+                  "codegen-16b": -0.09090909090909091,
+                  "codegen-2b": null,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.2692307692307692,
+                  "codet5p-2b": -0.36363636363636365,
+                  "codet5p-6b": 0.8333333333333334,
+                  "deepseek-coder-1.3b-base": 0.6923076923076923,
+                  "deepseek-coder-1.3b-instruct": 0.020833333333333315,
+                  "deepseek-coder-33b-instruct": 0.8235294117647058,
+                  "deepseek-coder-6.7b-base": -0.25,
+                  "deepseek-coder-6.7b-instruct": 0.1323529411764706,
+                  "gpt-3.5-turbo": -0.16666666666666666,
+                  "gpt-4-1106-preview": 0.3,
+                  "mistral-7b": null,
+                  "starcoder": -0.18181818181818182,
+                  "wizardcoder-15b": null,
+                  "wizardcoder-34b": null,
+                  "wizardcoder-7b": 0.6666666666666667,
+                  "zephyr-7b": -0.375
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.49784770669437456,
+                  "beta_share_unaudited": 0.8518751789292871
+                },
+                "picked_agent": "codegen-16b",
+                "true_best": "codegen-16b"
+              }
+            },
+            "80": {
+              "eps": 80,
+              "n_cells": 287,
+              "k": 29,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.214595886672195,
+                "mae": 0.25924292894458945
+              },
+              "ECRT-soft": {
+                "rho": 0.19750638367337384,
+                "mae": 0.0747891626954476
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.6206896551724138,
+                "base_fp_rate": 0.24041811846689895,
+                "audits_per_agent": {
+                  "code-llama-13b": 2,
+                  "code-llama-34b": 3,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 0,
+                  "codegen-2b": 1,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 1,
+                  "deepseek-coder-1.3b-base": 1,
+                  "deepseek-coder-1.3b-instruct": 2,
+                  "deepseek-coder-33b-instruct": 3,
+                  "deepseek-coder-6.7b-base": 3,
+                  "deepseek-coder-6.7b-instruct": 2,
+                  "gpt-3.5-turbo": 2,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 0,
+                  "starcoder": 1,
+                  "wizardcoder-15b": 0,
+                  "wizardcoder-34b": 2,
+                  "wizardcoder-7b": 0,
+                  "zephyr-7b": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.002564102564102564,
+                  "code-llama-34b": 0.06041666666666666,
+                  "code-llama-7b": 0.002564102564102564,
+                  "codegen-16b": 0.0030303030303030303,
+                  "codegen-2b": 0.014814814814814815,
+                  "codegen-6b": 0.003333333333333333,
+                  "codet5p-16b": 0.06666666666666667,
+                  "codet5p-2b": 0.012121212121212121,
+                  "codet5p-6b": 0.013888888888888888,
+                  "deepseek-coder-1.3b-base": 0.023076923076923075,
+                  "deepseek-coder-1.3b-instruct": 0.014583333333333334,
+                  "deepseek-coder-33b-instruct": 0.03725490196078431,
+                  "deepseek-coder-6.7b-base": 0.05416666666666666,
+                  "deepseek-coder-6.7b-instruct": 0.03725490196078431,
+                  "gpt-3.5-turbo": 0.018518518518518517,
+                  "gpt-4-1106-preview": 0.04,
+                  "mistral-7b": 0.005555555555555556,
+                  "starcoder": 0.0,
+                  "wizardcoder-15b": 0.0,
+                  "wizardcoder-34b": 0.020512820512820513,
+                  "wizardcoder-7b": 0.002777777777777778,
+                  "zephyr-7b": 0.0
+                },
+                "corr_d_vs_audit_count": 0.7633963162678581,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.2692307692307692,
+                  "code-llama-34b": 0.625,
+                  "code-llama-7b": null,
+                  "codegen-16b": null,
+                  "codegen-2b": 0.6666666666666667,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.2692307692307692,
+                  "codet5p-2b": 0.13636363636363635,
+                  "codet5p-6b": 0.8333333333333334,
+                  "deepseek-coder-1.3b-base": 0.6923076923076923,
+                  "deepseek-coder-1.3b-instruct": 0.1875,
+                  "deepseek-coder-33b-instruct": 0.4901960784313725,
+                  "deepseek-coder-6.7b-base": 0.41666666666666663,
+                  "deepseek-coder-6.7b-instruct": 0.38235294117647056,
+                  "gpt-3.5-turbo": 0.33333333333333337,
+                  "gpt-4-1106-preview": 0.3,
+                  "mistral-7b": null,
+                  "starcoder": -0.18181818181818182,
+                  "wizardcoder-15b": null,
+                  "wizardcoder-34b": 0.2692307692307692,
+                  "wizardcoder-7b": null,
+                  "zephyr-7b": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.457322061630761,
+                  "beta_share_unaudited": 0.8717407863127671
+                },
+                "picked_agent": "starcoder",
+                "true_best": "codegen-16b"
+              }
+            },
+            "100": {
+              "eps": 100,
+              "n_cells": 287,
+              "k": 29,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.10042297631619893,
+                "mae": 0.2970134917151523
+              },
+              "ECRT-soft": {
+                "rho": 0.13184009602781938,
+                "mae": 0.073196317707998
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.6896551724137931,
+                "base_fp_rate": 0.24041811846689895,
+                "audits_per_agent": {
+                  "code-llama-13b": 1,
+                  "code-llama-34b": 3,
+                  "code-llama-7b": 1,
+                  "codegen-16b": 0,
+                  "codegen-2b": 1,
+                  "codegen-6b": 1,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 1,
+                  "codet5p-6b": 1,
+                  "deepseek-coder-1.3b-base": 1,
+                  "deepseek-coder-1.3b-instruct": 2,
+                  "deepseek-coder-33b-instruct": 2,
+                  "deepseek-coder-6.7b-base": 3,
+                  "deepseek-coder-6.7b-instruct": 2,
+                  "gpt-3.5-turbo": 2,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 1,
+                  "starcoder": 0,
+                  "wizardcoder-15b": 0,
+                  "wizardcoder-34b": 2,
+                  "wizardcoder-7b": 1,
+                  "zephyr-7b": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.002564102564102564,
+                  "code-llama-34b": 0.06041666666666666,
+                  "code-llama-7b": 0.002564102564102564,
+                  "codegen-16b": 0.0030303030303030303,
+                  "codegen-2b": 0.014814814814814815,
+                  "codegen-6b": 0.003333333333333333,
+                  "codet5p-16b": 0.06666666666666667,
+                  "codet5p-2b": 0.012121212121212121,
+                  "codet5p-6b": 0.013888888888888888,
+                  "deepseek-coder-1.3b-base": 0.023076923076923075,
+                  "deepseek-coder-1.3b-instruct": 0.014583333333333334,
+                  "deepseek-coder-33b-instruct": 0.03725490196078431,
+                  "deepseek-coder-6.7b-base": 0.05416666666666666,
+                  "deepseek-coder-6.7b-instruct": 0.03725490196078431,
+                  "gpt-3.5-turbo": 0.018518518518518517,
+                  "gpt-4-1106-preview": 0.04,
+                  "mistral-7b": 0.005555555555555556,
+                  "starcoder": 0.0,
+                  "wizardcoder-15b": 0.0,
+                  "wizardcoder-34b": 0.020512820512820513,
+                  "wizardcoder-7b": 0.002777777777777778,
+                  "zephyr-7b": 0.0
+                },
+                "corr_d_vs_audit_count": 0.8308016383039858,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.7692307692307692,
+                  "code-llama-34b": 0.625,
+                  "code-llama-7b": -0.38461538461538464,
+                  "codegen-16b": null,
+                  "codegen-2b": 0.6666666666666667,
+                  "codegen-6b": 0.9,
+                  "codet5p-16b": 0.2692307692307692,
+                  "codet5p-2b": 0.6363636363636364,
+                  "codet5p-6b": 0.8333333333333334,
+                  "deepseek-coder-1.3b-base": 0.6923076923076923,
+                  "deepseek-coder-1.3b-instruct": 0.6875,
+                  "deepseek-coder-33b-instruct": 0.32352941176470584,
+                  "deepseek-coder-6.7b-base": 0.41666666666666663,
+                  "deepseek-coder-6.7b-instruct": 0.38235294117647056,
+                  "gpt-3.5-turbo": 0.33333333333333337,
+                  "gpt-4-1106-preview": 0.3,
+                  "mistral-7b": 0.8333333333333334,
+                  "starcoder": null,
+                  "wizardcoder-15b": null,
+                  "wizardcoder-34b": 0.2692307692307692,
+                  "wizardcoder-7b": -0.3333333333333333,
+                  "zephyr-7b": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.445240939864596,
+                  "beta_share_unaudited": 0.8785701631793398
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "codegen-16b"
+              }
+            }
+          }
+        },
+        "50": {
+          "n_tasks": 50,
+          "n_cells": 798,
+          "results": {
+            "0": {
+              "eps": 0,
+              "n_cells": 798,
+              "k": 80,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.3559141261020044,
+                "mae": 0.13459712392625792
+              },
+              "ECRT-soft": {
+                "rho": 0.3521765959099691,
+                "mae": 0.06617082913366829
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.225,
+                "base_fp_rate": 0.19674185463659147,
+                "audits_per_agent": {
+                  "code-llama-13b": 3,
+                  "code-llama-34b": 1,
+                  "code-llama-7b": 5,
+                  "codegen-16b": 2,
+                  "codegen-2b": 5,
+                  "codegen-6b": 5,
+                  "codet5p-16b": 3,
+                  "codet5p-2b": 3,
+                  "codet5p-6b": 4,
+                  "deepseek-coder-1.3b-base": 1,
+                  "deepseek-coder-1.3b-instruct": 6,
+                  "deepseek-coder-33b-instruct": 2,
+                  "deepseek-coder-6.7b-base": 2,
+                  "deepseek-coder-6.7b-instruct": 4,
+                  "gpt-3.5-turbo": 5,
+                  "gpt-4-1106-preview": 5,
+                  "mistral-7b": 1,
+                  "starcoder": 2,
+                  "wizardcoder-15b": 7,
+                  "wizardcoder-34b": 6,
+                  "wizardcoder-7b": 4,
+                  "zephyr-7b": 4
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.022222222222222223,
+                  "code-llama-34b": 0.07249999999999998,
+                  "code-llama-7b": 0.015789473684210527,
+                  "codegen-16b": 0.0011904761904761904,
+                  "codegen-2b": 0.07888888888888888,
+                  "codegen-6b": 0.0011904761904761904,
+                  "codet5p-16b": 0.052777777777777785,
+                  "codet5p-2b": 0.035416666666666666,
+                  "codet5p-6b": 0.0696969696969697,
+                  "deepseek-coder-1.3b-base": 0.03823529411764706,
+                  "deepseek-coder-1.3b-instruct": 0.016666666666666666,
+                  "deepseek-coder-33b-instruct": 0.04469696969696969,
+                  "deepseek-coder-6.7b-base": 0.07727272727272727,
+                  "deepseek-coder-6.7b-instruct": 0.04108527131782946,
+                  "gpt-3.5-turbo": 0.03125,
+                  "gpt-4-1106-preview": 0.01937984496124031,
+                  "mistral-7b": 0.06129032258064516,
+                  "starcoder": 0.03333333333333334,
+                  "wizardcoder-15b": 0.03333333333333333,
+                  "wizardcoder-34b": 0.006666666666666666,
+                  "wizardcoder-7b": 0.01574074074074074,
+                  "zephyr-7b": 0.043478260869565216
+                },
+                "corr_d_vs_audit_count": -0.39624247080911124,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.16666666666666666,
+                  "code-llama-34b": -0.25,
+                  "code-llama-7b": -0.08947368421052632,
+                  "codegen-16b": -0.07142857142857142,
+                  "codegen-2b": 0.23333333333333334,
+                  "codegen-6b": 0.1285714285714286,
+                  "codet5p-16b": 0.08333333333333331,
+                  "codet5p-2b": -0.28125,
+                  "codet5p-6b": 0.2272727272727273,
+                  "deepseek-coder-1.3b-base": 0.7647058823529411,
+                  "deepseek-coder-1.3b-instruct": -0.08333333333333334,
+                  "deepseek-coder-33b-instruct": 0.36363636363636365,
+                  "deepseek-coder-6.7b-base": -0.25,
+                  "deepseek-coder-6.7b-instruct": 0.11046511627906977,
+                  "gpt-3.5-turbo": -0.14583333333333334,
+                  "gpt-4-1106-preview": -0.09302325581395349,
+                  "mistral-7b": -0.1935483870967742,
+                  "starcoder": -0.12903225806451613,
+                  "wizardcoder-15b": 0.0357142857142857,
+                  "wizardcoder-34b": 0.016666666666666663,
+                  "wizardcoder-7b": 0.3055555555555556,
+                  "zephyr-7b": -0.13043478260869565
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.701066546492414,
+                  "beta_share_unaudited": 0.8813879230823816
+                },
+                "picked_agent": "gpt-3.5-turbo",
+                "true_best": "codegen-16b"
+              }
+            },
+            "20": {
+              "eps": 20,
+              "n_cells": 798,
+              "k": 80,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.43126304277580724,
+                "mae": 0.1587000180483336
+              },
+              "ECRT-soft": {
+                "rho": 0.520633458801094,
+                "mae": 0.062893929601863
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.2625,
+                "base_fp_rate": 0.19674185463659147,
+                "audits_per_agent": {
+                  "code-llama-13b": 3,
+                  "code-llama-34b": 2,
+                  "code-llama-7b": 4,
+                  "codegen-16b": 2,
+                  "codegen-2b": 4,
+                  "codegen-6b": 4,
+                  "codet5p-16b": 4,
+                  "codet5p-2b": 4,
+                  "codet5p-6b": 5,
+                  "deepseek-coder-1.3b-base": 1,
+                  "deepseek-coder-1.3b-instruct": 5,
+                  "deepseek-coder-33b-instruct": 3,
+                  "deepseek-coder-6.7b-base": 2,
+                  "deepseek-coder-6.7b-instruct": 3,
+                  "gpt-3.5-turbo": 5,
+                  "gpt-4-1106-preview": 4,
+                  "mistral-7b": 3,
+                  "starcoder": 3,
+                  "wizardcoder-15b": 6,
+                  "wizardcoder-34b": 4,
+                  "wizardcoder-7b": 4,
+                  "zephyr-7b": 5
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.022222222222222223,
+                  "code-llama-34b": 0.07249999999999998,
+                  "code-llama-7b": 0.015789473684210527,
+                  "codegen-16b": 0.0011904761904761904,
+                  "codegen-2b": 0.07888888888888888,
+                  "codegen-6b": 0.0011904761904761904,
+                  "codet5p-16b": 0.052777777777777785,
+                  "codet5p-2b": 0.035416666666666666,
+                  "codet5p-6b": 0.0696969696969697,
+                  "deepseek-coder-1.3b-base": 0.03823529411764706,
+                  "deepseek-coder-1.3b-instruct": 0.016666666666666666,
+                  "deepseek-coder-33b-instruct": 0.04469696969696969,
+                  "deepseek-coder-6.7b-base": 0.07727272727272727,
+                  "deepseek-coder-6.7b-instruct": 0.04108527131782946,
+                  "gpt-3.5-turbo": 0.03125,
+                  "gpt-4-1106-preview": 0.01937984496124031,
+                  "mistral-7b": 0.06129032258064516,
+                  "starcoder": 0.03333333333333334,
+                  "wizardcoder-15b": 0.03333333333333333,
+                  "wizardcoder-34b": 0.006666666666666666,
+                  "wizardcoder-7b": 0.01574074074074074,
+                  "zephyr-7b": 0.043478260869565216
+                },
+                "corr_d_vs_audit_count": -0.15711923234483022,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.16666666666666666,
+                  "code-llama-34b": -0.25,
+                  "code-llama-7b": -0.03947368421052633,
+                  "codegen-16b": -0.07142857142857142,
+                  "codegen-2b": 0.38333333333333336,
+                  "codegen-6b": 0.17857142857142858,
+                  "codet5p-16b": 0.25,
+                  "codet5p-2b": -0.03125,
+                  "codet5p-6b": 0.32727272727272727,
+                  "deepseek-coder-1.3b-base": 0.7647058823529411,
+                  "deepseek-coder-1.3b-instruct": -0.25,
+                  "deepseek-coder-33b-instruct": 0.19696969696969696,
+                  "deepseek-coder-6.7b-base": 0.25,
+                  "deepseek-coder-6.7b-instruct": 0.19379844961240308,
+                  "gpt-3.5-turbo": -0.14583333333333334,
+                  "gpt-4-1106-preview": -0.09302325581395349,
+                  "mistral-7b": 0.13978494623655913,
+                  "starcoder": -0.12903225806451613,
+                  "wizardcoder-15b": 0.08333333333333331,
+                  "wizardcoder-34b": -0.15,
+                  "wizardcoder-7b": 0.3055555555555556,
+                  "zephyr-7b": -0.13043478260869565
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.6856932966023872,
+                  "beta_share_unaudited": 0.8851374943883479
+                },
+                "picked_agent": "deepseek-coder-1.3b-instruct",
+                "true_best": "codegen-16b"
+              }
+            },
+            "50": {
+              "eps": 50,
+              "n_cells": 798,
+              "k": 80,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.37831589693006457,
+                "mae": 0.21760820749428048
+              },
+              "ECRT-soft": {
+                "rho": 0.5866555686687206,
+                "mae": 0.058419059451673666
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.3875,
+                "base_fp_rate": 0.19674185463659147,
+                "audits_per_agent": {
+                  "code-llama-13b": 5,
+                  "code-llama-34b": 6,
+                  "code-llama-7b": 4,
+                  "codegen-16b": 1,
+                  "codegen-2b": 4,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 5,
+                  "codet5p-2b": 4,
+                  "codet5p-6b": 4,
+                  "deepseek-coder-1.3b-base": 2,
+                  "deepseek-coder-1.3b-instruct": 3,
+                  "deepseek-coder-33b-instruct": 4,
+                  "deepseek-coder-6.7b-base": 4,
+                  "deepseek-coder-6.7b-instruct": 4,
+                  "gpt-3.5-turbo": 5,
+                  "gpt-4-1106-preview": 5,
+                  "mistral-7b": 3,
+                  "starcoder": 2,
+                  "wizardcoder-15b": 6,
+                  "wizardcoder-34b": 2,
+                  "wizardcoder-7b": 3,
+                  "zephyr-7b": 4
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.022222222222222223,
+                  "code-llama-34b": 0.07249999999999998,
+                  "code-llama-7b": 0.015789473684210527,
+                  "codegen-16b": 0.0011904761904761904,
+                  "codegen-2b": 0.07888888888888888,
+                  "codegen-6b": 0.0011904761904761904,
+                  "codet5p-16b": 0.052777777777777785,
+                  "codet5p-2b": 0.035416666666666666,
+                  "codet5p-6b": 0.0696969696969697,
+                  "deepseek-coder-1.3b-base": 0.03823529411764706,
+                  "deepseek-coder-1.3b-instruct": 0.016666666666666666,
+                  "deepseek-coder-33b-instruct": 0.04469696969696969,
+                  "deepseek-coder-6.7b-base": 0.07727272727272727,
+                  "deepseek-coder-6.7b-instruct": 0.04108527131782946,
+                  "gpt-3.5-turbo": 0.03125,
+                  "gpt-4-1106-preview": 0.01937984496124031,
+                  "mistral-7b": 0.06129032258064516,
+                  "starcoder": 0.03333333333333334,
+                  "wizardcoder-15b": 0.03333333333333333,
+                  "wizardcoder-34b": 0.006666666666666666,
+                  "wizardcoder-7b": 0.01574074074074074,
+                  "zephyr-7b": 0.043478260869565216
+                },
+                "corr_d_vs_audit_count": 0.48629564193576247,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.23333333333333336,
+                  "code-llama-34b": 0.25,
+                  "code-llama-7b": 0.21052631578947367,
+                  "codegen-16b": -0.07142857142857142,
+                  "codegen-2b": 0.6333333333333333,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.15000000000000002,
+                  "codet5p-2b": -0.03125,
+                  "codet5p-6b": 0.4772727272727273,
+                  "deepseek-coder-1.3b-base": 0.7647058823529411,
+                  "deepseek-coder-1.3b-instruct": 0.08333333333333331,
+                  "deepseek-coder-33b-instruct": 0.6136363636363636,
+                  "deepseek-coder-6.7b-base": 0.25,
+                  "deepseek-coder-6.7b-instruct": 0.36046511627906974,
+                  "gpt-3.5-turbo": -0.14583333333333334,
+                  "gpt-4-1106-preview": 0.10697674418604652,
+                  "mistral-7b": 0.13978494623655913,
+                  "starcoder": -0.12903225806451613,
+                  "wizardcoder-15b": 0.08333333333333331,
+                  "wizardcoder-34b": -0.15,
+                  "wizardcoder-7b": -0.19444444444444445,
+                  "zephyr-7b": -0.13043478260869565
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.6389868218380966,
+                  "beta_share_unaudited": 0.897869787412446
+                },
+                "picked_agent": "gpt-3.5-turbo",
+                "true_best": "codegen-16b"
+              }
+            },
+            "80": {
+              "eps": 80,
+              "n_cells": 798,
+              "k": 80,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.5128232737066905,
+                "mae": 0.2951433331873009
+              },
+              "ECRT-soft": {
+                "rho": 0.6089908891144213,
+                "mae": 0.047245709808751375
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.525,
+                "base_fp_rate": 0.19674185463659147,
+                "audits_per_agent": {
+                  "code-llama-13b": 4,
+                  "code-llama-34b": 7,
+                  "code-llama-7b": 3,
+                  "codegen-16b": 0,
+                  "codegen-2b": 5,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 3,
+                  "codet5p-2b": 3,
+                  "codet5p-6b": 6,
+                  "deepseek-coder-1.3b-base": 2,
+                  "deepseek-coder-1.3b-instruct": 4,
+                  "deepseek-coder-33b-instruct": 6,
+                  "deepseek-coder-6.7b-base": 6,
+                  "deepseek-coder-6.7b-instruct": 5,
+                  "gpt-3.5-turbo": 7,
+                  "gpt-4-1106-preview": 4,
+                  "mistral-7b": 3,
+                  "starcoder": 3,
+                  "wizardcoder-15b": 3,
+                  "wizardcoder-34b": 3,
+                  "wizardcoder-7b": 1,
+                  "zephyr-7b": 2
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.022222222222222223,
+                  "code-llama-34b": 0.07249999999999998,
+                  "code-llama-7b": 0.015789473684210527,
+                  "codegen-16b": 0.0011904761904761904,
+                  "codegen-2b": 0.07888888888888888,
+                  "codegen-6b": 0.0011904761904761904,
+                  "codet5p-16b": 0.052777777777777785,
+                  "codet5p-2b": 0.035416666666666666,
+                  "codet5p-6b": 0.0696969696969697,
+                  "deepseek-coder-1.3b-base": 0.03823529411764706,
+                  "deepseek-coder-1.3b-instruct": 0.016666666666666666,
+                  "deepseek-coder-33b-instruct": 0.04469696969696969,
+                  "deepseek-coder-6.7b-base": 0.07727272727272727,
+                  "deepseek-coder-6.7b-instruct": 0.04108527131782946,
+                  "gpt-3.5-turbo": 0.03125,
+                  "gpt-4-1106-preview": 0.01937984496124031,
+                  "mistral-7b": 0.06129032258064516,
+                  "starcoder": 0.03333333333333334,
+                  "wizardcoder-15b": 0.03333333333333333,
+                  "wizardcoder-34b": 0.006666666666666666,
+                  "wizardcoder-7b": 0.01574074074074074,
+                  "zephyr-7b": 0.043478260869565216
+                },
+                "corr_d_vs_audit_count": 0.6428429415562066,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.33333333333333337,
+                  "code-llama-34b": 0.3214285714285714,
+                  "code-llama-7b": 0.04385964912280699,
+                  "codegen-16b": null,
+                  "codegen-2b": 0.6333333333333333,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.41666666666666663,
+                  "codet5p-2b": 0.38541666666666663,
+                  "codet5p-6b": 0.5606060606060607,
+                  "deepseek-coder-1.3b-base": 0.7647058823529411,
+                  "deepseek-coder-1.3b-instruct": 0.5,
+                  "deepseek-coder-33b-instruct": 0.36363636363636365,
+                  "deepseek-coder-6.7b-base": 0.41666666666666663,
+                  "deepseek-coder-6.7b-instruct": 0.26046511627906976,
+                  "gpt-3.5-turbo": -0.0029761904761904934,
+                  "gpt-4-1106-preview": 0.1569767441860465,
+                  "mistral-7b": 0.47311827956989244,
+                  "starcoder": 0.2043010752688172,
+                  "wizardcoder-15b": 0.08333333333333331,
+                  "wizardcoder-34b": 0.18333333333333332,
+                  "wizardcoder-7b": -0.19444444444444445,
+                  "zephyr-7b": -0.13043478260869565
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.5944465673162654,
+                  "beta_share_unaudited": 0.9123051838359505
+                },
+                "picked_agent": "gpt-3.5-turbo",
+                "true_best": "codegen-16b"
+              }
+            },
+            "100": {
+              "eps": 100,
+              "n_cells": 798,
+              "k": 80,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.44909234576992585,
+                "mae": 0.3444579075018752
+              },
+              "ECRT-soft": {
+                "rho": 0.4761098687412653,
+                "mae": 0.04659171273608839
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.5875,
+                "base_fp_rate": 0.19674185463659147,
+                "audits_per_agent": {
+                  "code-llama-13b": 4,
+                  "code-llama-34b": 7,
+                  "code-llama-7b": 2,
+                  "codegen-16b": 1,
+                  "codegen-2b": 5,
+                  "codegen-6b": 1,
+                  "codet5p-16b": 4,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 5,
+                  "deepseek-coder-1.3b-base": 2,
+                  "deepseek-coder-1.3b-instruct": 6,
+                  "deepseek-coder-33b-instruct": 6,
+                  "deepseek-coder-6.7b-base": 8,
+                  "deepseek-coder-6.7b-instruct": 5,
+                  "gpt-3.5-turbo": 6,
+                  "gpt-4-1106-preview": 4,
+                  "mistral-7b": 3,
+                  "starcoder": 2,
+                  "wizardcoder-15b": 2,
+                  "wizardcoder-34b": 2,
+                  "wizardcoder-7b": 2,
+                  "zephyr-7b": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.022222222222222223,
+                  "code-llama-34b": 0.07249999999999998,
+                  "code-llama-7b": 0.015789473684210527,
+                  "codegen-16b": 0.0011904761904761904,
+                  "codegen-2b": 0.07888888888888888,
+                  "codegen-6b": 0.0011904761904761904,
+                  "codet5p-16b": 0.052777777777777785,
+                  "codet5p-2b": 0.035416666666666666,
+                  "codet5p-6b": 0.0696969696969697,
+                  "deepseek-coder-1.3b-base": 0.03823529411764706,
+                  "deepseek-coder-1.3b-instruct": 0.016666666666666666,
+                  "deepseek-coder-33b-instruct": 0.04469696969696969,
+                  "deepseek-coder-6.7b-base": 0.07727272727272727,
+                  "deepseek-coder-6.7b-instruct": 0.04108527131782946,
+                  "gpt-3.5-turbo": 0.03125,
+                  "gpt-4-1106-preview": 0.01937984496124031,
+                  "mistral-7b": 0.06129032258064516,
+                  "starcoder": 0.03333333333333334,
+                  "wizardcoder-15b": 0.03333333333333333,
+                  "wizardcoder-34b": 0.006666666666666666,
+                  "wizardcoder-7b": 0.01574074074074074,
+                  "zephyr-7b": 0.043478260869565216
+                },
+                "corr_d_vs_audit_count": 0.604984776213614,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.33333333333333337,
+                  "code-llama-34b": 0.3214285714285714,
+                  "code-llama-7b": 0.21052631578947367,
+                  "codegen-16b": 0.9285714285714286,
+                  "codegen-2b": 0.6333333333333333,
+                  "codegen-6b": 0.9285714285714286,
+                  "codet5p-16b": 0.5,
+                  "codet5p-2b": 0.71875,
+                  "codet5p-6b": 0.7272727272727273,
+                  "deepseek-coder-1.3b-base": 0.7647058823529411,
+                  "deepseek-coder-1.3b-instruct": 0.5833333333333334,
+                  "deepseek-coder-33b-instruct": 0.19696969696969696,
+                  "deepseek-coder-6.7b-base": 0.25,
+                  "deepseek-coder-6.7b-instruct": 0.26046511627906976,
+                  "gpt-3.5-turbo": 0.020833333333333315,
+                  "gpt-4-1106-preview": 0.4069767441860465,
+                  "mistral-7b": 0.47311827956989244,
+                  "starcoder": 0.3709677419354839,
+                  "wizardcoder-15b": 0.25,
+                  "wizardcoder-34b": 0.35,
+                  "wizardcoder-7b": -0.19444444444444445,
+                  "zephyr-7b": -0.13043478260869565
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.5761906231673816,
+                  "beta_share_unaudited": 0.9190213008382719
+                },
+                "picked_agent": "gpt-3.5-turbo",
+                "true_best": "codegen-16b"
+              }
+            }
+          }
+        },
+        "100": {
+          "n_tasks": 100,
+          "n_cells": 1469,
+          "results": {
+            "0": {
+              "eps": 0,
+              "n_cells": 1469,
+              "k": 147,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.14800213945362153,
+                "mae": 0.13418351123731104
+              },
+              "ECRT-soft": {
+                "rho": 0.2665913690040992,
+                "mae": 0.03543692511235546
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.19047619047619047,
+                "base_fp_rate": 0.14363512593601088,
+                "audits_per_agent": {
+                  "code-llama-13b": 6,
+                  "code-llama-34b": 5,
+                  "code-llama-7b": 7,
+                  "codegen-16b": 4,
+                  "codegen-2b": 10,
+                  "codegen-6b": 9,
+                  "codet5p-16b": 8,
+                  "codet5p-2b": 5,
+                  "codet5p-6b": 7,
+                  "deepseek-coder-1.3b-base": 2,
+                  "deepseek-coder-1.3b-instruct": 7,
+                  "deepseek-coder-33b-instruct": 7,
+                  "deepseek-coder-6.7b-base": 7,
+                  "deepseek-coder-6.7b-instruct": 7,
+                  "gpt-3.5-turbo": 10,
+                  "gpt-4-1106-preview": 6,
+                  "mistral-7b": 3,
+                  "starcoder": 3,
+                  "wizardcoder-15b": 10,
+                  "wizardcoder-34b": 8,
+                  "wizardcoder-7b": 6,
+                  "zephyr-7b": 10
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.04975124378109454,
+                  "code-llama-34b": 0.06338028169014083,
+                  "code-llama-7b": 0.05179487179487179,
+                  "codegen-16b": 0.0018867924528301887,
+                  "codegen-2b": 0.06666666666666667,
+                  "codegen-6b": 0.0018867924528301887,
+                  "codet5p-16b": 0.0446236559139785,
+                  "codet5p-2b": 0.08079096045197741,
+                  "codet5p-6b": 0.04195402298850576,
+                  "deepseek-coder-1.3b-base": 0.06284153005464482,
+                  "deepseek-coder-1.3b-instruct": 0.012888888888888887,
+                  "deepseek-coder-33b-instruct": 0.024206349206349204,
+                  "deepseek-coder-6.7b-base": 0.05627705627705627,
+                  "deepseek-coder-6.7b-instruct": 0.021810699588477367,
+                  "gpt-3.5-turbo": 0.024014336917562724,
+                  "gpt-4-1106-preview": 0.031818181818181815,
+                  "mistral-7b": 0.07023809523809524,
+                  "starcoder": 0.03511904761904762,
+                  "wizardcoder-15b": 0.033823529411764704,
+                  "wizardcoder-34b": 0.0043859649122807015,
+                  "wizardcoder-7b": 0.0171875,
+                  "zephyr-7b": 0.061702127659574474
+                },
+                "corr_d_vs_audit_count": -0.2082193594540855,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.032338308457711434,
+                  "code-llama-34b": 0.03098591549295776,
+                  "code-llama-7b": -0.07252747252747255,
+                  "codegen-16b": 0.19339622641509435,
+                  "codegen-2b": 0.18181818181818185,
+                  "codegen-6b": 0.05450733752620544,
+                  "codet5p-16b": 0.08870967741935484,
+                  "codet5p-2b": -0.2033898305084746,
+                  "codet5p-6b": 0.11330049261083741,
+                  "deepseek-coder-1.3b-base": 0.33606557377049184,
+                  "deepseek-coder-1.3b-instruct": -0.043809523809523826,
+                  "deepseek-coder-33b-instruct": 0.19047619047619047,
+                  "deepseek-coder-6.7b-base": -0.16883116883116883,
+                  "deepseek-coder-6.7b-instruct": 0.04409171075837742,
+                  "gpt-3.5-turbo": -0.02903225806451612,
+                  "gpt-4-1106-preview": 0.07575757575757575,
+                  "mistral-7b": 0.15476190476190474,
+                  "starcoder": -0.08928571428571429,
+                  "wizardcoder-15b": 0.023529411764705882,
+                  "wizardcoder-34b": 0.10526315789473684,
+                  "wizardcoder-7b": 0.34375,
+                  "zephyr-7b": -0.10638297872340426
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.7755065204638782,
+                  "beta_share_unaudited": 0.8907210873756157
+                },
+                "picked_agent": "zephyr-7b",
+                "true_best": "codegen-16b"
+              }
+            },
+            "20": {
+              "eps": 20,
+              "n_cells": 1469,
+              "k": 147,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.5227068632364374,
+                "mae": 0.1838991680966933
+              },
+              "ECRT-soft": {
+                "rho": 0.5834510258077001,
+                "mae": 0.0313331811347415
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.272108843537415,
+                "base_fp_rate": 0.14363512593601088,
+                "audits_per_agent": {
+                  "code-llama-13b": 7,
+                  "code-llama-34b": 5,
+                  "code-llama-7b": 7,
+                  "codegen-16b": 4,
+                  "codegen-2b": 7,
+                  "codegen-6b": 6,
+                  "codet5p-16b": 9,
+                  "codet5p-2b": 7,
+                  "codet5p-6b": 6,
+                  "deepseek-coder-1.3b-base": 3,
+                  "deepseek-coder-1.3b-instruct": 6,
+                  "deepseek-coder-33b-instruct": 7,
+                  "deepseek-coder-6.7b-base": 8,
+                  "deepseek-coder-6.7b-instruct": 5,
+                  "gpt-3.5-turbo": 10,
+                  "gpt-4-1106-preview": 7,
+                  "mistral-7b": 5,
+                  "starcoder": 5,
+                  "wizardcoder-15b": 10,
+                  "wizardcoder-34b": 7,
+                  "wizardcoder-7b": 6,
+                  "zephyr-7b": 10
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.04975124378109454,
+                  "code-llama-34b": 0.06338028169014083,
+                  "code-llama-7b": 0.05179487179487179,
+                  "codegen-16b": 0.0018867924528301887,
+                  "codegen-2b": 0.06666666666666667,
+                  "codegen-6b": 0.0018867924528301887,
+                  "codet5p-16b": 0.0446236559139785,
+                  "codet5p-2b": 0.08079096045197741,
+                  "codet5p-6b": 0.04195402298850576,
+                  "deepseek-coder-1.3b-base": 0.06284153005464482,
+                  "deepseek-coder-1.3b-instruct": 0.012888888888888887,
+                  "deepseek-coder-33b-instruct": 0.024206349206349204,
+                  "deepseek-coder-6.7b-base": 0.05627705627705627,
+                  "deepseek-coder-6.7b-instruct": 0.021810699588477367,
+                  "gpt-3.5-turbo": 0.024014336917562724,
+                  "gpt-4-1106-preview": 0.031818181818181815,
+                  "mistral-7b": 0.07023809523809524,
+                  "starcoder": 0.03511904761904762,
+                  "wizardcoder-15b": 0.033823529411764704,
+                  "wizardcoder-34b": 0.0043859649122807015,
+                  "wizardcoder-7b": 0.0171875,
+                  "zephyr-7b": 0.061702127659574474
+                },
+                "corr_d_vs_audit_count": 0.0698823890005103,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.15138592750533048,
+                  "code-llama-34b": 0.03098591549295776,
+                  "code-llama-7b": 0.21318681318681315,
+                  "codegen-16b": 0.19339622641509435,
+                  "codegen-2b": 0.35324675324675325,
+                  "codegen-6b": -0.05660377358490566,
+                  "codet5p-16b": 0.17204301075268816,
+                  "codet5p-2b": 0.22518159806295396,
+                  "codet5p-6b": 0.16091954022988503,
+                  "deepseek-coder-1.3b-base": 0.5027322404371585,
+                  "deepseek-coder-1.3b-instruct": -0.18666666666666668,
+                  "deepseek-coder-33b-instruct": 0.19047619047619047,
+                  "deepseek-coder-6.7b-base": 0.08116883116883117,
+                  "deepseek-coder-6.7b-instruct": 0.10123456790123458,
+                  "gpt-3.5-turbo": -0.02903225806451612,
+                  "gpt-4-1106-preview": 0.05194805194805194,
+                  "mistral-7b": 0.22142857142857145,
+                  "starcoder": 0.11071428571428572,
+                  "wizardcoder-15b": 0.12352941176470586,
+                  "wizardcoder-34b": -0.0018796992481203145,
+                  "wizardcoder-7b": 0.34375,
+                  "zephyr-7b": 0.09361702127659575
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.7358595589809466,
+                  "beta_share_unaudited": 0.8990828573337997
+                },
+                "picked_agent": "codegen-6b",
+                "true_best": "codegen-16b"
+              }
+            },
+            "50": {
+              "eps": 50,
+              "n_cells": 1469,
+              "k": 147,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.6796061263933179,
+                "mae": 0.2704730739887811
+              },
+              "ECRT-soft": {
+                "rho": 0.7636261247744536,
+                "mae": 0.027662624521431953
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.4013605442176871,
+                "base_fp_rate": 0.14363512593601088,
+                "audits_per_agent": {
+                  "code-llama-13b": 10,
+                  "code-llama-34b": 9,
+                  "code-llama-7b": 6,
+                  "codegen-16b": 1,
+                  "codegen-2b": 8,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 7,
+                  "codet5p-2b": 9,
+                  "codet5p-6b": 7,
+                  "deepseek-coder-1.3b-base": 6,
+                  "deepseek-coder-1.3b-instruct": 4,
+                  "deepseek-coder-33b-instruct": 6,
+                  "deepseek-coder-6.7b-base": 8,
+                  "deepseek-coder-6.7b-instruct": 5,
+                  "gpt-3.5-turbo": 10,
+                  "gpt-4-1106-preview": 9,
+                  "mistral-7b": 6,
+                  "starcoder": 4,
+                  "wizardcoder-15b": 11,
+                  "wizardcoder-34b": 4,
+                  "wizardcoder-7b": 6,
+                  "zephyr-7b": 9
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.04975124378109454,
+                  "code-llama-34b": 0.06338028169014083,
+                  "code-llama-7b": 0.05179487179487179,
+                  "codegen-16b": 0.0018867924528301887,
+                  "codegen-2b": 0.06666666666666667,
+                  "codegen-6b": 0.0018867924528301887,
+                  "codet5p-16b": 0.0446236559139785,
+                  "codet5p-2b": 0.08079096045197741,
+                  "codet5p-6b": 0.04195402298850576,
+                  "deepseek-coder-1.3b-base": 0.06284153005464482,
+                  "deepseek-coder-1.3b-instruct": 0.012888888888888887,
+                  "deepseek-coder-33b-instruct": 0.024206349206349204,
+                  "deepseek-coder-6.7b-base": 0.05627705627705627,
+                  "deepseek-coder-6.7b-instruct": 0.021810699588477367,
+                  "gpt-3.5-turbo": 0.024014336917562724,
+                  "gpt-4-1106-preview": 0.031818181818181815,
+                  "mistral-7b": 0.07023809523809524,
+                  "starcoder": 0.03511904761904762,
+                  "wizardcoder-15b": 0.033823529411764704,
+                  "wizardcoder-34b": 0.0043859649122807015,
+                  "wizardcoder-7b": 0.0171875,
+                  "zephyr-7b": 0.061702127659574474
+                },
+                "corr_d_vs_audit_count": 0.5948639170155797,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.2656716417910448,
+                  "code-llama-34b": 0.27543035993740217,
+                  "code-llama-7b": 0.617948717948718,
+                  "codegen-16b": -0.05660377358490566,
+                  "codegen-2b": 0.40681818181818186,
+                  "codegen-6b": -0.05660377358490566,
+                  "codet5p-16b": 0.26728110599078336,
+                  "codet5p-2b": 0.24105461393596983,
+                  "codet5p-6b": 0.3990147783251231,
+                  "deepseek-coder-1.3b-base": 0.5027322404371585,
+                  "deepseek-coder-1.3b-instruct": 0.31333333333333335,
+                  "deepseek-coder-33b-instruct": 0.40476190476190477,
+                  "deepseek-coder-6.7b-base": 0.20616883116883117,
+                  "deepseek-coder-6.7b-instruct": 0.3012345679012346,
+                  "gpt-3.5-turbo": 0.07096774193548389,
+                  "gpt-4-1106-preview": 0.1313131313131313,
+                  "mistral-7b": 0.3214285714285714,
+                  "starcoder": 0.1607142857142857,
+                  "wizardcoder-15b": 0.09625668449197858,
+                  "wizardcoder-34b": 0.10526315789473684,
+                  "wizardcoder-7b": 0.17708333333333331,
+                  "zephyr-7b": 0.11583924349881795
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.6807549860371159,
+                  "beta_share_unaudited": 0.9126482465801526
+                },
+                "picked_agent": "codegen-6b",
+                "true_best": "codegen-16b"
+              }
+            },
+            "80": {
+              "eps": 80,
+              "n_cells": 1469,
+              "k": 147,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.6882543036796428,
+                "mae": 0.34343975377364266
+              },
+              "ECRT-soft": {
+                "rho": 0.7523298803251274,
+                "mae": 0.03210814871691614
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.5034013605442177,
+                "base_fp_rate": 0.14363512593601088,
+                "audits_per_agent": {
+                  "code-llama-13b": 9,
+                  "code-llama-34b": 9,
+                  "code-llama-7b": 7,
+                  "codegen-16b": 2,
+                  "codegen-2b": 9,
+                  "codegen-6b": 3,
+                  "codet5p-16b": 8,
+                  "codet5p-2b": 9,
+                  "codet5p-6b": 8,
+                  "deepseek-coder-1.3b-base": 6,
+                  "deepseek-coder-1.3b-instruct": 7,
+                  "deepseek-coder-33b-instruct": 7,
+                  "deepseek-coder-6.7b-base": 9,
+                  "deepseek-coder-6.7b-instruct": 6,
+                  "gpt-3.5-turbo": 11,
+                  "gpt-4-1106-preview": 7,
+                  "mistral-7b": 7,
+                  "starcoder": 4,
+                  "wizardcoder-15b": 6,
+                  "wizardcoder-34b": 4,
+                  "wizardcoder-7b": 3,
+                  "zephyr-7b": 6
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.04975124378109454,
+                  "code-llama-34b": 0.06338028169014083,
+                  "code-llama-7b": 0.05179487179487179,
+                  "codegen-16b": 0.0018867924528301887,
+                  "codegen-2b": 0.06666666666666667,
+                  "codegen-6b": 0.0018867924528301887,
+                  "codet5p-16b": 0.0446236559139785,
+                  "codet5p-2b": 0.08079096045197741,
+                  "codet5p-6b": 0.04195402298850576,
+                  "deepseek-coder-1.3b-base": 0.06284153005464482,
+                  "deepseek-coder-1.3b-instruct": 0.012888888888888887,
+                  "deepseek-coder-33b-instruct": 0.024206349206349204,
+                  "deepseek-coder-6.7b-base": 0.05627705627705627,
+                  "deepseek-coder-6.7b-instruct": 0.021810699588477367,
+                  "gpt-3.5-turbo": 0.024014336917562724,
+                  "gpt-4-1106-preview": 0.031818181818181815,
+                  "mistral-7b": 0.07023809523809524,
+                  "starcoder": 0.03511904761904762,
+                  "wizardcoder-15b": 0.033823529411764704,
+                  "wizardcoder-34b": 0.0043859649122807015,
+                  "wizardcoder-7b": 0.0171875,
+                  "zephyr-7b": 0.061702127659574474
+                },
+                "corr_d_vs_audit_count": 0.6079242038734118,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.3101160862354892,
+                  "code-llama-34b": 0.38654147104851333,
+                  "code-llama-7b": 0.356043956043956,
+                  "codegen-16b": 0.44339622641509435,
+                  "codegen-2b": 0.4484848484848485,
+                  "codegen-6b": 0.27672955974842767,
+                  "codet5p-16b": 0.33870967741935487,
+                  "codet5p-2b": 0.352165725047081,
+                  "codet5p-6b": 0.4525862068965517,
+                  "deepseek-coder-1.3b-base": 0.5027322404371585,
+                  "deepseek-coder-1.3b-instruct": 0.6704761904761904,
+                  "deepseek-coder-33b-instruct": 0.3333333333333333,
+                  "deepseek-coder-6.7b-base": 0.38672438672438675,
+                  "deepseek-coder-6.7b-instruct": 0.2345679012345679,
+                  "gpt-3.5-turbo": 0.14369501466275658,
+                  "gpt-4-1106-preview": 0.1948051948051948,
+                  "mistral-7b": 0.5357142857142857,
+                  "starcoder": 0.4107142857142857,
+                  "wizardcoder-15b": 0.15686274509803919,
+                  "wizardcoder-34b": 0.35526315789473684,
+                  "wizardcoder-7b": 0.17708333333333331,
+                  "zephyr-7b": 0.22695035460992907
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.642755628693246,
+                  "beta_share_unaudited": 0.92365040325349
+                },
+                "picked_agent": "gpt-3.5-turbo",
+                "true_best": "codegen-16b"
+              }
+            },
+            "100": {
+              "eps": 100,
+              "n_cells": 1469,
+              "k": 147,
+              "p_correct": 0.8693467336683417,
+              "GoldOnly": {
+                "rho": 0.5823207659782966,
+                "mae": 0.36249519328362767
+              },
+              "ECRT-soft": {
+                "rho": 0.7489410069903295,
+                "mae": 0.03279986205911841
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.5238095238095238,
+                "base_fp_rate": 0.14363512593601088,
+                "audits_per_agent": {
+                  "code-llama-13b": 9,
+                  "code-llama-34b": 9,
+                  "code-llama-7b": 7,
+                  "codegen-16b": 4,
+                  "codegen-2b": 8,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 7,
+                  "codet5p-2b": 8,
+                  "codet5p-6b": 8,
+                  "deepseek-coder-1.3b-base": 5,
+                  "deepseek-coder-1.3b-instruct": 9,
+                  "deepseek-coder-33b-instruct": 7,
+                  "deepseek-coder-6.7b-base": 9,
+                  "deepseek-coder-6.7b-instruct": 6,
+                  "gpt-3.5-turbo": 9,
+                  "gpt-4-1106-preview": 8,
+                  "mistral-7b": 7,
+                  "starcoder": 3,
+                  "wizardcoder-15b": 7,
+                  "wizardcoder-34b": 8,
+                  "wizardcoder-7b": 4,
+                  "zephyr-7b": 3
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.04975124378109454,
+                  "code-llama-34b": 0.06338028169014083,
+                  "code-llama-7b": 0.05179487179487179,
+                  "codegen-16b": 0.0018867924528301887,
+                  "codegen-2b": 0.06666666666666667,
+                  "codegen-6b": 0.0018867924528301887,
+                  "codet5p-16b": 0.0446236559139785,
+                  "codet5p-2b": 0.08079096045197741,
+                  "codet5p-6b": 0.04195402298850576,
+                  "deepseek-coder-1.3b-base": 0.06284153005464482,
+                  "deepseek-coder-1.3b-instruct": 0.012888888888888887,
+                  "deepseek-coder-33b-instruct": 0.024206349206349204,
+                  "deepseek-coder-6.7b-base": 0.05627705627705627,
+                  "deepseek-coder-6.7b-instruct": 0.021810699588477367,
+                  "gpt-3.5-turbo": 0.024014336917562724,
+                  "gpt-4-1106-preview": 0.031818181818181815,
+                  "mistral-7b": 0.07023809523809524,
+                  "starcoder": 0.03511904761904762,
+                  "wizardcoder-15b": 0.033823529411764704,
+                  "wizardcoder-34b": 0.0043859649122807015,
+                  "wizardcoder-7b": 0.0171875,
+                  "zephyr-7b": 0.061702127659574474
+                },
+                "corr_d_vs_audit_count": 0.2825040924754078,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.3101160862354892,
+                  "code-llama-34b": 0.38654147104851333,
+                  "code-llama-7b": 0.356043956043956,
+                  "codegen-16b": 0.19339622641509435,
+                  "codegen-2b": 0.5318181818181819,
+                  "codegen-6b": 0.44339622641509435,
+                  "codet5p-16b": 0.41013824884792627,
+                  "codet5p-2b": 0.5466101694915254,
+                  "codet5p-6b": 0.4525862068965517,
+                  "deepseek-coder-1.3b-base": 0.6360655737704919,
+                  "deepseek-coder-1.3b-instruct": 0.5911111111111111,
+                  "deepseek-coder-33b-instruct": 0.19047619047619047,
+                  "deepseek-coder-6.7b-base": 0.38672438672438675,
+                  "deepseek-coder-6.7b-instruct": 0.4012345679012346,
+                  "gpt-3.5-turbo": 0.09318996415770608,
+                  "gpt-4-1106-preview": 0.28409090909090906,
+                  "mistral-7b": 0.5357142857142857,
+                  "starcoder": 0.5773809523809523,
+                  "wizardcoder-15b": 0.25210084033613445,
+                  "wizardcoder-34b": 0.10526315789473684,
+                  "wizardcoder-7b": 0.09375,
+                  "zephyr-7b": 0.5602836879432623
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.6356592014498924,
+                  "beta_share_unaudited": 0.925882743488223
+                },
+                "picked_agent": "gpt-3.5-turbo",
+                "true_best": "codegen-16b"
+              }
+            }
+          }
+        }
+      },
+      "ledger": {
+        "calibration_cells": 704,
+        "eval_cells": 4723,
+        "budget_k_10": 472,
+        "budget_k_20": 945,
+        "note": "calibration gold identical for every arm"
+      }
+    },
+    "humaneval_plus": {
+      "role": "confirmation",
+      "n_cells": 609,
+      "n_tasks": 117,
+      "n_models": 12,
+      "models": [
+        "code-llama-13b",
+        "code-llama-34b",
+        "code-llama-7b",
+        "codegen-16b",
+        "codegen-2b",
+        "codegen-6b",
+        "codet5p-16b",
+        "codet5p-2b",
+        "codet5p-6b",
+        "gpt-4-1106-preview",
+        "mistral-7b",
+        "starcoder"
+      ],
+      "p_correct": 0.9424460431654675,
+      "results": {
+        "10": {
+          "0": {
+            "eps": 0,
+            "n_cells": 609,
+            "k": 61,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.6672576575811211,
+              "mae": 0.09866288737006458
+            },
+            "ECRT-soft": {
+              "rho": 0.6094580274543612,
+              "mae": 0.08151255799141467
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.14754098360655737,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 7,
+                "code-llama-34b": 5,
+                "code-llama-7b": 8,
+                "codegen-16b": 3,
+                "codegen-2b": 5,
+                "codegen-6b": 4,
+                "codet5p-16b": 3,
+                "codet5p-2b": 5,
+                "codet5p-6b": 4,
+                "gpt-4-1106-preview": 9,
+                "mistral-7b": 5,
+                "starcoder": 3
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.11950392544944194,
+              "per_agent_bias": {
+                "code-llama-13b": 0.01558441558441559,
+                "code-llama-34b": 0.21159420289855074,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.1515151515151515,
+                "codegen-2b": -0.13513513513513514,
+                "codegen-6b": 0.09210526315789475,
+                "codet5p-16b": -0.20930232558139536,
+                "codet5p-2b": 0.06486486486486487,
+                "codet5p-6b": 0.02777777777777779,
+                "gpt-4-1106-preview": 0.0502415458937198,
+                "mistral-7b": 0.029268292682926828,
+                "starcoder": -0.15217391304347827
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.6003012460632625,
+                "beta_share_unaudited": 0.889742699915721
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "20": {
+            "eps": 20,
+            "n_cells": 609,
+            "k": 61,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.6221450732879403,
+              "mae": 0.13948155943873666
+            },
+            "ECRT-soft": {
+              "rho": 0.5359027482788349,
+              "mae": 0.07520434762608312
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.21311475409836064,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 6,
+                "code-llama-34b": 4,
+                "code-llama-7b": 7,
+                "codegen-16b": 3,
+                "codegen-2b": 5,
+                "codegen-6b": 3,
+                "codet5p-16b": 4,
+                "codet5p-2b": 6,
+                "codet5p-6b": 4,
+                "gpt-4-1106-preview": 11,
+                "mistral-7b": 5,
+                "starcoder": 3
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.3127781818367122,
+              "per_agent_bias": {
+                "code-llama-13b": 0.0393939393939394,
+                "code-llama-34b": 0.06159420289855072,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.1515151515151515,
+                "codegen-2b": -0.13513513513513514,
+                "codegen-6b": -0.15789473684210525,
+                "codet5p-16b": 0.04069767441860464,
+                "codet5p-2b": 0.19819819819819817,
+                "codet5p-6b": 0.2777777777777778,
+                "gpt-4-1106-preview": 0.12094861660079051,
+                "mistral-7b": 0.42926829268292677,
+                "starcoder": -0.15217391304347827
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.5578317852144048,
+                "beta_share_unaudited": 0.8959165335463262
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "50": {
+            "eps": 50,
+            "n_cells": 609,
+            "k": 61,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.6690182318755304,
+              "mae": 0.2592261666833439
+            },
+            "ECRT-soft": {
+              "rho": 0.507881689545301,
+              "mae": 0.059285056425317006
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.36065573770491804,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 3,
+                "code-llama-34b": 4,
+                "code-llama-7b": 6,
+                "codegen-16b": 5,
+                "codegen-2b": 4,
+                "codegen-6b": 3,
+                "codet5p-16b": 4,
+                "codet5p-2b": 5,
+                "codet5p-6b": 3,
+                "gpt-4-1106-preview": 16,
+                "mistral-7b": 6,
+                "starcoder": 2
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.40576710420426954,
+              "per_agent_bias": {
+                "code-llama-13b": -0.12727272727272726,
+                "code-llama-34b": 0.06159420289855072,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.41818181818181815,
+                "codegen-2b": 0.11486486486486486,
+                "codegen-6b": 0.17543859649122806,
+                "codet5p-16b": 0.2906976744186046,
+                "codet5p-2b": 0.46486486486486484,
+                "codet5p-6b": 0.4444444444444444,
+                "gpt-4-1106-preview": 0.1266304347826087,
+                "mistral-7b": 0.6626016260162602,
+                "starcoder": 0.34782608695652173
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.48122941822173526,
+                "beta_share_unaudited": 0.9101258922119251
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "80": {
+            "eps": 80,
+            "n_cells": 609,
+            "k": 61,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.756568585805414,
+              "mae": 0.336805531762709
+            },
+            "ECRT-soft": {
+              "rho": 0.5429080129622184,
+              "mae": 0.05217735715768692
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.4262295081967213,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 2,
+                "code-llama-34b": 6,
+                "code-llama-7b": 3,
+                "codegen-16b": 5,
+                "codegen-2b": 3,
+                "codegen-6b": 2,
+                "codet5p-16b": 4,
+                "codet5p-2b": 7,
+                "codet5p-6b": 3,
+                "gpt-4-1106-preview": 19,
+                "mistral-7b": 4,
+                "starcoder": 3
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.44120937550103706,
+              "per_agent_bias": {
+                "code-llama-13b": -0.12727272727272726,
+                "code-llama-34b": 0.14492753623188404,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.6181818181818182,
+                "codegen-2b": 0.19819819819819817,
+                "codegen-6b": 0.34210526315789475,
+                "codet5p-16b": 0.5406976744186046,
+                "codet5p-2b": 0.43629343629343625,
+                "codet5p-6b": 0.7777777777777778,
+                "gpt-4-1106-preview": 0.04439359267734553,
+                "mistral-7b": 0.8292682926829268,
+                "starcoder": 0.5144927536231884
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.4535485205876276,
+                "beta_share_unaudited": 0.916586866868401
+              },
+              "picked_agent": "gpt-4-1106-preview",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "100": {
+            "eps": 100,
+            "n_cells": 609,
+            "k": 61,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.7429623522407206,
+              "mae": 0.3507901460762706
+            },
+            "ECRT-soft": {
+              "rho": 0.6199659244794364,
+              "mae": 0.05032585042571921
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.45901639344262296,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 1,
+                "code-llama-34b": 8,
+                "code-llama-7b": 3,
+                "codegen-16b": 5,
+                "codegen-2b": 2,
+                "codegen-6b": 4,
+                "codet5p-16b": 4,
+                "codet5p-2b": 6,
+                "codet5p-6b": 3,
+                "gpt-4-1106-preview": 17,
+                "mistral-7b": 6,
+                "starcoder": 2
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.5257254160929754,
+              "per_agent_bias": {
+                "code-llama-13b": -0.12727272727272726,
+                "code-llama-34b": 0.3115942028985507,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.6181818181818182,
+                "codegen-2b": 0.36486486486486486,
+                "codegen-6b": 0.09210526315789475,
+                "codet5p-16b": 0.5406976744186046,
+                "codet5p-2b": 0.5315315315315314,
+                "codet5p-6b": 0.7777777777777778,
+                "gpt-4-1106-preview": 0.0567774936061381,
+                "mistral-7b": 0.4959349593495934,
+                "starcoder": 0.8478260869565217
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.4408688656476276,
+                "beta_share_unaudited": 0.9198518765296056
+              },
+              "picked_agent": "gpt-4-1106-preview",
+              "true_best": "gpt-4-1106-preview"
+            }
+          }
+        },
+        "20": {
+          "0": {
+            "eps": 0,
+            "n_cells": 609,
+            "k": 122,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.6719298245614035,
+              "mae": 0.055354568961631746
+            },
+            "ECRT-soft": {
+              "rho": 0.7075317330217297,
+              "mae": 0.07960775901912197
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.13934426229508196,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 11,
+                "code-llama-34b": 13,
+                "code-llama-7b": 11,
+                "codegen-16b": 8,
+                "codegen-2b": 10,
+                "codegen-6b": 9,
+                "codet5p-16b": 6,
+                "codet5p-2b": 8,
+                "codet5p-6b": 7,
+                "gpt-4-1106-preview": 21,
+                "mistral-7b": 8,
+                "starcoder": 10
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.07038799070364057,
+              "per_agent_bias": {
+                "code-llama-13b": -0.03636363636363635,
+                "code-llama-34b": 0.0423634336677815,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": -0.05681818181818182,
+                "codegen-2b": -0.13513513513513514,
+                "codegen-6b": -0.04678362573099415,
+                "codet5p-16b": 0.12403100775193796,
+                "codet5p-2b": -0.010135135135135143,
+                "codet5p-6b": -0.07936507936507936,
+                "gpt-4-1106-preview": 0.12960662525879915,
+                "mistral-7b": 0.07926829268292682,
+                "starcoder": -0.052173913043478265
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.49148479878895,
+                "beta_share_unaudited": 0.7968648513614791
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "20": {
+            "eps": 20,
+            "n_cells": 609,
+            "k": 122,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.739441203651902,
+              "mae": 0.10985755689806743
+            },
+            "ECRT-soft": {
+              "rho": 0.665500144921429,
+              "mae": 0.06303594549011172
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.20491803278688525,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 10,
+                "code-llama-34b": 13,
+                "code-llama-7b": 11,
+                "codegen-16b": 7,
+                "codegen-2b": 10,
+                "codegen-6b": 8,
+                "codet5p-16b": 6,
+                "codet5p-2b": 7,
+                "codet5p-6b": 6,
+                "gpt-4-1106-preview": 25,
+                "mistral-7b": 10,
+                "starcoder": 9
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.2048309830286282,
+              "per_agent_bias": {
+                "code-llama-13b": -0.027272727272727254,
+                "code-llama-34b": 0.0423634336677815,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.10389610389610388,
+                "codegen-2b": -0.03513513513513514,
+                "codegen-6b": 0.09210526315789475,
+                "codet5p-16b": 0.12403100775193796,
+                "codet5p-2b": 0.15057915057915056,
+                "codet5p-6b": 0.1111111111111111,
+                "gpt-4-1106-preview": 0.09913043478260869,
+                "mistral-7b": 0.22926829268292684,
+                "starcoder": 0.07004830917874394
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.43102113065604686,
+                "beta_share_unaudited": 0.8080888686223843
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "50": {
+            "eps": 50,
+            "n_cells": 609,
+            "k": 122,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.8266212326392486,
+              "mae": 0.17263914259631982
+            },
+            "ECRT-soft": {
+              "rho": 0.7355527917552636,
+              "mae": 0.047377114404014375
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.27049180327868855,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 8,
+                "code-llama-34b": 13,
+                "code-llama-7b": 11,
+                "codegen-16b": 9,
+                "codegen-2b": 7,
+                "codegen-6b": 8,
+                "codet5p-16b": 7,
+                "codet5p-2b": 10,
+                "codet5p-6b": 7,
+                "gpt-4-1106-preview": 26,
+                "mistral-7b": 10,
+                "starcoder": 6
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.37848817533227336,
+              "per_agent_bias": {
+                "code-llama-13b": -0.0022727272727272596,
+                "code-llama-34b": 0.11928651059085843,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.2626262626262626,
+                "codegen-2b": 0.007722007722007707,
+                "codegen-6b": 0.09210526315789475,
+                "codet5p-16b": 0.2192691029900332,
+                "codet5p-2b": 0.2648648648648649,
+                "codet5p-6b": 0.3492063492063492,
+                "gpt-4-1106-preview": 0.054515050167224084,
+                "mistral-7b": 0.3292682926829268,
+                "starcoder": 0.18115942028985504
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.38380455127573715,
+                "beta_share_unaudited": 0.8196335885708415
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "80": {
+            "eps": 80,
+            "n_cells": 609,
+            "k": 122,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.5430588351581175,
+              "mae": 0.18587036701706036
+            },
+            "ECRT-soft": {
+              "rho": 0.5919448657459025,
+              "mae": 0.047789146790779787
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.27049180327868855,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 5,
+                "code-llama-34b": 14,
+                "code-llama-7b": 11,
+                "codegen-16b": 9,
+                "codegen-2b": 6,
+                "codegen-6b": 7,
+                "codet5p-16b": 9,
+                "codet5p-2b": 9,
+                "codet5p-6b": 6,
+                "gpt-4-1106-preview": 29,
+                "mistral-7b": 11,
+                "starcoder": 6
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.40678632691192484,
+              "per_agent_bias": {
+                "code-llama-13b": 0.07272727272727275,
+                "code-llama-34b": 0.09730848861283642,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.2626262626262626,
+                "codegen-2b": 0.19819819819819817,
+                "codegen-6b": -0.015037593984962405,
+                "codet5p-16b": 0.12403100775193796,
+                "codet5p-2b": 0.3093093093093093,
+                "codet5p-6b": 0.2777777777777778,
+                "gpt-4-1106-preview": 0.008095952023988003,
+                "mistral-7b": 0.3747228381374722,
+                "starcoder": 0.34782608695652173
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.38380455127573715,
+                "beta_share_unaudited": 0.8196335885708415
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          },
+          "100": {
+            "eps": 100,
+            "n_cells": 609,
+            "k": 122,
+            "p_correct": 0.9424460431654675,
+            "GoldOnly": {
+              "rho": 0.5008764248619175,
+              "mae": 0.1857552510249282
+            },
+            "ECRT-soft": {
+              "rho": 0.612960659796053,
+              "mae": 0.04854589676176419
+            },
+            "diagnostics": {
+              "sample_fp_rate": 0.2786885245901639,
+              "base_fp_rate": 0.1412151067323481,
+              "audits_per_agent": {
+                "code-llama-13b": 6,
+                "code-llama-34b": 16,
+                "code-llama-7b": 7,
+                "codegen-16b": 11,
+                "codegen-2b": 6,
+                "codegen-6b": 9,
+                "codet5p-16b": 8,
+                "codet5p-2b": 7,
+                "codet5p-6b": 6,
+                "gpt-4-1106-preview": 30,
+                "mistral-7b": 11,
+                "starcoder": 5
+              },
+              "mean_d_per_agent": {
+                "code-llama-13b": 0.0018181818181818182,
+                "code-llama-34b": 0.01594202898550725,
+                "code-llama-7b": 0.0020833333333333333,
+                "codegen-16b": 0.007575757575757575,
+                "codegen-2b": 0.0036036036036036037,
+                "codegen-6b": 0.0017543859649122807,
+                "codet5p-16b": 0.009302325581395349,
+                "codet5p-2b": 0.032432432432432434,
+                "codet5p-6b": 0.013888888888888888,
+                "gpt-4-1106-preview": 0.022608695652173914,
+                "mistral-7b": 0.038211382113821135,
+                "starcoder": 0.002898550724637681
+              },
+              "corr_d_vs_audit_count": 0.36827925081965374,
+              "per_agent_bias": {
+                "code-llama-13b": 0.0393939393939394,
+                "code-llama-34b": 0.06159420289855072,
+                "code-llama-7b": -0.08333333333333333,
+                "codegen-16b": 0.18181818181818182,
+                "codegen-2b": 0.19819819819819817,
+                "codegen-6b": -0.04678362573099415,
+                "codet5p-16b": 0.16569767441860464,
+                "codet5p-2b": 0.43629343629343625,
+                "codet5p-6b": 0.2777777777777778,
+                "gpt-4-1106-preview": 0.07246376811594202,
+                "mistral-7b": 0.2838137472283814,
+                "starcoder": 0.4478260869565217
+              },
+              "dilution": {
+                "alpha_share_unaudited": 0.3786200194363468,
+                "beta_share_unaudited": 0.8210999137675844
+              },
+              "picked_agent": "code-llama-7b",
+              "true_best": "gpt-4-1106-preview"
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "10": {
+          "20": {
+            "rho": {
+              "diff": -0.04511258429318077,
+              "ci95": [
+                -0.3527081174201476,
+                0.45268584591175665
+              ]
+            },
+            "mae": {
+              "diff": 0.04081867206867208,
+              "ci95": [
+                -0.003705055263343169,
+                0.09364268930886165
+              ]
+            },
+            "rho_ci": [
+              -0.003528415000776874,
+              0.85542541073285
+            ],
+            "mae_ci": [
+              0.10403831551279873,
+              0.238304139726144
+            ]
+          },
+          "50": {
+            "rho": {
+              "diff": 0.001760574294409345,
+              "ci95": [
+                -0.3782608201290496,
+                0.6085840689624439
+              ]
+            },
+            "mae": {
+              "diff": 0.16056327931327935,
+              "ci95": [
+                0.05067784586383034,
+                0.20965151873481977
+              ]
+            },
+            "rho_ci": [
+              0.11771694932911737,
+              0.8701754385964913
+            ],
+            "mae_ci": [
+              0.18309734592666718,
+              0.33258304706239017
+            ]
+          },
+          "80": {
+            "rho": {
+              "diff": 0.08931092822429287,
+              "ci95": [
+                -0.33046541336599305,
+                0.6930089143550536
+              ]
+            },
+            "mae": {
+              "diff": 0.23814264439264443,
+              "ci95": [
+                0.07759674075400856,
+                0.2836823322506461
+              ]
+            },
+            "rho_ci": [
+              0.22300608949452302,
+              0.8878078712836771
+            ],
+            "mae_ci": [
+              0.21591950140557747,
+              0.39180652846412933
+            ]
+          },
+          "100": {
+            "rho": {
+              "diff": 0.0757046946595995,
+              "ci95": [
+                -0.4336977219057501,
+                0.693445109190254
+              ]
+            },
+            "mae": {
+              "diff": 0.25212725870620606,
+              "ci95": [
+                0.10958700683259749,
+                0.3130824658146087
+              ]
+            },
+            "rho_ci": [
+              0.1754744579652549,
+              0.8647747613624572
+            ],
+            "mae_ci": [
+              0.24150747983799586,
+              0.4302833018578524
+            ]
+          }
+        },
+        "20": {
+          "100": {
+            "rho": {
+              "diff": -0.17105339969948596,
+              "ci95": [
+                -0.5734556087635682,
+                0.5886149903177764
+              ]
+            },
+            "mae": {
+              "diff": 0.13040068206329647,
+              "ci95": [
+                0.036705486701060684,
+                0.1852913838563626
+              ]
+            },
+            "rho_ci": [
+              -0.07706808344759748,
+              0.8077883388803239
+            ],
+            "mae_ci": [
+              0.12270991125816012,
+              0.28292299868770154
+            ]
+          }
+        }
+      },
+      "prefixes": {
+        "20": {
+          "n_tasks": 20,
+          "n_cells": 76,
+          "results": {
+            "0": {
+              "eps": 0,
+              "n_cells": 76,
+              "k": 8,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.5985191997460898,
+                "mae": 0.20899470899470898
+              },
+              "ECRT-soft": {
+                "rho": 0.5480427046263345,
+                "mae": 0.07929846598911346
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.25,
+                "base_fp_rate": 0.14473684210526316,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 2,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 0,
+                  "codet5p-2b": 1,
+                  "codet5p-6b": 1,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 1,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.023809523809523808,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.0,
+                  "codet5p-16b": 0.049999999999999996,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": 0.014035087719298246,
+                  "mistral-7b": 0.08666666666666667,
+                  "starcoder": 0.005555555555555556
+                },
+                "corr_d_vs_audit_count": 0.07960021316315483,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": -0.16666666666666666,
+                  "codegen-16b": 0.5714285714285714,
+                  "codegen-2b": null,
+                  "codegen-6b": null,
+                  "codet5p-16b": null,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": -0.05263157894736842,
+                  "mistral-7b": 0.8,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.21847389558232955,
+                  "beta_share_unaudited": 0.7807186678352321
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "20": {
+              "eps": 20,
+              "n_cells": 76,
+              "k": 8,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.7056520182712095,
+                "mae": 0.22982804232804233
+              },
+              "ECRT-soft": {
+                "rho": 0.6814255350819054,
+                "mae": 0.06888179932244679
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.375,
+                "base_fp_rate": 0.14473684210526316,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 1,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 1,
+                  "codet5p-2b": 1,
+                  "codet5p-6b": 1,
+                  "gpt-4-1106-preview": 2,
+                  "mistral-7b": 1,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.023809523809523808,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.0,
+                  "codet5p-16b": 0.049999999999999996,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": 0.014035087719298246,
+                  "mistral-7b": 0.08666666666666667,
+                  "starcoder": 0.005555555555555556
+                },
+                "corr_d_vs_audit_count": 0.35225165273302256,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": -0.16666666666666666,
+                  "codegen-16b": 0.5714285714285714,
+                  "codegen-2b": null,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.6666666666666667,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": -0.05263157894736842,
+                  "mistral-7b": 0.8,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.2069227843286423,
+                  "beta_share_unaudited": 0.7903469079939667
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "50": {
+              "eps": 50,
+              "n_cells": 76,
+              "k": 8,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.6998373381423928,
+                "mae": 0.23955026455026454
+              },
+              "ECRT-soft": {
+                "rho": 0.6637010676156584,
+                "mae": 0.07006942065395301
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.375,
+                "base_fp_rate": 0.14473684210526316,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 1,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 1,
+                  "codet5p-2b": 0,
+                  "codet5p-6b": 1,
+                  "gpt-4-1106-preview": 3,
+                  "mistral-7b": 1,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.023809523809523808,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.0,
+                  "codet5p-16b": 0.049999999999999996,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": 0.014035087719298246,
+                  "mistral-7b": 0.08666666666666667,
+                  "starcoder": 0.005555555555555556
+                },
+                "corr_d_vs_audit_count": 0.3114414965213632,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": -0.16666666666666666,
+                  "codegen-16b": 0.5714285714285714,
+                  "codegen-2b": null,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.6666666666666667,
+                  "codet5p-2b": null,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": -0.05263157894736842,
+                  "mistral-7b": 0.8,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.2069227843286423,
+                  "beta_share_unaudited": 0.7903469079939667
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "80": {
+              "eps": 80,
+              "n_cells": 76,
+              "k": 8,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.746151321901904,
+                "mae": 0.2744708994708994
+              },
+              "ECRT-soft": {
+                "rho": 0.6869508587758084,
+                "mae": 0.07315266834151726
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.5,
+                "base_fp_rate": 0.14473684210526316,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 1,
+                  "codet5p-2b": 0,
+                  "codet5p-6b": 0,
+                  "gpt-4-1106-preview": 5,
+                  "mistral-7b": 1,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.023809523809523808,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.0,
+                  "codet5p-16b": 0.049999999999999996,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": 0.014035087719298246,
+                  "mistral-7b": 0.08666666666666667,
+                  "starcoder": 0.005555555555555556
+                },
+                "corr_d_vs_audit_count": 0.2580735252316539,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": null,
+                  "codegen-16b": 0.5714285714285714,
+                  "codegen-2b": null,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.6666666666666667,
+                  "codet5p-2b": null,
+                  "codet5p-6b": null,
+                  "gpt-4-1106-preview": 0.1473684210526316,
+                  "mistral-7b": 0.8,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.19653179190751466,
+                  "beta_share_unaudited": 0.8002155946819977
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "100": {
+              "eps": 100,
+              "n_cells": 76,
+              "k": 8,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.7261790411104243,
+                "mae": 0.30482804232804234
+              },
+              "ECRT-soft": {
+                "rho": 0.7206405693950177,
+                "mae": 0.06476652011723956
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.75,
+                "base_fp_rate": 0.14473684210526316,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 0,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 0,
+                  "codet5p-6b": 0,
+                  "gpt-4-1106-preview": 3,
+                  "mistral-7b": 1,
+                  "starcoder": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.023809523809523808,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.0,
+                  "codet5p-16b": 0.049999999999999996,
+                  "codet5p-2b": 0.0,
+                  "codet5p-6b": 0.0,
+                  "gpt-4-1106-preview": 0.014035087719298246,
+                  "mistral-7b": 0.08666666666666667,
+                  "starcoder": 0.005555555555555556
+                },
+                "corr_d_vs_audit_count": 0.4696885424239143,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": null,
+                  "codegen-16b": 0.5714285714285714,
+                  "codegen-2b": null,
+                  "codegen-6b": null,
+                  "codet5p-16b": 0.6666666666666667,
+                  "codet5p-2b": null,
+                  "codet5p-6b": null,
+                  "gpt-4-1106-preview": 0.2807017543859649,
+                  "mistral-7b": 0.8,
+                  "starcoder": 0.8333333333333334
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.17859487852921885,
+                  "beta_share_unaudited": 0.8207112585222036
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            }
+          }
+        },
+        "50": {
+          "n_tasks": 50,
+          "n_cells": 209,
+          "results": {
+            "0": {
+              "eps": 0,
+              "n_cells": 209,
+              "k": 21,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.305151603803947,
+                "mae": 0.18756546049384926
+              },
+              "ECRT-soft": {
+                "rho": 0.5940255219528922,
+                "mae": 0.09097802061168449
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.19047619047619047,
+                "base_fp_rate": 0.14832535885167464,
+                "audits_per_agent": {
+                  "code-llama-13b": 2,
+                  "code-llama-34b": 1,
+                  "code-llama-7b": 4,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 2,
+                  "gpt-4-1106-preview": 4,
+                  "mistral-7b": 1,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.010416666666666666,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.005128205128205128,
+                  "codet5p-16b": 0.02,
+                  "codet5p-2b": 0.008333333333333333,
+                  "codet5p-6b": 0.002777777777777778,
+                  "gpt-4-1106-preview": 0.005555555555555556,
+                  "mistral-7b": 0.03888888888888889,
+                  "starcoder": 0.002777777777777778
+                },
+                "corr_d_vs_audit_count": -0.12560625361547337,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.35714285714285715,
+                  "code-llama-34b": -0.08333333333333333,
+                  "code-llama-7b": -0.13333333333333333,
+                  "codegen-16b": 0.75,
+                  "codegen-2b": null,
+                  "codegen-6b": -0.07692307692307693,
+                  "codet5p-16b": -0.26666666666666666,
+                  "codet5p-2b": -0.16666666666666666,
+                  "codet5p-6b": -0.16666666666666666,
+                  "gpt-4-1106-preview": 0.1875,
+                  "mistral-7b": 0.75,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.4034334763948502,
+                  "beta_share_unaudited": 0.8593461041906554
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "20": {
+              "eps": 20,
+              "n_cells": 209,
+              "k": 21,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.5846685634800195,
+                "mae": 0.2040220431269025
+              },
+              "ECRT-soft": {
+                "rho": 0.93146013797347,
+                "mae": 0.0835764694375708
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.23809523809523808,
+                "base_fp_rate": 0.14832535885167464,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 1,
+                  "code-llama-7b": 4,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 2,
+                  "gpt-4-1106-preview": 5,
+                  "mistral-7b": 2,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.010416666666666666,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.005128205128205128,
+                  "codet5p-16b": 0.02,
+                  "codet5p-2b": 0.008333333333333333,
+                  "codet5p-6b": 0.002777777777777778,
+                  "gpt-4-1106-preview": 0.005555555555555556,
+                  "mistral-7b": 0.03888888888888889,
+                  "starcoder": 0.002777777777777778
+                },
+                "corr_d_vs_audit_count": 0.12478696820324556,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": -0.08333333333333333,
+                  "code-llama-7b": -0.13333333333333333,
+                  "codegen-16b": 0.75,
+                  "codegen-2b": null,
+                  "codegen-6b": -0.07692307692307693,
+                  "codet5p-16b": 0.23333333333333334,
+                  "codet5p-2b": -0.16666666666666666,
+                  "codet5p-6b": -0.16666666666666666,
+                  "gpt-4-1106-preview": 0.1375,
+                  "mistral-7b": 0.75,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.388931988621671,
+                  "beta_share_unaudited": 0.8635343618513323
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "50": {
+              "eps": 50,
+              "n_cells": 209,
+              "k": 21,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.5531985378039426,
+                "mae": 0.28457759868245797
+              },
+              "ECRT-soft": {
+                "rho": 0.555361138867201,
+                "mae": 0.07352275416802821
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.42857142857142855,
+                "base_fp_rate": 0.14832535885167464,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 4,
+                  "codegen-16b": 1,
+                  "codegen-2b": 0,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 2,
+                  "gpt-4-1106-preview": 5,
+                  "mistral-7b": 3,
+                  "starcoder": 0
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.010416666666666666,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.005128205128205128,
+                  "codet5p-16b": 0.02,
+                  "codet5p-2b": 0.008333333333333333,
+                  "codet5p-6b": 0.002777777777777778,
+                  "gpt-4-1106-preview": 0.005555555555555556,
+                  "mistral-7b": 0.03888888888888889,
+                  "starcoder": 0.002777777777777778
+                },
+                "corr_d_vs_audit_count": 0.30332444205070114,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": -0.13333333333333333,
+                  "codegen-16b": 0.75,
+                  "codegen-2b": null,
+                  "codegen-6b": 0.4230769230769231,
+                  "codet5p-16b": 0.23333333333333334,
+                  "codet5p-2b": 0.33333333333333337,
+                  "codet5p-6b": 0.33333333333333337,
+                  "gpt-4-1106-preview": 0.1375,
+                  "mistral-7b": 0.75,
+                  "starcoder": null
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.3400406963599371,
+                  "beta_share_unaudited": 0.8807037619796879
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "80": {
+              "eps": 80,
+              "n_cells": 209,
+              "k": 21,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.7155116273933545,
+                "mae": 0.3720970509077926
+              },
+              "ECRT-soft": {
+                "rho": 0.7170485590437279,
+                "mae": 0.058828615921202705
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.6190476190476191,
+                "base_fp_rate": 0.14832535885167464,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 0,
+                  "code-llama-7b": 1,
+                  "codegen-16b": 2,
+                  "codegen-2b": 0,
+                  "codegen-6b": 1,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 3,
+                  "codet5p-6b": 2,
+                  "gpt-4-1106-preview": 7,
+                  "mistral-7b": 2,
+                  "starcoder": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.010416666666666666,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.005128205128205128,
+                  "codet5p-16b": 0.02,
+                  "codet5p-2b": 0.008333333333333333,
+                  "codet5p-6b": 0.002777777777777778,
+                  "gpt-4-1106-preview": 0.005555555555555556,
+                  "mistral-7b": 0.03888888888888889,
+                  "starcoder": 0.002777777777777778
+                },
+                "corr_d_vs_audit_count": 0.21550630771915916,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": null,
+                  "code-llama-7b": -0.13333333333333333,
+                  "codegen-16b": 0.75,
+                  "codegen-2b": null,
+                  "codegen-6b": 0.9230769230769231,
+                  "codet5p-16b": 0.7333333333333334,
+                  "codet5p-2b": 0.5,
+                  "codet5p-6b": 0.8333333333333334,
+                  "gpt-4-1106-preview": 0.08035714285714285,
+                  "mistral-7b": 0.75,
+                  "starcoder": 0.75
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.3020686884916653,
+                  "beta_share_unaudited": 0.8985697606538235
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "100": {
+              "eps": 100,
+              "n_cells": 209,
+              "k": 21,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.4567136356244625,
+                "mae": 0.3998748286855703
+              },
+              "ECRT-soft": {
+                "rho": 0.6397197928723455,
+                "mae": 0.058286257306478455
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.6666666666666666,
+                "base_fp_rate": 0.14832535885167464,
+                "audits_per_agent": {
+                  "code-llama-13b": 0,
+                  "code-llama-34b": 1,
+                  "code-llama-7b": 0,
+                  "codegen-16b": 2,
+                  "codegen-2b": 0,
+                  "codegen-6b": 1,
+                  "codet5p-16b": 2,
+                  "codet5p-2b": 2,
+                  "codet5p-6b": 2,
+                  "gpt-4-1106-preview": 7,
+                  "mistral-7b": 3,
+                  "starcoder": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0,
+                  "code-llama-34b": 0.0,
+                  "code-llama-7b": 0.0,
+                  "codegen-16b": 0.010416666666666666,
+                  "codegen-2b": 0.0,
+                  "codegen-6b": 0.005128205128205128,
+                  "codet5p-16b": 0.02,
+                  "codet5p-2b": 0.008333333333333333,
+                  "codet5p-6b": 0.002777777777777778,
+                  "gpt-4-1106-preview": 0.005555555555555556,
+                  "mistral-7b": 0.03888888888888889,
+                  "starcoder": 0.002777777777777778
+                },
+                "corr_d_vs_audit_count": 0.3429365119010572,
+                "per_agent_bias": {
+                  "code-llama-13b": null,
+                  "code-llama-34b": 0.9166666666666666,
+                  "code-llama-7b": null,
+                  "codegen-16b": 0.75,
+                  "codegen-2b": null,
+                  "codegen-6b": 0.9230769230769231,
+                  "codet5p-16b": 0.7333333333333334,
+                  "codet5p-2b": 0.8333333333333334,
+                  "codet5p-6b": 0.8333333333333334,
+                  "gpt-4-1106-preview": 0.08035714285714285,
+                  "mistral-7b": 0.41666666666666663,
+                  "starcoder": 0.75
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.2938647909339589,
+                  "beta_share_unaudited": 0.9031500971799477
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            }
+          }
+        },
+        "100": {
+          "n_tasks": 100,
+          "n_cells": 560,
+          "results": {
+            "0": {
+              "eps": 0,
+              "n_cells": 560,
+              "k": 56,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.5009013104277565,
+                "mae": 0.1133167100200872
+              },
+              "ECRT-soft": {
+                "rho": 0.5183895865703763,
+                "mae": 0.08685563610996778
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.16071428571428573,
+                "base_fp_rate": 0.15,
+                "audits_per_agent": {
+                  "code-llama-13b": 7,
+                  "code-llama-34b": 5,
+                  "code-llama-7b": 8,
+                  "codegen-16b": 2,
+                  "codegen-2b": 5,
+                  "codegen-6b": 4,
+                  "codet5p-16b": 3,
+                  "codet5p-2b": 4,
+                  "codet5p-6b": 4,
+                  "gpt-4-1106-preview": 7,
+                  "mistral-7b": 5,
+                  "starcoder": 2
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0019230769230769232,
+                  "code-llama-34b": 0.018032786885245903,
+                  "code-llama-7b": 0.002272727272727273,
+                  "codegen-16b": 0.008130081300813007,
+                  "codegen-2b": 0.0038095238095238095,
+                  "codegen-6b": 0.0017543859649122807,
+                  "codet5p-16b": 0.010256410256410256,
+                  "codet5p-2b": 0.03333333333333333,
+                  "codet5p-6b": 0.013888888888888888,
+                  "gpt-4-1106-preview": 0.025850340136054424,
+                  "mistral-7b": 0.04234234234234234,
+                  "starcoder": 0.0031007751937984496
+                },
+                "corr_d_vs_audit_count": 0.048920782156720785,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.00824175824175824,
+                  "code-llama-34b": 0.2032786885245902,
+                  "code-llama-7b": -0.09090909090909091,
+                  "codegen-16b": 0.3048780487804878,
+                  "codegen-2b": -0.14285714285714285,
+                  "codegen-6b": 0.09210526315789475,
+                  "codet5p-16b": -0.20512820512820512,
+                  "codet5p-2b": 0.1111111111111111,
+                  "codet5p-6b": 0.02777777777777779,
+                  "gpt-4-1106-preview": 0.07142857142857142,
+                  "mistral-7b": 0.010810810810810811,
+                  "starcoder": -0.16279069767441862
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.5800604229607258,
+                  "beta_share_unaudited": 0.8895116200740991
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "20": {
+              "eps": 20,
+              "n_cells": 560,
+              "k": 56,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.6892532599106754,
+                "mae": 0.14393286245490347
+              },
+              "ECRT-soft": {
+                "rho": 0.5314685314685315,
+                "mae": 0.08090904262763682
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.21428571428571427,
+                "base_fp_rate": 0.15,
+                "audits_per_agent": {
+                  "code-llama-13b": 6,
+                  "code-llama-34b": 4,
+                  "code-llama-7b": 7,
+                  "codegen-16b": 2,
+                  "codegen-2b": 5,
+                  "codegen-6b": 3,
+                  "codet5p-16b": 4,
+                  "codet5p-2b": 4,
+                  "codet5p-6b": 4,
+                  "gpt-4-1106-preview": 10,
+                  "mistral-7b": 5,
+                  "starcoder": 2
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0019230769230769232,
+                  "code-llama-34b": 0.018032786885245903,
+                  "code-llama-7b": 0.002272727272727273,
+                  "codegen-16b": 0.008130081300813007,
+                  "codegen-2b": 0.0038095238095238095,
+                  "codegen-6b": 0.0017543859649122807,
+                  "codet5p-16b": 0.010256410256410256,
+                  "codet5p-2b": 0.03333333333333333,
+                  "codet5p-6b": 0.013888888888888888,
+                  "gpt-4-1106-preview": 0.025850340136054424,
+                  "mistral-7b": 0.04234234234234234,
+                  "starcoder": 0.0031007751937984496
+                },
+                "corr_d_vs_audit_count": 0.2334423434963916,
+                "per_agent_bias": {
+                  "code-llama-13b": 0.03205128205128205,
+                  "code-llama-34b": 0.05327868852459017,
+                  "code-llama-7b": -0.09090909090909091,
+                  "codegen-16b": 0.3048780487804878,
+                  "codegen-2b": -0.14285714285714285,
+                  "codegen-6b": -0.15789473684210525,
+                  "codet5p-16b": 0.04487179487179488,
+                  "codet5p-2b": 0.1111111111111111,
+                  "codet5p-6b": 0.2777777777777778,
+                  "gpt-4-1106-preview": 0.1285714285714286,
+                  "mistral-7b": 0.4108108108108108,
+                  "starcoder": -0.16279069767441862
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.547231270358307,
+                  "beta_share_unaudited": 0.89453717754173
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "50": {
+              "eps": 50,
+              "n_cells": 560,
+              "k": 56,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.6467576713370277,
+                "mae": 0.2799329907344435
+              },
+              "ECRT-soft": {
+                "rho": 0.5174825174825175,
+                "mae": 0.06392338180657688
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.375,
+                "base_fp_rate": 0.15,
+                "audits_per_agent": {
+                  "code-llama-13b": 3,
+                  "code-llama-34b": 4,
+                  "code-llama-7b": 6,
+                  "codegen-16b": 4,
+                  "codegen-2b": 4,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 4,
+                  "codet5p-2b": 5,
+                  "codet5p-6b": 3,
+                  "gpt-4-1106-preview": 15,
+                  "mistral-7b": 5,
+                  "starcoder": 1
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0019230769230769232,
+                  "code-llama-34b": 0.018032786885245903,
+                  "code-llama-7b": 0.002272727272727273,
+                  "codegen-16b": 0.008130081300813007,
+                  "codegen-2b": 0.0038095238095238095,
+                  "codegen-6b": 0.0017543859649122807,
+                  "codet5p-16b": 0.010256410256410256,
+                  "codet5p-2b": 0.03333333333333333,
+                  "codet5p-6b": 0.013888888888888888,
+                  "gpt-4-1106-preview": 0.025850340136054424,
+                  "mistral-7b": 0.04234234234234234,
+                  "starcoder": 0.0031007751937984496
+                },
+                "corr_d_vs_audit_count": 0.42859520375655547,
+                "per_agent_bias": {
+                  "code-llama-13b": -0.1346153846153846,
+                  "code-llama-34b": 0.05327868852459017,
+                  "code-llama-7b": -0.09090909090909091,
+                  "codegen-16b": 0.5548780487804879,
+                  "codegen-2b": 0.10714285714285715,
+                  "codegen-6b": 0.34210526315789475,
+                  "codet5p-16b": 0.2948717948717949,
+                  "codet5p-2b": 0.4611111111111111,
+                  "codet5p-6b": 0.4444444444444444,
+                  "gpt-4-1106-preview": 0.1285714285714286,
+                  "mistral-7b": 0.6108108108108108,
+                  "starcoder": 0.8372093023255813
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.4678036895231474,
+                  "beta_share_unaudited": 0.9099604448916025
+                },
+                "picked_agent": "code-llama-7b",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "80": {
+              "eps": 80,
+              "n_cells": 560,
+              "k": 56,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.7390554240969552,
+                "mae": 0.3395579518299929
+              },
+              "ECRT-soft": {
+                "rho": 0.5804195804195804,
+                "mae": 0.05694849519224069
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.44642857142857145,
+                "base_fp_rate": 0.15,
+                "audits_per_agent": {
+                  "code-llama-13b": 2,
+                  "code-llama-34b": 6,
+                  "code-llama-7b": 3,
+                  "codegen-16b": 5,
+                  "codegen-2b": 3,
+                  "codegen-6b": 2,
+                  "codet5p-16b": 4,
+                  "codet5p-2b": 7,
+                  "codet5p-6b": 2,
+                  "gpt-4-1106-preview": 16,
+                  "mistral-7b": 4,
+                  "starcoder": 2
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0019230769230769232,
+                  "code-llama-34b": 0.018032786885245903,
+                  "code-llama-7b": 0.002272727272727273,
+                  "codegen-16b": 0.008130081300813007,
+                  "codegen-2b": 0.0038095238095238095,
+                  "codegen-6b": 0.0017543859649122807,
+                  "codet5p-16b": 0.010256410256410256,
+                  "codet5p-2b": 0.03333333333333333,
+                  "codet5p-6b": 0.013888888888888888,
+                  "gpt-4-1106-preview": 0.025850340136054424,
+                  "mistral-7b": 0.04234234234234234,
+                  "starcoder": 0.0031007751937984496
+                },
+                "corr_d_vs_audit_count": 0.5039957341114258,
+                "per_agent_bias": {
+                  "code-llama-13b": -0.1346153846153846,
+                  "code-llama-34b": 0.13661202185792348,
+                  "code-llama-7b": -0.09090909090909091,
+                  "codegen-16b": 0.6048780487804879,
+                  "codegen-2b": 0.19047619047619047,
+                  "codegen-6b": 0.34210526315789475,
+                  "codet5p-16b": 0.5448717948717949,
+                  "codet5p-2b": 0.4325396825396825,
+                  "codet5p-6b": 0.7777777777777778,
+                  "gpt-4-1106-preview": 0.053571428571428575,
+                  "mistral-7b": 0.8108108108108107,
+                  "starcoder": 0.8372093023255813
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.43945504087193543,
+                  "beta_share_unaudited": 0.9169872640657768
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            },
+            "100": {
+              "eps": 100,
+              "n_cells": 560,
+              "k": 56,
+              "p_correct": 0.9424460431654675,
+              "GoldOnly": {
+                "rho": 0.8189920512039535,
+                "mae": 0.34893976010885996
+              },
+              "ECRT-soft": {
+                "rho": 0.6083916083916084,
+                "mae": 0.05380028637377632
+              },
+              "diagnostics": {
+                "sample_fp_rate": 0.48214285714285715,
+                "base_fp_rate": 0.15,
+                "audits_per_agent": {
+                  "code-llama-13b": 1,
+                  "code-llama-34b": 6,
+                  "code-llama-7b": 2,
+                  "codegen-16b": 5,
+                  "codegen-2b": 2,
+                  "codegen-6b": 4,
+                  "codet5p-16b": 4,
+                  "codet5p-2b": 6,
+                  "codet5p-6b": 3,
+                  "gpt-4-1106-preview": 15,
+                  "mistral-7b": 6,
+                  "starcoder": 2
+                },
+                "mean_d_per_agent": {
+                  "code-llama-13b": 0.0019230769230769232,
+                  "code-llama-34b": 0.018032786885245903,
+                  "code-llama-7b": 0.002272727272727273,
+                  "codegen-16b": 0.008130081300813007,
+                  "codegen-2b": 0.0038095238095238095,
+                  "codegen-6b": 0.0017543859649122807,
+                  "codet5p-16b": 0.010256410256410256,
+                  "codet5p-2b": 0.03333333333333333,
+                  "codet5p-6b": 0.013888888888888888,
+                  "gpt-4-1106-preview": 0.025850340136054424,
+                  "mistral-7b": 0.04234234234234234,
+                  "starcoder": 0.0031007751937984496
+                },
+                "corr_d_vs_audit_count": 0.5993852055966056,
+                "per_agent_bias": {
+                  "code-llama-13b": -0.1346153846153846,
+                  "code-llama-34b": 0.30327868852459017,
+                  "code-llama-7b": -0.09090909090909091,
+                  "codegen-16b": 0.6048780487804879,
+                  "codegen-2b": 0.35714285714285715,
+                  "codegen-6b": 0.09210526315789475,
+                  "codet5p-16b": 0.5448717948717949,
+                  "codet5p-2b": 0.5277777777777777,
+                  "codet5p-6b": 0.7777777777777778,
+                  "gpt-4-1106-preview": 0.06190476190476191,
+                  "mistral-7b": 0.47747747747747743,
+                  "starcoder": 0.8372093023255813
+                },
+                "dilution": {
+                  "alpha_share_unaudited": 0.4265312599174874,
+                  "beta_share_unaudited": 0.9205415278223165
+                },
+                "picked_agent": "gpt-4-1106-preview",
+                "true_best": "gpt-4-1106-preview"
+              }
+            }
+          }
+        }
+      },
+      "ledger": {
+        "calibration_cells": 384,
+        "eval_cells": 609,
+        "budget_k_10": 61,
+        "budget_k_20": 122,
+        "note": "calibration gold identical for every arm"
+      }
+    }
+  },
+  "note": "no sklearn/scipy; detection numbers come from #2 (audit_budget)"
+}
