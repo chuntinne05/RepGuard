@@ -94,3 +94,27 @@ experiment entry with supporting data.
 - Reputation-aware red-teaming (WEREWOLF 2026)
 - Untrusted tool feedback (Trust No Tool 2026)
 - Historical experience recalibration (DREvo 2026)
+
+## 2026-10-27 — Prior art found during the literature-review pass
+
+Five results now constrain what this project may claim. Full reasoning in
+`docs/analysis/repguard_literature_review_2026-10-27.md` §12; bibliography in
+`docs/analysis/repguard_references_2026-10-27.bib`.
+
+- **Interface tax** — Ma et al., arXiv:2610.32235: a correct candidate can be present and still
+  unselected because it is unparseable or misaligned with the selector. Our 15/24 → 20/24 reading
+  fix is an instance of their phenomenon; do not present it as a discovery.
+- **Selective auditing** — Gibbs et al., arXiv:2610.31662: accept-or-consult with a confidence
+  score already has statistical treatment. "Audit where the decision is uncertain" is not novel.
+- **Action-conditioned verification** — Wang et al., arXiv:2610.31446: whether a remembered fact
+  must be re-checked is a property of the *action*, not of the fact. Our "verification state"
+  variable has a direct precedent.
+- **Decision-informed value of information** — Lee et al. (DIVA), arXiv:2610.32181: LLMs already
+  waste checks that cannot change the decision; a VOI rule fixes it behaviourally.
+- **Calibrated critic over execution feedback** — Cao & He (ExecuCritic), arXiv:2609.16604, and
+  Li et al., arXiv:2605.02944 (pass-rate reward): the censored/partial nature of test feedback is
+  recognised in the training literature, not only in evaluation (EvalPlus).
+
+Consequence: the only defensible residue is **censored feedback × audit budget × reputation
+transfer**, measured at decision level. Any draft sentence that claims one of the five items above
+individually must be deleted.

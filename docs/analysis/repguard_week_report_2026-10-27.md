@@ -286,6 +286,8 @@ Nguồn chính thức pin revision `26d6d00b…`, MBPP+ v0.2.0, license + hash. 
 ./.venv/bin/python docs/analysis/prepare_evalplus_source_inventory.py
 ```
 
+**Slide deck (21 slide, tiếng Anh, kiểu section-based như deck 30/09):** `docs/presentation/RepGuard_Week_Report_2026-10-27.pptx` — dựng lại bằng `python docs/analysis/build_week_report_deck_2026-10-27.py`; kiểm layout bằng `python docs/analysis/check_week_report_deck_layout.py`. Toàn bộ số liệu là bảng/chart native (không dùng ảnh), có speaker notes cho từng slide.
+
 **Mạch nối một dòng (dán lên slide đầu nếu cần)**
 `4 model thật (18.064 đáp án) → Q×T 19.656 hàng → I1–I4 (score đổi, quyết định không đổi) → 560 call tuần này → I5–I9 (nút thắt là TÍN HIỆU: thô + censored + bank không headroom) → tuần sau: tạo tín hiệu lồng nhau bằng EvalPlus, 1 gate viết trước`
 
