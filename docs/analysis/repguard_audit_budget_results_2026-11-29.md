@@ -61,6 +61,34 @@ AP: **AgentRep 0,889** · D+AV 0,723 · AV 0,720 · **D 0,697** · Random 0,380.
 *"audit theo `d` tiết kiệm ≥ 2 lần nhãn so với Random và AgentRep để đạt cùng mức bắt pass giả"*
 — con số thực tế là **2,2–3,6 lần**, trên development.
 
+## 2b. Sổ nhãn vàng: ai tiêu bao nhiêu (thêm 29/11, 0 compute)
+
+Con số "10% audit budget" chỉ nói về **giai đoạn đánh giá**. Mọi phương pháp còn nhận **gold
+calibration miễn phí** trước đó, và gold đó lớn hơn ngân sách audit. Bảng dưới đây là sổ đầy đủ
+(HumanEval+ S1: 32 task calibration = 384 ô, trong đó 139 ô `B=1`; tập đánh giá 609 ô `B=1`).
+
+| Phương pháp | Gold calibration | Gold lúc đánh giá | **Tổng nhãn vàng** |
+|---|---|---|---|
+| `Random` (chọn agent) | 0 | 0 | **0** |
+| `d` (đề xuất) | **0** | **0** | **0** |
+| `AgentRep` | 139 (chỉ ô `B=1`) | 0 | 139 |
+| `ActionValue` | 139 | 0 | 139 |
+| `SingleBest` | 384 | 0 | 384 |
+| `RawRep` / `ECRT` | 384 (sens/spec) | 0 | 384 |
+| `AuditedECRT` | 384 | 62 (ngẫu nhiên 10%) | 446 |
+| `ECRT-v2` | 384 | 609 (suy biến: audit 100%) | **993** |
+
+Ba điều bảng này nói rõ:
+
+1. **`d` tiêu 0 nhãn ở mọi giai đoạn** — không phải "ít hơn", mà không có gold nào. Đây là phát biểu
+   mạnh nhất và cũng là phát biểu dễ bị hỏi nhất; bảng này là câu trả lời.
+2. **So sánh là cùng ngân sách *ở giai đoạn đánh giá*** (472 ô cho mọi phương pháp ở MBPP+), nhưng
+   **không** cùng tổng nhãn: baseline đã tiêu 384–704 nhãn calibration trước khi cuộc chơi bắt đầu.
+3. **ECRT-v2 tiêu gấp ~16 lần `d`** (993 vs 0) mà vẫn thua `SingleBest` (−0,0076) — bằng chứng rằng
+   nút thắt không phải **số nhãn** mà là **đơn vị** (ô hay agent).
+
+Nếu hội đồng hỏi "có phải anh cho phương pháp của mình nhiều dữ liệu hơn?", câu trả lời là bảng này.
+
 ## 3. Bốn phát hiện
 
 1. **Lợi thế của `d` nằm ở đầu bảng, không phải toàn đường cong.** Δ đạt đỉnh ở 5–10%
