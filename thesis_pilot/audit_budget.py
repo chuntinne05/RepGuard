@@ -136,8 +136,8 @@ def consistency(res: dict, expect: dict) -> dict:
     caught, diff = b["Disagreement"], b["primary"]["diff"]
     ok = (abs(caught - expect["caught_d"]) <= expect["tol_caught"]
           and abs(diff - expect["diff"]) <= expect["tol_diff"])
-    return {"expected": expect, "caught_d": caught, "diff": diff, "ci95": b["primary"]["ci95"],
-            "pass": bool(ok)}
+    return {"required": True, "expected": expect, "caught_d": caught, "diff": diff,
+            "ci95": b["primary"]["ci95"], "pass": bool(ok)}
 
 
 def curve(name: str, role: str, models: list[str], evals: dict, outs: dict, lens: dict) -> dict:
@@ -183,7 +183,11 @@ def curve(name: str, role: str, models: list[str], evals: dict, outs: dict, lens
                       - res["budgets"][str(a)]["Disagreement"])
         / max(res["budgets"][str(b)]["k"] - res["budgets"][str(a)]["k"], 1)
         for a, b in zip(GRID, GRID[1:], strict=False)}
-    res["consistency"] = consistency(res, CONSISTENCY[name])
+    if name in CONSISTENCY:
+        res["consistency"] = consistency(res, CONSISTENCY[name])
+    else:
+        res["consistency"] = {"required": False, "pass": True,
+                              "note": "no frozen reference for this descriptive arm"}
     return res
 
 
@@ -253,7 +257,8 @@ def cmd_check() -> None:
 def main() -> dict:
     check_protocol()
     res = run_all()
-    bad = [k for k, v in res.items() if not v["consistency"]["pass"]]
+    bad = [k for k, v in res.items() if v["consistency"].get("required", True)
+           and not v["consistency"]["pass"]]
     out = {"protocol_sha256": PROTOCOL_SHA, "grid": list(GRID),
            "note": "no sklearn; v3 build_pool/caught/rank/clustered_bootstrap unchanged; one run",
            "pools": res,

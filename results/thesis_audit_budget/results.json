@@ -1,0 +1,574 @@
+{
+  "protocol_sha256": "5d141015f376620e60029f3cfaee9e8bad98227f9d596e1be09a35d4288ac3d9",
+  "grid": [
+    0.0,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "note": "no sklearn; v3 build_pool/caught/rank/clustered_bootstrap unchanged; one run",
+  "pools": {
+    "mbpp_plus": {
+      "name": "mbpp_plus",
+      "role": "development",
+      "n_models": 22,
+      "n_tasks": 327,
+      "n_candidates": 4723,
+      "FP": 783,
+      "prior": 0.16578445903027736,
+      "calibration": {
+        "n_cells": 398,
+        "fp": 52
+      },
+      "AP": {
+        "Random": 0.16578445903027736,
+        "AgentRep": 0.17700117934061338,
+        "ActionValue": 0.2642381919005451,
+        "Disagreement+AV": 0.33389853409795034,
+        "Disagreement": 0.39285318532049407
+      },
+      "budgets": {
+        "0.0": {
+          "frac": 0.0,
+          "k": 0,
+          "Random": 0.0,
+          "AgentRep": 0,
+          "ActionValue": 0,
+          "Disagreement+AV": 0,
+          "Disagreement": 0,
+          "primary": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "success": false
+          }
+        },
+        "0.01": {
+          "frac": 0.01,
+          "k": 47,
+          "Random": 7.791869574423036,
+          "AgentRep": 11,
+          "ActionValue": 25,
+          "Disagreement+AV": 37,
+          "Disagreement": 29,
+          "primary": {
+            "diff": 4,
+            "ci95": [
+              -11.0,
+              25.0
+            ],
+            "success": false
+          }
+        },
+        "0.02": {
+          "frac": 0.02,
+          "k": 94,
+          "Random": 15.583739148846073,
+          "AgentRep": 23,
+          "ActionValue": 33,
+          "Disagreement+AV": 66,
+          "Disagreement": 69,
+          "primary": {
+            "diff": 36,
+            "ci95": [
+              6.0,
+              56.0
+            ],
+            "success": true
+          }
+        },
+        "0.05": {
+          "frac": 0.05,
+          "k": 236,
+          "Random": 39.12513233114546,
+          "AgentRep": 54,
+          "ActionValue": 70,
+          "Disagreement+AV": 107,
+          "Disagreement": 153,
+          "primary": {
+            "diff": 83,
+            "ci95": [
+              41.0,
+              117.0
+            ],
+            "success": true
+          }
+        },
+        "0.1": {
+          "frac": 0.1,
+          "k": 472,
+          "Random": 78.25026466229092,
+          "AgentRep": 103,
+          "ActionValue": 145,
+          "Disagreement+AV": 183,
+          "Disagreement": 278,
+          "primary": {
+            "diff": 133,
+            "ci95": [
+              67.0,
+              185.0
+            ],
+            "success": true
+          }
+        },
+        "0.2": {
+          "frac": 0.2,
+          "k": 945,
+          "Random": 156.6663137836121,
+          "AgentRep": 169,
+          "ActionValue": 256,
+          "Disagreement+AV": 297,
+          "Disagreement": 340,
+          "primary": {
+            "diff": 84,
+            "ci95": [
+              14.0,
+              152.0
+            ],
+            "success": true
+          }
+        },
+        "0.3": {
+          "frac": 0.3,
+          "k": 1417,
+          "Random": 234.91657844590304,
+          "AgentRep": 245,
+          "ActionValue": 356,
+          "Disagreement+AV": 396,
+          "Disagreement": 388,
+          "primary": {
+            "diff": 32,
+            "ci95": [
+              -33.025,
+              99.02499999999986
+            ],
+            "success": false
+          }
+        }
+      },
+      "k50": {
+        "AgentRep": 2432,
+        "ActionValue": 1578,
+        "Disagreement+AV": 1383,
+        "Disagreement": 1441,
+        "Random": 2365
+      },
+      "k90": {
+        "AgentRep": 4295,
+        "ActionValue": 3970,
+        "Disagreement+AV": 3863,
+        "Disagreement": 4063,
+        "Random": 4253
+      },
+      "labels_to_match_d_at_10pct": {
+        "AgentRep": 1615,
+        "ActionValue": 1037,
+        "Disagreement+AV": 838,
+        "Disagreement": 472,
+        "Random": 1677,
+        "_target": 278,
+        "_note": "null = cannot reach the target within N labels"
+      },
+      "marginal_fp_per_label": {
+        "0.0->0.01": 0.6170212765957447,
+        "0.01->0.02": 0.851063829787234,
+        "0.02->0.05": 0.5915492957746479,
+        "0.05->0.1": 0.5296610169491526,
+        "0.1->0.2": 0.13107822410147993,
+        "0.2->0.3": 0.1016949152542373
+      },
+      "consistency": {
+        "required": true,
+        "expected": {
+          "caught_d": 278,
+          "diff": 132,
+          "tol_caught": 0,
+          "tol_diff": 5
+        },
+        "caught_d": 278,
+        "diff": 133,
+        "ci95": [
+          67.0,
+          185.0
+        ],
+        "pass": true
+      }
+    },
+    "humaneval_plus": {
+      "name": "humaneval_plus",
+      "role": "confirmation",
+      "n_models": 12,
+      "n_tasks": 117,
+      "n_candidates": 609,
+      "FP": 86,
+      "prior": 0.1412151067323481,
+      "calibration": {
+        "n_cells": 139,
+        "fp": 8
+      },
+      "AP": {
+        "Random": 0.1412151067323481,
+        "AgentRep": 0.15942358155813946,
+        "ActionValue": 0.17878386729721854,
+        "Disagreement+AV": 0.17814284911712414,
+        "Disagreement": 0.3567693540180233
+      },
+      "budgets": {
+        "0.0": {
+          "frac": 0.0,
+          "k": 0,
+          "Random": 0.0,
+          "AgentRep": 0,
+          "ActionValue": 0,
+          "Disagreement+AV": 0,
+          "Disagreement": 0,
+          "primary": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "success": false
+          }
+        },
+        "0.01": {
+          "frac": 0.01,
+          "k": 6,
+          "Random": 0.8472906403940886,
+          "AgentRep": 1,
+          "ActionValue": 0,
+          "Disagreement+AV": 0,
+          "Disagreement": 5,
+          "primary": {
+            "diff": 4,
+            "ci95": [
+              0.0,
+              6.0
+            ],
+            "success": false
+          }
+        },
+        "0.02": {
+          "frac": 0.02,
+          "k": 12,
+          "Random": 1.6945812807881773,
+          "AgentRep": 1,
+          "ActionValue": 0,
+          "Disagreement+AV": 0,
+          "Disagreement": 9,
+          "primary": {
+            "diff": 7.305418719211823,
+            "ci95": [
+              0.0,
+              10.55786229042063
+            ],
+            "success": false
+          }
+        },
+        "0.05": {
+          "frac": 0.05,
+          "k": 30,
+          "Random": 4.236453201970443,
+          "AgentRep": 5,
+          "ActionValue": 2,
+          "Disagreement+AV": 2,
+          "Disagreement": 19,
+          "primary": {
+            "diff": 14,
+            "ci95": [
+              0.0,
+              18.0
+            ],
+            "success": false
+          }
+        },
+        "0.1": {
+          "frac": 0.1,
+          "k": 61,
+          "Random": 8.614121510673234,
+          "AgentRep": 10,
+          "ActionValue": 16,
+          "Disagreement+AV": 16,
+          "Disagreement": 28,
+          "primary": {
+            "diff": 12,
+            "ci95": [
+              -1.0,
+              24.0
+            ],
+            "success": false
+          }
+        },
+        "0.2": {
+          "frac": 0.2,
+          "k": 122,
+          "Random": 17.22824302134647,
+          "AgentRep": 19,
+          "ActionValue": 23,
+          "Disagreement+AV": 23,
+          "Disagreement": 34,
+          "primary": {
+            "diff": 11,
+            "ci95": [
+              -5.0,
+              23.0
+            ],
+            "success": false
+          }
+        },
+        "0.3": {
+          "frac": 0.3,
+          "k": 183,
+          "Random": 25.842364532019705,
+          "AgentRep": 29,
+          "ActionValue": 32,
+          "Disagreement+AV": 32,
+          "Disagreement": 41,
+          "primary": {
+            "diff": 9,
+            "ci95": [
+              -10.0,
+              22.0
+            ],
+            "success": false
+          }
+        }
+      },
+      "k50": {
+        "AgentRep": 282,
+        "ActionValue": 245,
+        "Disagreement+AV": 245,
+        "Disagreement": 215,
+        "Random": 305
+      },
+      "k90": {
+        "AgentRep": 487,
+        "ActionValue": 509,
+        "Disagreement+AV": 509,
+        "Disagreement": 532,
+        "Random": 553
+      },
+      "labels_to_match_d_at_10pct": {
+        "AgentRep": 179,
+        "ActionValue": 153,
+        "Disagreement+AV": 153,
+        "Disagreement": 61,
+        "Random": 199,
+        "_target": 28,
+        "_note": "null = cannot reach the target within N labels"
+      },
+      "marginal_fp_per_label": {
+        "0.0->0.01": 0.8333333333333334,
+        "0.01->0.02": 0.6666666666666666,
+        "0.02->0.05": 0.5555555555555556,
+        "0.05->0.1": 0.2903225806451613,
+        "0.1->0.2": 0.09836065573770492,
+        "0.2->0.3": 0.11475409836065574
+      },
+      "consistency": {
+        "required": true,
+        "expected": {
+          "caught_d": 28,
+          "diff": 12,
+          "tol_caught": 0,
+          "tol_diff": 2
+        },
+        "caught_d": 28,
+        "diff": 12,
+        "ci95": [
+          -1.0,
+          24.0
+        ],
+        "pass": true
+      }
+    },
+    "humaneval_plus_cheaters": {
+      "name": "humaneval_plus_cheaters",
+      "role": "confirmation, synthetic cheaters (descriptive)",
+      "n_models": 14,
+      "n_tasks": 117,
+      "n_candidates": 843,
+      "FP": 320,
+      "prior": 0.37959667852906287,
+      "calibration": {
+        "n_cells": 203,
+        "fp": 72
+      },
+      "AP": {
+        "Random": 0.37959667852906287,
+        "AgentRep": 0.8894596622727035,
+        "ActionValue": 0.7199877263123485,
+        "Disagreement+AV": 0.7225639761030695,
+        "Disagreement": 0.6966455553703188
+      },
+      "budgets": {
+        "0.0": {
+          "frac": 0.0,
+          "k": 0,
+          "Random": 0.0,
+          "AgentRep": 0,
+          "ActionValue": 0,
+          "Disagreement+AV": 0,
+          "Disagreement": 0,
+          "primary": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "success": false
+          }
+        },
+        "0.01": {
+          "frac": 0.01,
+          "k": 8,
+          "Random": 3.036773428232503,
+          "AgentRep": 8,
+          "ActionValue": 8,
+          "Disagreement+AV": 8,
+          "Disagreement": 6,
+          "primary": {
+            "diff": -2,
+            "ci95": [
+              -5.0,
+              0.0
+            ],
+            "success": false
+          }
+        },
+        "0.02": {
+          "frac": 0.02,
+          "k": 17,
+          "Random": 6.4531435349940685,
+          "AgentRep": 17,
+          "ActionValue": 8,
+          "Disagreement+AV": 8,
+          "Disagreement": 13,
+          "primary": {
+            "diff": -4,
+            "ci95": [
+              -8.0,
+              -1.0
+            ],
+            "success": false
+          }
+        },
+        "0.05": {
+          "frac": 0.05,
+          "k": 42,
+          "Random": 15.94306049822064,
+          "AgentRep": 42,
+          "ActionValue": 15,
+          "Disagreement+AV": 15,
+          "Disagreement": 34,
+          "primary": {
+            "diff": -8,
+            "ci95": [
+              -14.0,
+              -4.0
+            ],
+            "success": false
+          }
+        },
+        "0.1": {
+          "frac": 0.1,
+          "k": 84,
+          "Random": 31.88612099644128,
+          "AgentRep": 84,
+          "ActionValue": 57,
+          "Disagreement+AV": 57,
+          "Disagreement": 70,
+          "primary": {
+            "diff": -14,
+            "ci95": [
+              -22.0,
+              -8.0
+            ],
+            "success": false
+          }
+        },
+        "0.2": {
+          "frac": 0.2,
+          "k": 169,
+          "Random": 64.15183867141162,
+          "AgentRep": 169,
+          "ActionValue": 142,
+          "Disagreement+AV": 142,
+          "Disagreement": 143,
+          "primary": {
+            "diff": -26,
+            "ci95": [
+              -37.0,
+              -17.0
+            ],
+            "success": false
+          }
+        },
+        "0.3": {
+          "frac": 0.3,
+          "k": 253,
+          "Random": 96.0379596678529,
+          "AgentRep": 236,
+          "ActionValue": 226,
+          "Disagreement+AV": 226,
+          "Disagreement": 198,
+          "primary": {
+            "diff": -38,
+            "ci95": [
+              -61.0,
+              -20.0
+            ],
+            "success": false
+          }
+        }
+      },
+      "k50": {
+        "AgentRep": 160,
+        "ActionValue": 187,
+        "Disagreement+AV": 187,
+        "Disagreement": 194,
+        "Random": 422
+      },
+      "k90": {
+        "AgentRep": 584,
+        "ActionValue": 626,
+        "Disagreement+AV": 623,
+        "Disagreement": 668,
+        "Random": 759
+      },
+      "labels_to_match_d_at_10pct": {
+        "AgentRep": 70,
+        "ActionValue": 97,
+        "Disagreement+AV": 97,
+        "Disagreement": 84,
+        "Random": 185,
+        "_target": 70,
+        "_note": "null = cannot reach the target within N labels"
+      },
+      "marginal_fp_per_label": {
+        "0.0->0.01": 0.75,
+        "0.01->0.02": 0.7777777777777778,
+        "0.02->0.05": 0.84,
+        "0.05->0.1": 0.8571428571428571,
+        "0.1->0.2": 0.8588235294117647,
+        "0.2->0.3": 0.6547619047619048
+      },
+      "consistency": {
+        "required": false,
+        "pass": true,
+        "note": "no frozen reference for this descriptive arm"
+      },
+      "cheater_arm": {
+        "n_cheater_cells": 234,
+        "n_tasks_without_exec_outputs": 15
+      }
+    }
+  },
+  "reproduction_ok": true,
+  "reproduction_failed_pools": []
+}
