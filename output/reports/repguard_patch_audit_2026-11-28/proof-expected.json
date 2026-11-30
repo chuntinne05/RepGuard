@@ -1,0 +1,17 @@
+{
+  "base_tests_passed": 2,
+  "witness": {
+    "subtotal": 500000,
+    "expected": 0,
+    "actual": 30000
+  },
+  "scenarios": {
+    "missing_runner_evidence": "needs_evidence",
+    "receipt_from_other_signer": "invalid_signature",
+    "stale_receipt_for_other_code": "evidence_scope_mismatch",
+    "stale_receipt_for_other_policy": "evidence_scope_mismatch",
+    "incomplete_suite": "needs_evidence",
+    "verified_boundary_failure": "confirmed_failure",
+    "corrected_code_with_verified_evidence": "eligible_for_review"
+  }
+}
