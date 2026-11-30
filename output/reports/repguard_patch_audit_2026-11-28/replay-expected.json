@@ -1,0 +1,2269 @@
+{
+  "mbpp": {
+    "tasks_archived": 327,
+    "tasks_with_known_target_faults": 119,
+    "tasks_with_at_least_one_observer_pair_and_target": 307,
+    "second_observer_requested_percent": 5.30264312904858,
+    "strict_consensus_reference_requested_percent": 3.168711223556258,
+    "mean_detection_percent": {
+      "uniform": 10.877135576452805,
+      "observer_pair": 16.155033400722928,
+      "target_one": 21.340338467244855,
+      "target_either": 23.50348243218058,
+      "target_consensus": 23.73462500825863,
+      "target_ordered_consensus": 21.47713997356167,
+      "target_tie_cascade": 21.47713997356167,
+      "strict_consensus": 12.94698082825834,
+      "consensus_or_uniform": 18.34381821087545
+    },
+    "paired_differences": {
+      "observer_pair_minus_uniform": {
+        "difference_pp": 5.277897824270124,
+        "ci95_pp": [
+          3.1458803759599077,
+          7.727206416754738
+        ]
+      },
+      "target_one_minus_observer_pair": {
+        "difference_pp": 5.185305066521926,
+        "ci95_pp": [
+          2.9619359824210507,
+          7.668361373090137
+        ]
+      },
+      "target_either_minus_target_one": {
+        "difference_pp": 2.1631439649357236,
+        "ci95_pp": [
+          1.192926434157302,
+          3.2595788583375285
+        ]
+      },
+      "target_consensus_minus_target_one": {
+        "difference_pp": 2.394286541013774,
+        "ci95_pp": [
+          1.425807351498462,
+          3.4904535816327624
+        ]
+      },
+      "target_consensus_minus_target_either": {
+        "difference_pp": 0.2311425760780503,
+        "ci95_pp": [
+          0.01880811848548943,
+          0.5322258665370911
+        ]
+      },
+      "target_tie_cascade_minus_target_one": {
+        "difference_pp": 0.13680150631681232,
+        "ci95_pp": [
+          0.009471050324891797,
+          0.3095040397111223
+        ]
+      },
+      "target_tie_cascade_minus_target_ordered_consensus": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "target_tie_cascade_minus_target_consensus": {
+        "difference_pp": -2.2574850346969617,
+        "ci95_pp": [
+          -3.347613317389771,
+          -1.2973914543771659
+        ]
+      },
+      "target_consensus_minus_strict_consensus": {
+        "difference_pp": 10.78764418000029,
+        "ci95_pp": [
+          7.195767798800682,
+          14.742640689864578
+        ]
+      },
+      "target_consensus_minus_consensus_or_uniform": {
+        "difference_pp": 5.390806797383179,
+        "ci95_pp": [
+          3.29945815322466,
+          7.799608816359267
+        ]
+      }
+    },
+    "per_task_probability": {
+      "Mbpp/100": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/11": {
+        "uniform": 0.11359126984126983,
+        "observer_pair": 0.11359126984126983,
+        "target_one": 0.17038690476190477,
+        "target_either": 0.17038690476190477,
+        "target_consensus": 0.17038690476190477,
+        "target_ordered_consensus": 0.17038690476190477,
+        "target_tie_cascade": 0.17038690476190477,
+        "strict_consensus": 0.17038690476190477,
+        "consensus_or_uniform": 0.17038690476190477
+      },
+      "Mbpp/113": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/116": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/118": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/119": {
+        "uniform": 0.8520833333333333,
+        "observer_pair": 0.7610000000000001,
+        "target_one": 0.8673333333333333,
+        "target_either": 0.8565208333333335,
+        "target_consensus": 0.9183541666666668,
+        "target_ordered_consensus": 0.9211666666666666,
+        "target_tie_cascade": 0.9211666666666666,
+        "strict_consensus": 0.3389583333333333,
+        "consensus_or_uniform": 0.905
+      },
+      "Mbpp/120": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/129": {
+        "uniform": 0.14149305555555555,
+        "observer_pair": 0.13177083333333334,
+        "target_one": 0.5618055555555556,
+        "target_either": 0.5506944444444444,
+        "target_consensus": 0.5729166666666666,
+        "target_ordered_consensus": 0.5729166666666666,
+        "target_tie_cascade": 0.5729166666666666,
+        "strict_consensus": 0.5729166666666666,
+        "consensus_or_uniform": 0.5729166666666666
+      },
+      "Mbpp/130": {
+        "uniform": 0.16666666666666666,
+        "observer_pair": 0.16666666666666666,
+        "target_one": 0.5,
+        "target_either": 0.5,
+        "target_consensus": 0.5,
+        "target_ordered_consensus": 0.5,
+        "target_tie_cascade": 0.5,
+        "strict_consensus": 0.5,
+        "consensus_or_uniform": 0.5
+      },
+      "Mbpp/137": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/14": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/142": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/145": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/16": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/160": {
+        "uniform": 0.546875,
+        "observer_pair": 0.8732638888888888,
+        "target_one": 0.8385416666666666,
+        "target_either": 0.8871527777777777,
+        "target_consensus": 0.8871527777777777,
+        "target_ordered_consensus": 0.8385416666666666,
+        "target_tie_cascade": 0.8385416666666666,
+        "strict_consensus": 0.375,
+        "consensus_or_uniform": 0.6875
+      },
+      "Mbpp/161": {
+        "uniform": 0.4444444444444444,
+        "observer_pair": 0.44659863945578226,
+        "target_one": 0.8775510204081634,
+        "target_either": 0.8510204081632653,
+        "target_consensus": 0.9793650793650794,
+        "target_ordered_consensus": 0.9439909297052155,
+        "target_tie_cascade": 0.9439909297052155,
+        "strict_consensus": 0.7623582766439909,
+        "consensus_or_uniform": 0.8763038548752835
+      },
+      "Mbpp/162": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/167": {
+        "uniform": 0.16666666666666666,
+        "observer_pair": 0.58994708994709,
+        "target_one": 0.7142857142857143,
+        "target_either": 0.9259259259259259,
+        "target_consensus": 0.9259259259259259,
+        "target_ordered_consensus": 0.7142857142857143,
+        "target_tie_cascade": 0.7142857142857143,
+        "strict_consensus": 0.40317460317460313,
+        "consensus_or_uniform": 0.5026455026455027
+      },
+      "Mbpp/20": {
+        "uniform": 0.11458333333333333,
+        "observer_pair": 0.1909722222222222,
+        "target_one": 0.3333333333333333,
+        "target_either": 0.2986111111111111,
+        "target_consensus": 0.2986111111111111,
+        "target_ordered_consensus": 0.3333333333333333,
+        "target_tie_cascade": 0.3333333333333333,
+        "strict_consensus": 0.22916666666666666,
+        "consensus_or_uniform": 0.2638888888888889
+      },
+      "Mbpp/223": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/227": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/230": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/232": {
+        "uniform": 0.08333333333333333,
+        "observer_pair": 0.0922619047619048,
+        "target_one": 0.17968749999999997,
+        "target_either": 0.1395089285714286,
+        "target_consensus": 0.1395089285714286,
+        "target_ordered_consensus": 0.17968749999999997,
+        "target_tie_cascade": 0.17968749999999997,
+        "strict_consensus": 0.08593750000000001,
+        "consensus_or_uniform": 0.13058035714285718
+      },
+      "Mbpp/244": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/252": {
+        "uniform": 0.7738095238095238,
+        "observer_pair": 0.7738095238095238,
+        "target_one": 0.7738095238095238,
+        "target_either": 0.7738095238095238,
+        "target_consensus": 0.7738095238095238,
+        "target_ordered_consensus": 0.7738095238095238,
+        "target_tie_cascade": 0.7738095238095238,
+        "strict_consensus": 0.36734693877551017,
+        "consensus_or_uniform": 0.7738095238095238
+      },
+      "Mbpp/262": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/269": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/272": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/278": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/283": {
+        "uniform": 0.5,
+        "observer_pair": 0.5,
+        "target_one": 1.0,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 1.0,
+        "target_tie_cascade": 1.0,
+        "strict_consensus": 1.0,
+        "consensus_or_uniform": 1.0
+      },
+      "Mbpp/285": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/287": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/292": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/294": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/299": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/389": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/391": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/410": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/415": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/418": {
+        "uniform": 0.11458333333333337,
+        "observer_pair": 0.11458333333333337,
+        "target_one": 0.171875,
+        "target_either": 0.171875,
+        "target_consensus": 0.171875,
+        "target_ordered_consensus": 0.171875,
+        "target_tie_cascade": 0.171875,
+        "strict_consensus": 0.171875,
+        "consensus_or_uniform": 0.171875
+      },
+      "Mbpp/427": {
+        "uniform": 0.7410714285714287,
+        "observer_pair": 0.7715242346938775,
+        "target_one": 0.8041666666666667,
+        "target_either": 0.8353741496598641,
+        "target_consensus": 0.8355335884353743,
+        "target_ordered_consensus": 0.8043261054421769,
+        "target_tie_cascade": 0.8043261054421769,
+        "strict_consensus": 0.1135841836734694,
+        "consensus_or_uniform": 0.7607461734693879
+      },
+      "Mbpp/433": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/435": {
+        "uniform": 0.16666666666666666,
+        "observer_pair": 0.6180555555555556,
+        "target_one": 0.47916666666666663,
+        "target_either": 0.7048611111111112,
+        "target_consensus": 0.7048611111111112,
+        "target_ordered_consensus": 0.47916666666666663,
+        "target_tie_cascade": 0.47916666666666663,
+        "strict_consensus": 0.10416666666666666,
+        "consensus_or_uniform": 0.2534722222222222
+      },
+      "Mbpp/440": {
+        "uniform": 0.10416666666666667,
+        "observer_pair": 0.10416666666666667,
+        "target_one": 0.125,
+        "target_either": 0.125,
+        "target_consensus": 0.125,
+        "target_ordered_consensus": 0.125,
+        "target_tie_cascade": 0.125,
+        "strict_consensus": 0.125,
+        "consensus_or_uniform": 0.125
+      },
+      "Mbpp/445": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/446": {
+        "uniform": 0.16666666666666669,
+        "observer_pair": 0.5515873015873016,
+        "target_one": 0.751984126984127,
+        "target_either": 0.9444444444444444,
+        "target_consensus": 0.9444444444444444,
+        "target_ordered_consensus": 0.751984126984127,
+        "target_tie_cascade": 0.751984126984127,
+        "strict_consensus": 0.4714285714285714,
+        "consensus_or_uniform": 0.5595238095238095
+      },
+      "Mbpp/451": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/454": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/459": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/465": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/472": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/556": {
+        "uniform": 0.3333333333333332,
+        "observer_pair": 0.6607142857142859,
+        "target_one": 0.75,
+        "target_either": 0.9136904761904762,
+        "target_consensus": 0.9136904761904762,
+        "target_ordered_consensus": 0.75,
+        "target_tie_cascade": 0.75,
+        "strict_consensus": 0.3794642857142857,
+        "consensus_or_uniform": 0.5863095238095238
+      },
+      "Mbpp/558": {
+        "uniform": 0.12708333333333333,
+        "observer_pair": 0.1845982142857143,
+        "target_one": 0.24248511904761905,
+        "target_either": 0.25416666666666665,
+        "target_consensus": 0.25416666666666665,
+        "target_ordered_consensus": 0.24248511904761905,
+        "target_tie_cascade": 0.24248511904761905,
+        "strict_consensus": 0.09241071428571428,
+        "consensus_or_uniform": 0.17328869047619047
+      },
+      "Mbpp/559": {
+        "uniform": 0.5,
+        "observer_pair": 0.8562500000000001,
+        "target_one": 0.8250000000000001,
+        "target_either": 0.945625,
+        "target_consensus": 0.945625,
+        "target_ordered_consensus": 0.8250000000000001,
+        "target_tie_cascade": 0.8250000000000001,
+        "strict_consensus": 0.17875,
+        "consensus_or_uniform": 0.589375
+      },
+      "Mbpp/560": {
+        "uniform": 0.5,
+        "observer_pair": 0.5,
+        "target_one": 1.0,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 1.0,
+        "target_tie_cascade": 1.0,
+        "strict_consensus": 1.0,
+        "consensus_or_uniform": 1.0
+      },
+      "Mbpp/562": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/564": {
+        "uniform": 0.3333333333333333,
+        "observer_pair": 0.6031746031746033,
+        "target_one": 0.8492063492063492,
+        "target_either": 0.9841269841269842,
+        "target_consensus": 0.9841269841269842,
+        "target_ordered_consensus": 0.8492063492063492,
+        "target_tie_cascade": 0.8492063492063492,
+        "strict_consensus": 0.5714285714285714,
+        "consensus_or_uniform": 0.7142857142857143
+      },
+      "Mbpp/576": {
+        "uniform": 0.02405753968253968,
+        "observer_pair": 0.042348710317460306,
+        "target_one": 0.13519965277777776,
+        "target_either": 0.14434523809523808,
+        "target_consensus": 0.14434523809523808,
+        "target_ordered_consensus": 0.13519965277777776,
+        "target_tie_cascade": 0.13519965277777776,
+        "strict_consensus": 0.12239583333333333,
+        "consensus_or_uniform": 0.12605406746031747
+      },
+      "Mbpp/577": {
+        "uniform": 0.03333333333333333,
+        "observer_pair": 0.03333333333333333,
+        "target_one": 0.04333333333333333,
+        "target_either": 0.05333333333333333,
+        "target_consensus": 0.05333333333333333,
+        "target_ordered_consensus": 0.04333333333333333,
+        "target_tie_cascade": 0.04333333333333333,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.03333333333333333
+      },
+      "Mbpp/579": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/580": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/583": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/589": {
+        "uniform": 0.3333333333333335,
+        "observer_pair": 0.3333333333333335,
+        "target_one": 0.3333333333333335,
+        "target_either": 0.3333333333333335,
+        "target_consensus": 0.3333333333333335,
+        "target_ordered_consensus": 0.3333333333333335,
+        "target_tie_cascade": 0.3333333333333335,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.3333333333333335
+      },
+      "Mbpp/593": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/594": {
+        "uniform": 0.16666666666666666,
+        "observer_pair": 0.6284722222222222,
+        "target_one": 0.8177083333333333,
+        "target_either": 0.9826388888888888,
+        "target_consensus": 0.9826388888888888,
+        "target_ordered_consensus": 0.8177083333333333,
+        "target_tie_cascade": 0.8177083333333333,
+        "strict_consensus": 0.425,
+        "consensus_or_uniform": 0.5208333333333333
+      },
+      "Mbpp/597": {
+        "uniform": 0.33333333333333337,
+        "observer_pair": 0.7708333333333333,
+        "target_one": 0.7583333333333334,
+        "target_either": 0.9125,
+        "target_consensus": 0.9125,
+        "target_ordered_consensus": 0.7583333333333334,
+        "target_tie_cascade": 0.7583333333333334,
+        "strict_consensus": 0.2125,
+        "consensus_or_uniform": 0.475
+      },
+      "Mbpp/598": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/6": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/602": {
+        "uniform": 0.166666666666667,
+        "observer_pair": 0.6180555555555562,
+        "target_one": 0.5370370370370368,
+        "target_either": 0.7627314814814814,
+        "target_consensus": 0.7627314814814814,
+        "target_ordered_consensus": 0.5370370370370368,
+        "target_tie_cascade": 0.5370370370370368,
+        "strict_consensus": 0.1736111111111111,
+        "consensus_or_uniform": 0.3113425925925923
+      },
+      "Mbpp/604": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/605": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/607": {
+        "uniform": 0.5,
+        "observer_pair": 0.8095238095238095,
+        "target_one": 0.9419642857142857,
+        "target_either": 0.9913194444444444,
+        "target_consensus": 0.9913194444444444,
+        "target_ordered_consensus": 0.9419642857142857,
+        "target_tie_cascade": 0.9419642857142857,
+        "strict_consensus": 0.3635912698412698,
+        "consensus_or_uniform": 0.6817956349206349
+      },
+      "Mbpp/611": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/620": {
+        "uniform": 0.14583333333333331,
+        "observer_pair": 0.14583333333333331,
+        "target_one": 0.21875,
+        "target_either": 0.21875,
+        "target_consensus": 0.21875,
+        "target_ordered_consensus": 0.21875,
+        "target_tie_cascade": 0.21875,
+        "strict_consensus": 0.21875,
+        "consensus_or_uniform": 0.21875
+      },
+      "Mbpp/630": {
+        "uniform": 0.125,
+        "observer_pair": 0.125,
+        "target_one": 0.125,
+        "target_either": 0.125,
+        "target_consensus": 0.125,
+        "target_ordered_consensus": 0.125,
+        "target_tie_cascade": 0.125,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.125
+      },
+      "Mbpp/633": {
+        "uniform": 1.0,
+        "observer_pair": 1.0,
+        "target_one": 1.0,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 1.0,
+        "target_tie_cascade": 1.0,
+        "strict_consensus": 0.5454545454545454,
+        "consensus_or_uniform": 1.0
+      },
+      "Mbpp/638": {
+        "uniform": 0.3333333333333333,
+        "observer_pair": 0.3333333333333333,
+        "target_one": 1.0,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 1.0,
+        "target_tie_cascade": 1.0,
+        "strict_consensus": 1.0,
+        "consensus_or_uniform": 1.0
+      },
+      "Mbpp/639": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/643": {
+        "uniform": 0.2822916666666666,
+        "observer_pair": 0.5878472222222223,
+        "target_one": 0.5739583333333332,
+        "target_either": 0.7267361111111111,
+        "target_consensus": 0.7267361111111111,
+        "target_ordered_consensus": 0.5739583333333332,
+        "target_tie_cascade": 0.5739583333333332,
+        "strict_consensus": 0.20833333333333331,
+        "consensus_or_uniform": 0.4211805555555555
+      },
+      "Mbpp/644": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/68": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/69": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/7": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/70": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/72": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/725": {
+        "uniform": 0.3333333333333333,
+        "observer_pair": 0.6717948717948717,
+        "target_one": 0.7948717948717948,
+        "target_either": 0.9641025641025641,
+        "target_consensus": 0.9641025641025641,
+        "target_ordered_consensus": 0.7948717948717948,
+        "target_tie_cascade": 0.7948717948717948,
+        "strict_consensus": 0.43846153846153846,
+        "consensus_or_uniform": 0.6256410256410256
+      },
+      "Mbpp/730": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/733": {
+        "uniform": 0.16666666666666666,
+        "observer_pair": 0.4047619047619049,
+        "target_one": 0.8677248677248677,
+        "target_either": 0.9867724867724869,
+        "target_consensus": 0.9867724867724869,
+        "target_ordered_consensus": 0.8677248677248677,
+        "target_tie_cascade": 0.8677248677248677,
+        "strict_consensus": 0.6984126984126985,
+        "consensus_or_uniform": 0.7486772486772487
+      },
+      "Mbpp/736": {
+        "uniform": 0.16666666666666663,
+        "observer_pair": 0.4791666666666667,
+        "target_one": 0.8090277777777779,
+        "target_either": 0.9652777777777778,
+        "target_consensus": 0.9652777777777778,
+        "target_ordered_consensus": 0.8090277777777779,
+        "target_tie_cascade": 0.8090277777777779,
+        "strict_consensus": 0.5833333333333334,
+        "consensus_or_uniform": 0.6527777777777777
+      },
+      "Mbpp/739": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/741": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/743": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/748": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/75": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/753": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/754": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/757": {
+        "uniform": 0.5,
+        "observer_pair": 0.5,
+        "target_one": 1.0,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 1.0,
+        "target_tie_cascade": 1.0,
+        "strict_consensus": 1.0,
+        "consensus_or_uniform": 1.0
+      },
+      "Mbpp/759": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/77": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/771": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/775": {
+        "uniform": 0.3333333333333333,
+        "observer_pair": 0.5641025641025641,
+        "target_one": 0.8846153846153847,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 0.8846153846153847,
+        "target_tie_cascade": 0.8846153846153847,
+        "strict_consensus": 0.6538461538461539,
+        "consensus_or_uniform": 0.7692307692307692
+      },
+      "Mbpp/778": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/781": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/784": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/785": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/786": {
+        "uniform": 0.11574074074074076,
+        "observer_pair": 0.39641203703703703,
+        "target_one": 0.3337191358024689,
+        "target_either": 0.4549254115226337,
+        "target_consensus": 0.4549254115226337,
+        "target_ordered_consensus": 0.3337191358024689,
+        "target_tie_cascade": 0.3337191358024689,
+        "strict_consensus": 0.07021604938271604,
+        "consensus_or_uniform": 0.17425411522633727
+      },
+      "Mbpp/788": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/790": {
+        "uniform": 0.02916666666666666,
+        "observer_pair": 0.02916666666666666,
+        "target_one": 0.08750000000000001,
+        "target_either": 0.08750000000000001,
+        "target_consensus": 0.08750000000000001,
+        "target_ordered_consensus": 0.08750000000000001,
+        "target_tie_cascade": 0.08750000000000001,
+        "strict_consensus": 0.08750000000000001,
+        "consensus_or_uniform": 0.08750000000000001
+      },
+      "Mbpp/792": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/799": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/800": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/803": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/805": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/806": {
+        "uniform": 0.3333333333333334,
+        "observer_pair": 0.3333333333333334,
+        "target_one": 0.3333333333333334,
+        "target_either": 0.3333333333333334,
+        "target_consensus": 0.3333333333333334,
+        "target_ordered_consensus": 0.3333333333333334,
+        "target_tie_cascade": 0.3333333333333334,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.3333333333333334
+      },
+      "Mbpp/809": {
+        "uniform": 0.5,
+        "observer_pair": 0.782051282051282,
+        "target_one": 0.858974358974359,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 0.858974358974359,
+        "target_tie_cascade": 0.858974358974359,
+        "strict_consensus": 0.4358974358974359,
+        "consensus_or_uniform": 0.717948717948718
+      },
+      "Mbpp/89": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/92": {
+        "uniform": 0.03125,
+        "observer_pair": 0.03125,
+        "target_one": 0.125,
+        "target_either": 0.09375,
+        "target_consensus": 0.15625,
+        "target_ordered_consensus": 0.15625,
+        "target_tie_cascade": 0.15625,
+        "strict_consensus": 0.15625,
+        "consensus_or_uniform": 0.15625
+      },
+      "Mbpp/93": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "Mbpp/99": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      }
+    }
+  },
+  "contests": {
+    "tasks_archived": 42,
+    "tasks_with_known_target_faults": 36,
+    "tasks_with_at_least_one_observer_pair_and_target": 40,
+    "second_observer_requested_percent": 21.259517643836418,
+    "strict_consensus_reference_requested_percent": 20.67109863218917,
+    "mean_detection_percent": {
+      "uniform": 8.734875592514479,
+      "observer_pair": 14.689674429046228,
+      "target_one": 27.948052950890574,
+      "target_either": 27.999166507562094,
+      "target_consensus": 31.38873234216642,
+      "target_ordered_consensus": 29.839682596886803,
+      "target_tie_cascade": 29.839682596886803,
+      "strict_consensus": 22.50974417887691,
+      "consensus_or_uniform": 25.449278274630316
+    },
+    "paired_differences": {
+      "observer_pair_minus_uniform": {
+        "difference_pp": 5.954798836531748,
+        "ci95_pp": [
+          2.7109148260494638,
+          9.97391853946879
+        ]
+      },
+      "target_one_minus_observer_pair": {
+        "difference_pp": 13.258378521844346,
+        "ci95_pp": [
+          7.539090115877965,
+          19.658360296200286
+        ]
+      },
+      "target_either_minus_target_one": {
+        "difference_pp": 0.05111355667152067,
+        "ci95_pp": [
+          -2.0269103836033993,
+          2.344997629102783
+        ]
+      },
+      "target_consensus_minus_target_one": {
+        "difference_pp": 3.440679391275848,
+        "ci95_pp": [
+          1.7648175013144147,
+          5.386959145410626
+        ]
+      },
+      "target_consensus_minus_target_either": {
+        "difference_pp": 3.389565834604327,
+        "ci95_pp": [
+          1.6630610903066378,
+          5.3186151921618565
+        ]
+      },
+      "target_tie_cascade_minus_target_one": {
+        "difference_pp": 1.8916296459962272,
+        "ci95_pp": [
+          0.9236556827439593,
+          2.960689852146738
+        ]
+      },
+      "target_tie_cascade_minus_target_ordered_consensus": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "target_tie_cascade_minus_target_consensus": {
+        "difference_pp": -1.5490497452796208,
+        "ci95_pp": [
+          -3.493076068996949,
+          0.029432446218581598
+        ]
+      },
+      "target_consensus_minus_strict_consensus": {
+        "difference_pp": 8.87898816328951,
+        "ci95_pp": [
+          4.563721315264526,
+          14.524845861436598
+        ]
+      },
+      "target_consensus_minus_consensus_or_uniform": {
+        "difference_pp": 5.939454067536105,
+        "ci95_pp": [
+          2.8387677064681514,
+          9.92824845678688
+        ]
+      }
+    },
+    "per_task_probability": {
+      "CodeContests/1575_D. Divisible by Twenty-Five": {
+        "uniform": 0.04166666666666666,
+        "observer_pair": 0.07192460317460315,
+        "target_one": 0.20386904761904764,
+        "target_either": 0.2408234126984127,
+        "target_consensus": 0.2408234126984127,
+        "target_ordered_consensus": 0.20386904761904764,
+        "target_tie_cascade": 0.20386904761904764,
+        "strict_consensus": 0.15029761904761904,
+        "consensus_or_uniform": 0.1669146825396825
+      },
+      "CodeContests/1579_C. Ticks": {
+        "uniform": 0.1256572420634921,
+        "observer_pair": 0.24881254451566948,
+        "target_one": 0.43664911477411483,
+        "target_either": 0.45301482371794866,
+        "target_consensus": 0.475554538054538,
+        "target_ordered_consensus": 0.4480835209350834,
+        "target_tie_cascade": 0.4480835209350834,
+        "strict_consensus": 0.339319101037851,
+        "consensus_or_uniform": 0.3707621082621081
+      },
+      "CodeContests/1579_E2. Array Optimization by Deque": {
+        "uniform": 0.0671875,
+        "observer_pair": 0.11210937499999997,
+        "target_one": 0.38066406249999996,
+        "target_either": 0.403125,
+        "target_consensus": 0.403125,
+        "target_ordered_consensus": 0.38066406249999996,
+        "target_tie_cascade": 0.38066406249999996,
+        "strict_consensus": 0.34921875,
+        "consensus_or_uniform": 0.358203125
+      },
+      "CodeContests/1581_A. CQXYM Count Permutations": {
+        "uniform": 0.3333333333333333,
+        "observer_pair": 0.8461538461538461,
+        "target_one": 0.7435897435897436,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 0.7435897435897436,
+        "target_tie_cascade": 0.7435897435897436,
+        "strict_consensus": 0.23076923076923078,
+        "consensus_or_uniform": 0.48717948717948717
+      },
+      "CodeContests/1581_B. Diameter of Graph": {
+        "uniform": 0.03645006613756613,
+        "observer_pair": 0.032470365282865295,
+        "target_one": 0.10636542277167277,
+        "target_either": 0.10338064713064712,
+        "target_consensus": 0.10935019841269841,
+        "target_ordered_consensus": 0.10935019841269841,
+        "target_tie_cascade": 0.10935019841269841,
+        "strict_consensus": 0.10935019841269841,
+        "consensus_or_uniform": 0.10935019841269841
+      },
+      "CodeContests/1582_F1. Korney Korneevich and XOR (easy version)": {
+        "uniform": 0.0714285714285714,
+        "observer_pair": 0.0714285714285714,
+        "target_one": 0.42857142857142855,
+        "target_either": 0.42857142857142855,
+        "target_consensus": 0.42857142857142855,
+        "target_ordered_consensus": 0.42857142857142855,
+        "target_tie_cascade": 0.42857142857142855,
+        "strict_consensus": 0.42857142857142855,
+        "consensus_or_uniform": 0.42857142857142855
+      },
+      "CodeContests/1586_C. Omkar and Determination": {
+        "uniform": 0.07112794612794607,
+        "observer_pair": 0.1967355371900828,
+        "target_one": 0.3006973140495868,
+        "target_either": 0.3193017294153658,
+        "target_consensus": 0.34573366238138964,
+        "target_ordered_consensus": 0.3080526859504132,
+        "target_tie_cascade": 0.3080526859504132,
+        "strict_consensus": 0.19224001377410468,
+        "consensus_or_uniform": 0.2251075145393328
+      },
+      "CodeContests/1591_A. Life of a Flower": {
+        "uniform": 0.12274305555555552,
+        "observer_pair": 0.16945994543650794,
+        "target_one": 0.2852647569444445,
+        "target_either": 0.26023685515873013,
+        "target_consensus": 0.3526475694444445,
+        "target_ordered_consensus": 0.3497798859126984,
+        "target_tie_cascade": 0.3497798859126984,
+        "strict_consensus": 0.24835069444444446,
+        "consensus_or_uniform": 0.2989955357142857
+      },
+      "CodeContests/1591_B. Array Eversion": {
+        "uniform": 0.16666666666666657,
+        "observer_pair": 0.1077441077441078,
+        "target_one": 0.8680555555555556,
+        "target_either": 0.7533670033670034,
+        "target_consensus": 0.9907407407407407,
+        "target_ordered_consensus": 0.9907407407407407,
+        "target_tie_cascade": 0.9907407407407407,
+        "strict_consensus": 0.9907407407407407,
+        "consensus_or_uniform": 0.9907407407407407
+      },
+      "CodeContests/1594_E1. Rubik's Cube Coloring (easy version)": {
+        "uniform": 0.13438326719576715,
+        "observer_pair": 0.4990469760435038,
+        "target_one": 0.4918016975308644,
+        "target_either": 0.6271885104350381,
+        "target_consensus": 0.6271885104350381,
+        "target_ordered_consensus": 0.4918016975308644,
+        "target_tie_cascade": 0.4918016975308644,
+        "strict_consensus": 0.107418430335097,
+        "consensus_or_uniform": 0.22389862580834796
+      },
+      "CodeContests/1594_E2. Rubik's Cube Coloring (hard version)": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1594_F. Ideal Farm": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1598_A. Computer Game": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1598_C. Delete Two Elements": {
+        "uniform": 0.28846153846153844,
+        "observer_pair": 0.32264957264957267,
+        "target_one": 0.5598290598290598,
+        "target_either": 0.5443376068376068,
+        "target_consensus": 0.5438034188034188,
+        "target_ordered_consensus": 0.5592948717948718,
+        "target_tie_cascade": 0.5592948717948718,
+        "strict_consensus": 0.45085470085470086,
+        "consensus_or_uniform": 0.5128205128205128
+      },
+      "CodeContests/1599_C. Bubble Strike": {
+        "uniform": 0.07395833333333335,
+        "observer_pair": 0.0488888888888889,
+        "target_one": 0.059925595238095236,
+        "target_either": 0.05745039682539683,
+        "target_consensus": 0.06673611111111111,
+        "target_ordered_consensus": 0.06647321428571429,
+        "target_tie_cascade": 0.06647321428571429,
+        "strict_consensus": 0.015505952380952382,
+        "consensus_or_uniform": 0.07847718253968253
+      },
+      "CodeContests/1600_E. Array Game": {
+        "uniform": 0.046006944444444434,
+        "observer_pair": 0.16666666666666666,
+        "target_one": 0.1957465277777778,
+        "target_either": 0.2560763888888889,
+        "target_consensus": 0.2560763888888889,
+        "target_ordered_consensus": 0.1957465277777778,
+        "target_tie_cascade": 0.1957465277777778,
+        "strict_consensus": 0.10729166666666667,
+        "consensus_or_uniform": 0.13541666666666669
+      },
+      "CodeContests/1604_A. Era": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1606_B. Update Files": {
+        "uniform": 0.09714330808080804,
+        "observer_pair": 0.2759448174931127,
+        "target_one": 0.2735492950336704,
+        "target_either": 0.34814169153657787,
+        "target_consensus": 0.3616109006734006,
+        "target_ordered_consensus": 0.28028389960208183,
+        "target_tie_cascade": 0.28028389960208183,
+        "strict_consensus": 0.12029743457300275,
+        "consensus_or_uniform": 0.1907689585246403
+      },
+      "CodeContests/1608_C. Game Master": {
+        "uniform": 0.17100694444444445,
+        "observer_pair": 0.28867091049382715,
+        "target_one": 0.48730034722222215,
+        "target_either": 0.45173804012345675,
+        "target_consensus": 0.6012268518518519,
+        "target_ordered_consensus": 0.5712663966049382,
+        "target_tie_cascade": 0.5712663966049382,
+        "strict_consensus": 0.4335686728395062,
+        "consensus_or_uniform": 0.49276234567901256
+      },
+      "CodeContests/1613_A. Long Comparison": {
+        "uniform": 0.33971974206349215,
+        "observer_pair": 0.4527984457671958,
+        "target_one": 0.5822536375661377,
+        "target_either": 0.5620554085831863,
+        "target_consensus": 0.5940159281305115,
+        "target_ordered_consensus": 0.5969729662698413,
+        "target_tie_cascade": 0.5969729662698413,
+        "strict_consensus": 0.45341343327454436,
+        "consensus_or_uniform": 0.5217069003527335
+      },
+      "CodeContests/1613_C. Poisoned Dagger": {
+        "uniform": 0.09391121031746026,
+        "observer_pair": 0.19467930796055796,
+        "target_one": 0.40790309468694896,
+        "target_either": 0.36833469867324026,
+        "target_consensus": 0.42316706248997915,
+        "target_ordered_consensus": 0.43628631929413186,
+        "target_tie_cascade": 0.43628631929413186,
+        "strict_consensus": 0.3025308892496392,
+        "consensus_or_uniform": 0.3316948628146544
+      },
+      "CodeContests/1613_D. MEX Sequences": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1613_E. Crazy Robot": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1617_C. Paprika and Permutation": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1618_D. Array and Operations": {
+        "uniform": 0.052145337301587304,
+        "observer_pair": 0.062020502645502656,
+        "target_one": 0.11655505952380953,
+        "target_either": 0.10585041887125221,
+        "target_consensus": 0.19804986037624928,
+        "target_ordered_consensus": 0.1966380070546737,
+        "target_tie_cascade": 0.1966380070546737,
+        "strict_consensus": 0.1585271531452087,
+        "consensus_or_uniform": 0.17843869415049965
+      },
+      "CodeContests/1618_F. Reverse": {
+        "uniform": 0.021924603174603166,
+        "observer_pair": 0.030357142857142833,
+        "target_one": 0.1005952380952381,
+        "target_either": 0.12417328042328044,
+        "target_consensus": 0.12417328042328044,
+        "target_ordered_consensus": 0.1005952380952381,
+        "target_tie_cascade": 0.1005952380952381,
+        "strict_consensus": 0.0661111111111111,
+        "consensus_or_uniform": 0.07701719576719573
+      },
+      "CodeContests/1619_A. Square String?": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1619_B. Squares and Cubes": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1619_H. Permutation and Queries": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "CodeContests/1620_A. Equal or Not Equal": {
+        "uniform": 0.26287202380952357,
+        "observer_pair": 0.32674342439967435,
+        "target_one": 0.5692364926739927,
+        "target_either": 0.5447521431115182,
+        "target_consensus": 0.6464422440984942,
+        "target_ordered_consensus": 0.6282314401455026,
+        "target_tie_cascade": 0.6282314401455026,
+        "strict_consensus": 0.542567632020757,
+        "consensus_or_uniform": 0.5909199163105413
+      },
+      "CodeContests/1620_B. Triangles on a Rectangle": {
+        "uniform": 0.1666666666666666,
+        "observer_pair": 0.17619047619047618,
+        "target_one": 0.8666666666666666,
+        "target_either": 0.7476190476190477,
+        "target_consensus": 0.8380952380952381,
+        "target_ordered_consensus": 0.9047619047619047,
+        "target_tie_cascade": 0.9047619047619047,
+        "strict_consensus": 0.7714285714285715,
+        "consensus_or_uniform": 0.8047619047619047
+      },
+      "CodeContests/1620_C. BA-String": {
+        "uniform": 0.06123511904761906,
+        "observer_pair": 0.09021990740740742,
+        "target_one": 0.2883147321428572,
+        "target_either": 0.2539453813932981,
+        "target_consensus": 0.3426818783068783,
+        "target_ordered_consensus": 0.346141975308642,
+        "target_tie_cascade": 0.346141975308642,
+        "strict_consensus": 0.26013447971781306,
+        "consensus_or_uniform": 0.27716214726631394
+      },
+      "CodeContests/1620_E. Replace the Numbers": {
+        "uniform": 0.16666666666666663,
+        "observer_pair": 0.3650793650793651,
+        "target_one": 0.8035714285714286,
+        "target_either": 0.6357142857142858,
+        "target_consensus": 0.8119047619047619,
+        "target_ordered_consensus": 0.886904761904762,
+        "target_tie_cascade": 0.886904761904762,
+        "strict_consensus": 0.7619047619047619,
+        "consensus_or_uniform": 0.7952380952380952
+      },
+      "CodeContests/1622_A. Construct a Rectangle": {
+        "uniform": 0.04017857142857144,
+        "observer_pair": 0.03439153439153439,
+        "target_one": 0.14037698412698413,
+        "target_either": 0.13640873015873017,
+        "target_consensus": 0.14434523809523808,
+        "target_ordered_consensus": 0.14434523809523808,
+        "target_tie_cascade": 0.14434523809523808,
+        "strict_consensus": 0.14434523809523808,
+        "consensus_or_uniform": 0.14434523809523808
+      },
+      "CodeContests/1622_C. Set or Decrease": {
+        "uniform": 0.09201388888888888,
+        "observer_pair": 0.09709595959595958,
+        "target_one": 0.36394675925925923,
+        "target_either": 0.3540930134680135,
+        "target_consensus": 0.3738794191919192,
+        "target_ordered_consensus": 0.3738399621212121,
+        "target_tie_cascade": 0.3738399621212121,
+        "strict_consensus": 0.36875,
+        "consensus_or_uniform": 0.3704861111111111
+      },
+      "CodeContests/1622_D. Shuffle": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      }
+    }
+  },
+  "humaneval": {
+    "tasks_archived": 150,
+    "tasks_with_known_target_faults": 26,
+    "tasks_with_at_least_one_observer_pair_and_target": 148,
+    "second_observer_requested_percent": 0.41717854217854217,
+    "strict_consensus_reference_requested_percent": 0.4411145391259027,
+    "mean_detection_percent": {
+      "uniform": 2.4323361823361824,
+      "observer_pair": 4.0139644306310975,
+      "target_one": 9.059998643331976,
+      "target_either": 9.787249787249788,
+      "target_consensus": 9.977938727938728,
+      "target_ordered_consensus": 9.155343113676446,
+      "target_tie_cascade": 9.155343113676446,
+      "strict_consensus": 7.172457172457173,
+      "consensus_or_uniform": 8.332747499414166
+    },
+    "paired_differences": {
+      "observer_pair_minus_uniform": {
+        "difference_pp": 1.581628248294915,
+        "ci95_pp": [
+          0.0,
+          4.658982992316326
+        ]
+      },
+      "target_one_minus_observer_pair": {
+        "difference_pp": 5.046034212700879,
+        "ci95_pp": [
+          -0.8852258852258846,
+          13.739809573142908
+        ]
+      },
+      "target_either_minus_target_one": {
+        "difference_pp": 0.7272511439178106,
+        "ci95_pp": [
+          -0.0618363118363112,
+          2.243589743589743
+        ]
+      },
+      "target_consensus_minus_target_one": {
+        "difference_pp": 0.917940084606751,
+        "ci95_pp": [
+          0.0,
+          2.58374341707675
+        ]
+      },
+      "target_consensus_minus_target_either": {
+        "difference_pp": 0.19068894068894038,
+        "ci95_pp": [
+          0.0,
+          0.5720668220668212
+        ]
+      },
+      "target_tie_cascade_minus_target_one": {
+        "difference_pp": 0.09534447034446998,
+        "ci95_pp": [
+          0.0,
+          0.28603341103340996
+        ]
+      },
+      "target_tie_cascade_minus_target_ordered_consensus": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "target_tie_cascade_minus_target_consensus": {
+        "difference_pp": -0.8225956142622811,
+        "ci95_pp": [
+          -2.3930544763878103,
+          0.0
+        ]
+      },
+      "target_consensus_minus_strict_consensus": {
+        "difference_pp": 2.8054815554815553,
+        "ci95_pp": [
+          0.0,
+          8.236115736115735
+        ]
+      },
+      "target_consensus_minus_consensus_or_uniform": {
+        "difference_pp": 1.6451912285245618,
+        "ci95_pp": [
+          0.0,
+          4.786108952775621
+        ]
+      }
+    },
+    "per_task_probability": {
+      "HumanEval/101": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/108": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/119": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/124": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/129": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/130": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/134": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/137": {
+        "uniform": 0.13240740740740747,
+        "observer_pair": 0.15474186307519652,
+        "target_one": 0.7484567901234568,
+        "target_either": 0.7430976430976431,
+        "target_consensus": 0.7926767676767676,
+        "target_ordered_consensus": 0.773246352413019,
+        "target_tie_cascade": 0.773246352413019,
+        "strict_consensus": 0.7457912457912458,
+        "consensus_or_uniform": 0.7538159371492705
+      },
+      "HumanEval/141": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/151": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/154": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/163": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/22": {
+        "uniform": 0.3333333333333333,
+        "observer_pair": 0.7222222222222222,
+        "target_one": 0.6071428571428572,
+        "target_either": 0.8015873015873016,
+        "target_consensus": 0.8015873015873016,
+        "target_ordered_consensus": 0.6071428571428572,
+        "target_tie_cascade": 0.6071428571428572,
+        "strict_consensus": 0.11904761904761904,
+        "consensus_or_uniform": 0.4126984126984127
+      },
+      "HumanEval/25": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/43": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/48": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/49": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/59": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/6": {
+        "uniform": 0.16666666666666669,
+        "observer_pair": 0.16666666666666669,
+        "target_one": 1.0,
+        "target_either": 1.0,
+        "target_consensus": 1.0,
+        "target_ordered_consensus": 1.0,
+        "target_tie_cascade": 1.0,
+        "strict_consensus": 1.0,
+        "consensus_or_uniform": 1.0
+      },
+      "HumanEval/64": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/83": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/86": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/89": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/91": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/97": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      },
+      "HumanEval/99": {
+        "uniform": 0.0,
+        "observer_pair": 0.0,
+        "target_one": 0.0,
+        "target_either": 0.0,
+        "target_consensus": 0.0,
+        "target_ordered_consensus": 0.0,
+        "target_tie_cascade": 0.0,
+        "strict_consensus": 0.0,
+        "consensus_or_uniform": 0.0
+      }
+    }
+  }
+}
